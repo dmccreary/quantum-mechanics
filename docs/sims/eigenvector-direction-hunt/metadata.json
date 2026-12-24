@@ -1,0 +1,18 @@
+{
+  "title": "Eigenvector Direction Hunt",
+  "description": "examine how a real 2×2 matrix acts on unit vectors to locate its real eigenvector directions and decide whether they are orthogonal",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "examine how a real 2×2 matrix acts on unit vectors to locate its real eigenvector directions and decide whether they are orthogonal"
+  },
+  "library": "p5.js",
+  "canvasHeight": 601
+}

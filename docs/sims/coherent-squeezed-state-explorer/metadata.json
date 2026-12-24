@@ -1,0 +1,18 @@
+{
+  "title": "Coherent and Squeezed State Explorer",
+  "description": "contrast how the position and momentum widths of coherent and squeezed states behave during one oscillator period",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "contrast how the position and momentum widths of coherent and squeezed states behave during one oscillator period"
+  },
+  "library": "p5.js",
+  "canvasHeight": 625
+}

@@ -1,6 +1,6 @@
 ---
 title: "Blackbody Spectrum and the Ultraviolet Catastrophe"
-description: "compare the classical and Planck predictions for blackbody radiation"
+description: "Compare the classical and Planck predictions for blackbody radiation"
 status: built
 ---
 

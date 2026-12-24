@@ -1,0 +1,18 @@
+{
+  "title": "Bloch Sphere Spin State Explorer",
+  "description": "interpret a point on the Bloch sphere as a spin state with stated measurement probabilities along x, y and z",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "interpret a point on the Bloch sphere as a spin state with stated measurement probabilities along x, y and z"
+  },
+  "library": "p5.js",
+  "canvasHeight": 560
+}

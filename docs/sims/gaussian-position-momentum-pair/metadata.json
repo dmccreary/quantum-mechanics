@@ -1,0 +1,18 @@
+{
+  "title": "Gaussian Position and Momentum Explorer",
+  "description": "calculate the mean momentum and momentum spread of a Gaussian wavefunction from its width and phase gradient, to within 0.05 in units with hbar = 1",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the mean momentum and momentum spread of a Gaussian wavefunction from its width and phase gradient, to within 0.05 in units with hbar = 1"
+  },
+  "library": "p5.js",
+  "canvasHeight": 579
+}

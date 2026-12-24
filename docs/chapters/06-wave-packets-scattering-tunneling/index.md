@@ -122,12 +122,16 @@ An electron localized to \( \sigma_0 = 1 \) nm has a characteristic time \( 2m\s
 
 #### Diagram: Gaussian Wave Packet Spreading
 
+<iframe src="../../sims/gaussian-packet-spreading/main.html" width="100%" height="646px" scrolling="no"></iframe>
+
+[Run the Gaussian Wave Packet Spreading MicroSim Fullscreen](../../sims/gaussian-packet-spreading/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Gaussian Wave Packet Spreading</summary>
 Type: microsim
 **sim-id:** gaussian-packet-spreading<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the width of a free Gaussian electron packet at a given time from its initial width.
@@ -189,12 +193,16 @@ where \( r \) is the squeeze parameter. In an oscillator the widths exchange rol
 
 #### Diagram: Coherent and Squeezed State Explorer
 
+<iframe src="../../sims/coherent-squeezed-state-explorer/main.html" width="100%" height="629px" scrolling="no"></iframe>
+
+[Run the Coherent and Squeezed State Explorer MicroSim Fullscreen](../../sims/coherent-squeezed-state-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Coherent and Squeezed State Explorer</summary>
 Type: microsim
 **sim-id:** coherent-squeezed-state-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** contrast<br/>
 **Learning Objective:** The learner will contrast how the position and momentum widths of coherent and squeezed states behave during one oscillator period.
@@ -318,12 +326,16 @@ the infinite-well levels measured from the bottom of the well.
 
 #### Diagram: Barrier and Well Transmission Explorer
 
+<iframe src="../../sims/barrier-well-transmission-resonance/main.html" width="100%" height="593px" scrolling="no"></iframe>
+
+[Run the Barrier and Well Transmission Explorer MicroSim Fullscreen](../../sims/barrier-well-transmission-resonance/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Barrier and Well Transmission Explorer</summary>
 Type: microsim
 **sim-id:** barrier-well-transmission-resonance<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine how transmission through a rectangular barrier or well depends on energy and width, identifying tunneling and resonance regimes.
@@ -404,12 +416,16 @@ Gaps narrow as energy rises, because a fast particle barely notices the barriers
 
 #### Diagram: Kronig-Penney Band Finder
 
+<iframe src="../../sims/kronig-penney-band-finder/main.html" width="100%" height="576px" scrolling="no"></iframe>
+
+[Run the Kronig-Penney Band Finder MicroSim Fullscreen](../../sims/kronig-penney-band-finder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Kronig-Penney Band Finder</summary>
 Type: microsim
 **sim-id:** kronig-penney-band-finder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine how allowed bands and gaps arise from the Kronig-Penney condition as barrier strength changes.
@@ -466,3 +482,5 @@ Type: microsim
     You can now compute transmission through steps, barriers and wells and explain why crystals have band gaps. That finishes one-dimensional wave mechanics, and the math checks out.
 
 [Next: Hilbert Space, Operators, and Uncertainty](../07-hilbert-space-operators-uncertainty/index.md)
+
+[See Annotated References](./references.md)

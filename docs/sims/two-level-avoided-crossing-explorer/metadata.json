@@ -1,0 +1,18 @@
+{
+  "title": "Two-Level Avoided Crossing Explorer",
+  "description": "examine how the coupling V and detuning ε of a two-level system determine its energy gap and the composition of its eigenstates",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "examine how the coupling V and detuning ε of a two-level system determine its energy gap and the composition of its eigenstates"
+  },
+  "library": "p5.js",
+  "canvasHeight": 601
+}

@@ -138,12 +138,16 @@ Bosons are found closer together and fermions farther apart than distinguishable
 
 #### Diagram: Exchange Symmetry in a Two-Particle Well
 
+<iframe src="../../sims/exchange-symmetry-two-particle-well/main.html" width="100%" height="655px" scrolling="no"></iframe>
+
+[Run the Exchange Symmetry in a Two-Particle Well MicroSim Fullscreen](../../sims/exchange-symmetry-two-particle-well/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Exchange Symmetry in a Two-Particle Well</summary>
 Type: microsim
 **sim-id:** exchange-symmetry-two-particle-well<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
 **Learning Objective:** The learner will compare the joint position probability of distinguishable, bosonic and fermionic pairs in an infinite square well.
@@ -237,12 +241,16 @@ The **periodic table structure** is the configuration rule written as a chart. E
 
 #### Diagram: Subshell Filling and the Periodic Table
 
+<iframe src="../../sims/subshell-filling-periodic-table-builder/main.html" width="100%" height="583px" scrolling="no"></iframe>
+
+[Run the Subshell Filling and the Periodic Table MicroSim Fullscreen](../../sims/subshell-filling-periodic-table-builder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Subshell Filling and the Periodic Table</summary>
 Type: microsim
 **sim-id:** subshell-filling-periodic-table-builder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** use<br/>
 **Learning Objective:** The learner will use the Pauli principle, the n+l filling order and Hund's first rule to build ground-state configurations of light elements.
@@ -331,12 +339,16 @@ It depends only on density. The associated **Fermi temperature** is \( T_F = E_F
 
 #### Diagram: Fermi Sea Filling Explorer
 
+<iframe src="../../sims/fermi-sea-filling-explorer/main.html" width="100%" height="571px" scrolling="no"></iframe>
+
+[Run the Fermi Sea Filling Explorer MicroSim Fullscreen](../../sims/fermi-sea-filling-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Fermi Sea Filling Explorer</summary>
 Type: microsim
 **sim-id:** fermi-sea-filling-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the Fermi energy and degeneracy pressure of a three-dimensional electron gas from its number density.
@@ -399,3 +411,5 @@ where \( \zeta(3/2) \approx 2.612 \). Condensation sets in roughly when the ther
     You can now build symmetrized states, derive the exclusion principle from them and compute a metal's Fermi energy from its density. Atoms, bonds and metals in one chapter, and the math checks out.
 
 [Next: Entanglement, Bell Inequalities, and Decoherence](../13-entanglement-bell-decoherence/index.md)
+
+[See Annotated References](./references.md)

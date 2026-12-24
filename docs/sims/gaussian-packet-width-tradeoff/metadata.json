@@ -1,0 +1,18 @@
+{
+  "title": "Wave Packet Width Trade-Off",
+  "description": "infer how the width and center of a Fourier transform change when a Gaussian packet's width and carrier wave number change",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "infer how the width and center of a Fourier transform change when a Gaussian packet's width and carrier wave number change"
+  },
+  "library": "p5.js",
+  "canvasHeight": 572
+}

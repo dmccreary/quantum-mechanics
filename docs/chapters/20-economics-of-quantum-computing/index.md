@@ -227,12 +227,16 @@ Here \( C \) is paid today. Outcome \( i \) has probability \( p_i \) and pays \
 
 #### Diagram: Expected Value Break-Even Explorer
 
+<iframe src="../../sims/quantum-program-breakeven-explorer/main.html" width="100%" height="614px" scrolling="no"></iframe>
+
+[Run the Expected Value Break-Even Explorer MicroSim Fullscreen](../../sims/quantum-program-breakeven-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Expected Value Break-Even Explorer</summary>
 Type: microsim
 **sim-id:** quantum-program-breakeven-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 **Learning Objective:** The learner will judge which of two projects to fund by comparing expected values and the probability at which the ranking reverses.
@@ -294,12 +298,16 @@ A **quantum claim audit** applies five questions to a specific claim. Answer eac
 
 #### Diagram: Quantum Claim Audit Bench
 
+<iframe src="../../sims/quantum-claim-audit-bench/main.html" width="100%" height="591px" scrolling="no"></iframe>
+
+[Run the Quantum Claim Audit Bench MicroSim Fullscreen](../../sims/quantum-claim-audit-bench/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Quantum Claim Audit Bench</summary>
 Type: microsim
 **sim-id:** quantum-claim-audit-bench<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** assess<br/>
 **Learning Objective:** The learner will assess three dated quantum computing claims against five evidence questions, rating each as met, not met or not shown.
@@ -392,3 +400,5 @@ Across twenty chapters, quantum mechanics earned its place through transistors, 
 !!! mascot-celebration "Audit Complete"
     ![Fermi celebrating](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now solve the Schrödinger equation and also ask what a quantum claim is worth, with a baseline, a cost and a test that could prove you wrong. Keep asking whether the math checks out, especially when you want the answer to be yes.
+
+[See Annotated References](./references.md)

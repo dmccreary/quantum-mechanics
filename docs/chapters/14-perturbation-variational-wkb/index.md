@@ -199,12 +199,16 @@ The **hydrogen molecule ion** H₂⁺ is one electron bound to two protons. In t
 
 #### Diagram: Variational Trial Wavefunction Tuner
 
+<iframe src="../../sims/variational-trial-wavefunction-tuner/main.html" width="100%" height="583px" scrolling="no"></iframe>
+
+[Run the Variational Trial Wavefunction Tuner MicroSim Fullscreen](../../sims/variational-trial-wavefunction-tuner/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Variational Trial Wavefunction Tuner</summary>
 Type: microsim
 **sim-id:** variational-trial-wavefunction-tuner<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 **Learning Objective:** The learner will judge which trial wavefunction gives the best ground-state bound for the quartic oscillator and estimate its remaining error.
@@ -282,12 +286,16 @@ Carry the parameters of \( \hat{H} \) slowly around a closed loop. The state ret
 
 #### Diagram: WKB Phase Area Quantization
 
+<iframe src="../../sims/wkb-phase-area-quantization/main.html" width="100%" height="625px" scrolling="no"></iframe>
+
+[Run the WKB Phase Area Quantization MicroSim Fullscreen](../../sims/wkb-phase-area-quantization/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>WKB Phase Area Quantization</summary>
 Type: microsim
 **sim-id:** wkb-phase-area-quantization<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** solve<br/>
 **Learning Objective:** The learner will solve for bound energies by adjusting E until the classical phase-space integral meets the WKB condition.
@@ -343,3 +351,5 @@ Type: microsim
     You can now trace every splitting in hydrogen to a term in its Hamiltonian, bound a ground energy and price a tunneling barrier. You have graduated from solvable problems to real ones, and the math checks out.
 
 [Next: Transitions, Radiation, and Scattering Theory](../15-transitions-radiation-scattering/index.md)
+
+[See Annotated References](./references.md)

@@ -1,0 +1,18 @@
+{
+  "title": "Effective Potential and Turning Points",
+  "description": "examine the hydrogen effective potential to determine which energies are possible for a given ℓ and where the classical turning points lie",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "examine the hydrogen effective potential to determine which energies are possible for a given ℓ and where the classical turning points lie"
+  },
+  "library": "Plotly",
+  "canvasHeight": 638
+}

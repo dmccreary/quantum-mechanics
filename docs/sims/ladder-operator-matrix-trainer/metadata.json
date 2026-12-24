@@ -1,0 +1,18 @@
+{
+  "title": "Ladder Operator Matrix Element Trainer",
+  "description": "calculate the result of a product of ladder operators acting on an oscillator state, giving the final level and the numerical coefficient",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the result of a product of ladder operators acting on an oscillator state, giving the final level and the numerical coefficient"
+  },
+  "library": "p5.js",
+  "canvasHeight": 592
+}

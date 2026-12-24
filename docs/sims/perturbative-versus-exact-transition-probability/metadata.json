@@ -1,0 +1,18 @@
+{
+  "title": "Perturbative Versus Exact Driven Transition",
+  "description": "judge for which drive strengths, detunings and times first order perturbation theory agrees with the exact two-level result within 10 percent",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Evaluate",
+    "learningObjective": "judge for which drive strengths, detunings and times first order perturbation theory agrees with the exact two-level result within 10 percent"
+  },
+  "library": "Plotly",
+  "canvasHeight": 646
+}

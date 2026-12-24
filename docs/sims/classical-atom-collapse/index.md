@@ -1,6 +1,6 @@
 ---
 title: "The Classical Atom Collapses"
-description: "explain why classical physics predicts that atoms are unstable"
+description: "Explain why classical physics predicts that atoms are unstable"
 status: built
 ---
 

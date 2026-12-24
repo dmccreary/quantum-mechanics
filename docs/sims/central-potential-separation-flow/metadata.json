@@ -1,0 +1,18 @@
+{
+  "title": "Separation of the Central-Force Problem",
+  "description": "organize the steps of separating the central-potential Schrödinger equation and the condition that quantizes each quantum number",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "organize the steps of separating the central-potential Schrödinger equation and the condition that quantizes each quantum number"
+  },
+  "library": "Mermaid",
+  "canvasHeight": 604
+}

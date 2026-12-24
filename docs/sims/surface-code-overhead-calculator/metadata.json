@@ -1,0 +1,18 @@
+{
+  "title": "Surface Code Overhead Calculator",
+  "description": "calculate the code distance and physical qubit count needed to reach a target logical error rate",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the code distance and physical qubit count needed to reach a target logical error rate"
+  },
+  "library": "p5.js",
+  "canvasHeight": 606
+}

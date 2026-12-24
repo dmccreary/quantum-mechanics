@@ -1,0 +1,18 @@
+{
+  "title": "Radial Wavefunction Explorer",
+  "description": "compare radial wavefunctions and radial probability densities of hydrogen states by node count and peak position",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "compare radial wavefunctions and radial probability densities of hydrogen states by node count and peak position"
+  },
+  "library": "Plotly",
+  "canvasHeight": 624
+}

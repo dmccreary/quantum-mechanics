@@ -87,12 +87,16 @@ Then \( c_1 = 0.99928 \), \( c_3 = 0.03701 \) and \( c_5 = 0.00799 \). The groun
 
 #### Diagram: Functions as Vectors
 
+<iframe src="../../sims/hilbert-basis-expansion-builder/main.html" width="100%" height="559px" scrolling="no"></iframe>
+
+[Run the Functions as Vectors MicroSim Fullscreen](../../sims/hilbert-basis-expansion-builder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Functions as Vectors</summary>
 Type: microsim
 **sim-id:** hilbert-basis-expansion-builder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the probability captured by the first N sine-basis components of a state in an infinite square well.
@@ -200,12 +204,16 @@ The dual space also holds a trap. The object \( \langle x_0| \), which returns \
 
 #### Diagram: Ket, Bra, and Bracket Lab
 
+<iframe src="../../sims/ket-bra-inner-product-lab/main.html" width="100%" height="570px" scrolling="no"></iframe>
+
+[Run the Ket, Bra, and Bracket Lab MicroSim Fullscreen](../../sims/ket-bra-inner-product-lab/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Ket, Bra, and Bracket Lab</summary>
 Type: microsim
 **sim-id:** ket-bra-inner-product-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate bras, brackets and transition probabilities for two-component complex state vectors.
@@ -276,12 +284,16 @@ To differentiate \( 5 + 3x - 4x^2 \), multiply \( D \) by the column \( (5, 3, -
 
 #### Diagram: Linear Operator and Eigenvector Explorer
 
+<iframe src="../../sims/real-operator-eigendirection-finder/main.html" width="100%" height="634px" scrolling="no"></iframe>
+
+[Run the Linear Operator and Eigenvector Explorer MicroSim Fullscreen](../../sims/real-operator-eigendirection-finder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Linear Operator and Eigenvector Explorer</summary>
 Type: microsim
 **sim-id:** real-operator-eigendirection-finder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/linear-algebra/tree/main/docs/sims/eigenvector-transformation<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
@@ -371,12 +383,16 @@ Its power is that you may insert \( \hat{I} \) anywhere. Inserting it into \( \l
 
 #### Diagram: Projectors and Completeness
 
+<iframe src="../../sims/projector-completeness-resolver/main.html" width="100%" height="558px" scrolling="no"></iframe>
+
+[Run the Projectors and Completeness MicroSim Fullscreen](../../sims/projector-completeness-resolver/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Projectors and Completeness</summary>
 Type: microsim
 **sim-id:** projector-completeness-resolver<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/linear-algebra/tree/main/docs/sims/projection-subspace<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** infer<br/>
@@ -477,12 +493,16 @@ A technical warning applies in infinite dimensions. The integration by parts nee
 
 #### Diagram: Hermitian, Unitary, or Neither
 
+<iframe src="../../sims/hermitian-unitary-matrix-sorter/main.html" width="100%" height="536px" scrolling="no"></iframe>
+
+[Run the Hermitian, Unitary, or Neither MicroSim Fullscreen](../../sims/hermitian-unitary-matrix-sorter/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Hermitian, Unitary, or Neither</summary>
 Type: microsim
 **sim-id:** hermitian-unitary-matrix-sorter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** differentiate<br/>
 **Learning Objective:** The learner will differentiate Hermitian, unitary, both and neither among ten 2×2 operators by inspecting their adjoints.
@@ -609,12 +629,16 @@ which you can square to recover \( H \). The function that matters most is \( e^
 
 #### Diagram: Spectral Decomposition and Measurement Statistics
 
+<iframe src="../../sims/spectral-born-rule-sampler/main.html" width="100%" height="564px" scrolling="no"></iframe>
+
+[Run the Spectral Decomposition and Measurement Statistics MicroSim Fullscreen](../../sims/spectral-born-rule-sampler/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Spectral Decomposition and Measurement Statistics</summary>
 Type: microsim
 **sim-id:** spectral-born-rule-sampler<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate outcome probabilities and the expectation value of a 2×2 observable from its eigenvalues and projectors.
@@ -706,12 +730,16 @@ The trace is 5 and the determinant 4 both before and after. The state \( (1,0)^T
 
 #### Diagram: One State, Two Bases
 
+<iframe src="../../sims/two-basis-component-rotator/main.html" width="100%" height="558px" scrolling="no"></iframe>
+
+[Run the One State, Two Bases MicroSim Fullscreen](../../sims/two-basis-component-rotator/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>One State, Two Bases</summary>
 Type: microsim
 **sim-id:** two-basis-component-rotator<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/linear-algebra/tree/main/docs/sims/change-of-basis<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -792,12 +820,16 @@ Multiplying out, \( \sigma_x\sigma_y = i\sigma_z \) and \( \sigma_y\sigma_x = -i
 
 #### Diagram: Does Order Matter?
 
+<iframe src="../../sims/operator-order-commutator-lab/main.html" width="100%" height="548px" scrolling="no"></iframe>
+
+[Run the Does Order Matter? MicroSim Fullscreen](../../sims/operator-order-commutator-lab/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Does Order Matter?</summary>
 Type: microsim
 **sim-id:** operator-order-commutator-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** distinguish<br/>
 **Learning Objective:** The learner will distinguish commuting from noncommuting operator pairs by comparing the results of the two orders.
@@ -917,12 +949,16 @@ Pair the vector \( |f\rangle \) above with \( |g\rangle=(\hat B-\langle B\rangle
 
 #### Diagram: Uncertainty Product Explorer
 
+<iframe src="../../sims/uncertainty-product-state-explorer/main.html" width="100%" height="635px" scrolling="no"></iframe>
+
+[Run the Uncertainty Product Explorer MicroSim Fullscreen](../../sims/uncertainty-product-state-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Uncertainty Product Explorer</summary>
 Type: microsim
 **sim-id:** uncertainty-product-state-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 **Learning Objective:** The learner will judge claimed values of position and momentum spread against the Heisenberg bound.
@@ -981,3 +1017,5 @@ The **energy-time uncertainty relation**, \( \Delta E\,\tau_A \ge \hbar/2 \), is
     You can now move one state between wavefunction, ket and matrix form, diagonalize an observable, and derive an uncertainty bound from a commutator. Those three skills carry the rest of the book, and the math checks out.
 
 [Next: Measurement, Time Evolution, and Symmetry](../08-measurement-time-evolution-symmetry/index.md)
+
+[See Annotated References](./references.md)

@@ -1,6 +1,6 @@
 ---
 title: "Interaction-Free Measurement: The Bomb Tester"
-description: "analyze which detector outcomes show that a bomb is live without exploding it"
+description: "Analyze which detector outcomes show that a bomb is live without exploding it"
 status: built
 ---
 

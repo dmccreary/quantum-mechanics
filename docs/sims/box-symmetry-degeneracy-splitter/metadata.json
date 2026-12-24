@@ -1,0 +1,18 @@
+{
+  "title": "Square Box Degeneracy Breaker",
+  "description": "attribute each degeneracy in a two-dimensional box to exchange symmetry or to an accidental coincidence",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "attribute each degeneracy in a two-dimensional box to exchange symmetry or to an accidental coincidence"
+  },
+  "library": "p5.js",
+  "canvasHeight": 591
+}

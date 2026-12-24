@@ -167,12 +167,16 @@ An electron lifted to the conduction band leaves behind an empty state in the va
 
 #### Diagram: Band Gap and Carrier Excitation Explorer
 
+<iframe src="../../sims/band-gap-carrier-excitation-explorer/main.html" width="100%" height="605px" scrolling="no"></iframe>
+
+[Run the Band Gap and Carrier Excitation Explorer MicroSim Fullscreen](../../sims/band-gap-carrier-excitation-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Band Gap and Carrier Excitation Explorer</summary>
 Type: microsim
 **sim-id:** band-gap-carrier-excitation-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
 **Learning Objective:** The learner will compare the thermal excitation factor and the absorption edge of five solids from their band gaps and the temperature.
@@ -245,12 +249,16 @@ Forward bias (p side positive) lowers the barrier, and reverse bias raises it. T
 
 #### Diagram: PN Junction Bias Predictor
 
+<iframe src="../../sims/pn-junction-bias-predictor/main.html" width="100%" height="566px" scrolling="no"></iframe>
+
+[Run the PN Junction Bias Predictor MicroSim Fullscreen](../../sims/pn-junction-bias-predictor/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>PN Junction Bias Predictor</summary>
 Type: microsim
 **sim-id:** pn-junction-bias-predictor<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate how the ideal diode current changes with bias voltage, to the correct power of ten.
@@ -361,12 +369,16 @@ Oscillation starts when round-trip gain exceeds round-trip loss. With mirror ref
 
 #### Diagram: Laser Threshold Explorer
 
+<iframe src="../../sims/laser-cavity-threshold-explorer/main.html" width="100%" height="607px" scrolling="no"></iframe>
+
+[Run the Laser Threshold Explorer MicroSim Fullscreen](../../sims/laser-cavity-threshold-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Laser Threshold Explorer</summary>
 Type: microsim
 **sim-id:** laser-cavity-threshold-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the threshold gain of a laser cavity from its mirror reflectivities, length and internal loss.
@@ -424,12 +436,16 @@ with \( \phi \) the work function. For \( \phi = 4.5 \) eV, \( \kappa = 10.9 \) 
 
 #### Diagram: Scanning Tunneling Microscope Line Scan
 
+<iframe src="../../sims/stm-constant-current-line-scan/main.html" width="100%" height="612px" scrolling="no"></iframe>
+
+[Run the Scanning Tunneling Microscope Line Scan MicroSim Fullscreen](../../sims/stm-constant-current-line-scan/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Scanning Tunneling Microscope Line Scan</summary>
 Type: microsim
 **sim-id:** stm-constant-current-line-scan<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** interpret<br/>
 **Learning Objective:** The learner will interpret an STM trace, in both constant-height and constant-current modes, as information about surface height.
@@ -477,12 +493,16 @@ With a gradient along \( x \), two points with the same \( x \) coordinate have 
 
 #### Diagram: MRI Gradient Position Decoder
 
+<iframe src="../../sims/mri-gradient-position-decoder/main.html" width="100%" height="583px" scrolling="no"></iframe>
+
+[Run the MRI Gradient Position Decoder MicroSim Fullscreen](../../sims/mri-gradient-position-decoder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>MRI Gradient Position Decoder</summary>
 Type: microsim
 **sim-id:** mri-gradient-position-decoder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the position of a water sample from its resonance frequency offset in a known field gradient.
@@ -557,3 +577,5 @@ These technologies are sometimes called the **first quantum revolution**. They e
     You can now trace a transistor, a flash cell, a laser, an STM and an MRI scanner back to the specific result that makes each work. That is a claim you can defend with a calculation, which is the best kind.
 
 [Next: Quantum Sensing: Limits and Methods](../17-quantum-sensing-limits-methods/index.md)
+
+[See Annotated References](./references.md)

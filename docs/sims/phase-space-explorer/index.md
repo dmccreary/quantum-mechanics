@@ -1,6 +1,6 @@
 ---
 title: "Classical Oscillator and Phase Space"
-description: "calculate how position, momentum and energy of a classical oscillator depend on amplitude and stiffness"
+description: "Calculate how position, momentum and energy of a classical oscillator depend on amplitude and stiffness"
 status: built
 ---
 

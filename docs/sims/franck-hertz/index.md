@@ -1,6 +1,6 @@
 ---
 title: "Franck-Hertz Experiment (Mercury Vapor)"
-description: "interpret dips in collector current as evidence for discrete atomic energy levels"
+description: "Interpret dips in collector current as evidence for discrete atomic energy levels"
 status: built
 ---
 

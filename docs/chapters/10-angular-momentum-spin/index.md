@@ -176,12 +176,16 @@ The common picture is a vector of fixed length lying somewhere on a cone about t
 
 #### Diagram: Angular Momentum Ladder Explorer
 
+<iframe src="../../sims/angular-momentum-ladder-explorer/main.html" width="100%" height="560px" scrolling="no"></iframe>
+
+[Run the Angular Momentum Ladder Explorer MicroSim Fullscreen](../../sims/angular-momentum-ladder-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Angular Momentum Ladder Explorer</summary>
 Type: microsim
 **sim-id:** angular-momentum-ladder-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the coefficient produced when a raising or lowering operator acts on a given angular momentum eigenstate.
@@ -405,12 +409,16 @@ With 1000 atoms entering the second analyzer of the third case, about 500 pass t
 
 #### Diagram: Stern-Gerlach Analyzer Chain
 
+<iframe src="../../sims/stern-gerlach-analyzer-chain/main.html" width="100%" height="650px" scrolling="no"></iframe>
+
+[Run the Stern-Gerlach Analyzer Chain MicroSim Fullscreen](../../sims/stern-gerlach-analyzer-chain/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Stern-Gerlach Analyzer Chain</summary>
 Type: microsim
 **sim-id:** stern-gerlach-analyzer-chain<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** predict<br/>
 **Learning Objective:** The learner will predict the fraction of spin one-half atoms reaching each output of a chain of up to three tilted Stern-Gerlach analyzers.
@@ -468,12 +476,16 @@ The north pole is \( |{\uparrow}\rangle \), the south pole \( |{\downarrow}\rang
 
 #### Diagram: Bloch Sphere Spin State Explorer
 
+<iframe src="../../sims/bloch-sphere-spin-state-explorer/main.html" width="100%" height="564px" scrolling="no"></iframe>
+
+[Run the Bloch Sphere Spin State Explorer MicroSim Fullscreen](../../sims/bloch-sphere-spin-state-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Bloch Sphere Spin State Explorer</summary>
 Type: microsim
 **sim-id:** bloch-sphere-spin-state-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** interpret<br/>
 **Learning Objective:** The learner will interpret a point on the Bloch sphere as a spin state with stated measurement probabilities along x, y and z.
@@ -623,3 +635,5 @@ Spectroscopists write a level as \( n\,l_j \), such as \( 2p_{3/2} \) and \( 2p_
     You can now predict any chain of Stern-Gerlach analyzers and construct the singlet and triplet states from a ladder operator. Those two skills carry the whole second half of this book, and yes, the math checks out.
 
 [Next: Two-State Systems and Magnetic Resonance](../11-two-state-systems-magnetic-resonance/index.md)
+
+[See Annotated References](./references.md)

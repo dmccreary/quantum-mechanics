@@ -1,6 +1,6 @@
 ---
 title: "Two Slits, One Particle at a Time"
-description: "compare the two-slit pattern with and without which-slit information"
+description: "Compare the two-slit pattern with and without which-slit information"
 status: built
 ---
 

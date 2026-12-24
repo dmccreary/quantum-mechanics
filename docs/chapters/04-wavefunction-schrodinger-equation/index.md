@@ -137,12 +137,16 @@ In 10,000 repetitions, expect about 8,650 results inside the interval. The stati
 
 #### Diagram: Born Rule Position Sampler
 
+<iframe src="../../sims/born-rule-position-sampler/main.html" width="100%" height="643px" scrolling="no"></iframe>
+
+[Run the Born Rule Position Sampler MicroSim Fullscreen](../../sims/born-rule-position-sampler/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Born Rule Position Sampler</summary>
 Type: microsim
 **sim-id:** born-rule-position-sampler<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the probability of finding a particle in a stated interval from its wavefunction, to within 0.01.
@@ -283,12 +287,16 @@ This runs from 0.924 at \( \theta = 0 \), through 0.500 at \( \theta = \pi/2 \),
 
 #### Diagram: Relative and Global Phase Explorer
 
+<iframe src="../../sims/relative-global-phase-explorer/main.html" width="100%" height="536px" scrolling="no"></iframe>
+
+[Run the Relative and Global Phase Explorer MicroSim Fullscreen](../../sims/relative-global-phase-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Relative and Global Phase Explorer</summary>
 Type: microsim
 **sim-id:** relative-global-phase-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** distinguish<br/>
 **Learning Objective:** The learner will distinguish phase changes that alter position probabilities from phase changes that do not, for a two-term superposition.
@@ -418,12 +426,16 @@ Why do sharp-edged models work at all? A wavefunction cannot resolve features mu
 
 #### Diagram: Choosing a Model Potential
 
+<iframe src="../../sims/model-potential-gallery/main.html" width="100%" height="525px" scrolling="no"></iframe>
+
+[Run the Choosing a Model Potential MicroSim Fullscreen](../../sims/model-potential-gallery/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Choosing a Model Potential</summary>
 Type: infographic
 **sim-id:** model-potential-gallery<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** classify<br/>
 **Learning Objective:** The learner will classify physical situations by the model potential that captures their essential behavior.
@@ -547,12 +559,16 @@ Only energy differences appear, consistent with the freedom to shift the zero of
 
 #### Diagram: Superposition Sloshing and Probability Current
 
+<iframe src="../../sims/superposition-sloshing-current/main.html" width="100%" height="653px" scrolling="no"></iframe>
+
+[Run the Superposition Sloshing and Probability Current MicroSim Fullscreen](../../sims/superposition-sloshing-current/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Superposition Sloshing and Probability Current</summary>
 Type: microsim
 **sim-id:** superposition-sloshing-current<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** explain<br/>
 **Learning Objective:** The learner will explain how the relative phase of two stationary states produces oscillating probability density and current.
@@ -633,12 +649,16 @@ Try a wave number halfway between the first two allowed values, \( k=3\pi/(2L) \
 
 #### Diagram: Boundary Conditions Select the Energy
 
+<iframe src="../../sims/box-energy-boundary-hunter/main.html" width="100%" height="598px" scrolling="no"></iframe>
+
+[Run the Boundary Conditions Select the Energy MicroSim Fullscreen](../../sims/box-energy-boundary-hunter/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Boundary Conditions Select the Energy</summary>
 Type: microsim
 **sim-id:** box-energy-boundary-hunter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** infer<br/>
 **Learning Objective:** The learner will infer the rule for the allowed energies of a box from which trial energies satisfy both boundary conditions.
@@ -841,12 +861,16 @@ The bound is why confinement costs energy. An electron held to \( \sigma_x = 0.1
 
 #### Diagram: Gaussian Position and Momentum Explorer
 
+<iframe src="../../sims/gaussian-position-momentum-pair/main.html" width="100%" height="583px" scrolling="no"></iframe>
+
+[Run the Gaussian Position and Momentum Explorer MicroSim Fullscreen](../../sims/gaussian-position-momentum-pair/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Gaussian Position and Momentum Explorer</summary>
 Type: microsim
 **sim-id:** gaussian-position-momentum-pair<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the mean momentum and momentum spread of a Gaussian wavefunction from its width and phase gradient, to within 0.05 in units with hbar = 1.
@@ -898,3 +922,5 @@ Type: microsim
     You can now normalize a state, extract probabilities, averages and spreads from it, and push it forward in time through its energy eigenfunctions. That is the complete working cycle of wave mechanics, and the math checks out.
 
 [Next: Bound States and the Harmonic Oscillator](../05-bound-states-harmonic-oscillator/index.md)
+
+[See Annotated References](./references.md)

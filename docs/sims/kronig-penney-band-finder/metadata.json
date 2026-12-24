@@ -1,0 +1,18 @@
+{
+  "title": "Kronig-Penney Band Finder",
+  "description": "examine how allowed bands and gaps arise from the Kronig-Penney condition as barrier strength changes",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "examine how allowed bands and gaps arise from the Kronig-Penney condition as barrier strength changes"
+  },
+  "library": "p5.js",
+  "canvasHeight": 572
+}

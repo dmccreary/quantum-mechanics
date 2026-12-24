@@ -1,0 +1,18 @@
+{
+  "title": "Quantum Claim Audit Bench",
+  "description": "assess three dated quantum computing claims against five evidence questions, rating each as met, not met or not shown",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Evaluate",
+    "learningObjective": "assess three dated quantum computing claims against five evidence questions, rating each as met, not met or not shown"
+  },
+  "library": "p5.js",
+  "canvasHeight": 587
+}

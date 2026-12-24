@@ -1,6 +1,6 @@
 ---
 title: "Mach-Zehnder Interferometer, One Photon at a Time"
-description: "predict detector probabilities for single photons from the phase difference and path information"
+description: "Predict detector probabilities for single photons from the phase difference and path information"
 status: built
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "A Point in Phase Space"
-description: "identify the state of a particle as a point in phase space and its motion as a curve through that point"
+description: "Identify the state of a particle as a point in phase space and its motion as a curve through that point"
 status: built
 ---
 

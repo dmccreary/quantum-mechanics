@@ -1,6 +1,6 @@
 ---
 title: "Rutherford Scattering from a Gold Nucleus"
-description: "relate the deflection of an alpha particle to how close it passes to a nucleus"
+description: "Relate the deflection of an alpha particle to how close it passes to a nucleus"
 status: built
 ---
 

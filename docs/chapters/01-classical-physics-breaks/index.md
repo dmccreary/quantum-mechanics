@@ -888,3 +888,5 @@ What survives is **superposition** of complex amplitudes, together with a rule t
     You can now say what each classic experiment rules out, and you can compute interference probabilities for one photon at a time. That amplitude rule is the engine of everything that follows, and yes, the math checks out.
 
 [Next: Complex Numbers, Probability, and Linear Algebra](../02-complex-numbers-probability-linear-algebra/index.md)
+
+[See Annotated References](./references.md)

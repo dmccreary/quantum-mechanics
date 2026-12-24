@@ -1,0 +1,18 @@
+{
+  "title": "Laser Threshold Explorer",
+  "description": "calculate the threshold gain of a laser cavity from its mirror reflectivities, length and internal loss",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the threshold gain of a laser cavity from its mirror reflectivities, length and internal loss"
+  },
+  "library": "p5.js",
+  "canvasHeight": 603
+}

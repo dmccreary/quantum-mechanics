@@ -93,12 +93,16 @@ Compare the exact Rabi formula of [Chapter 11](../11-two-state-systems-magnetic-
 
 #### Diagram: Perturbative Versus Exact Driven Transition
 
+<iframe src="../../sims/perturbative-versus-exact-transition-probability/main.html" width="100%" height="650px" scrolling="no"></iframe>
+
+[Run the Perturbative Versus Exact Driven Transition MicroSim Fullscreen](../../sims/perturbative-versus-exact-transition-probability/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Perturbative Versus Exact Driven Transition</summary>
 Type: chart
 **sim-id:** perturbative-versus-exact-transition-probability<br/>
 **Library:** Plotly<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 **Learning Objective:** The learner will judge for which drive strengths, detunings and times first order perturbation theory agrees with the exact two-level result within 10 percent.
@@ -261,12 +265,16 @@ For the screened (Yukawa) potential \( V = \beta e^{-\mu r}/r \), the integral i
 
 #### Diagram: Born Approximation for a Screened Potential
 
+<iframe src="../../sims/born-yukawa-cross-section-explorer/main.html" width="100%" height="615px" scrolling="no"></iframe>
+
+[Run the Born Approximation for a Screened Potential MicroSim Fullscreen](../../sims/born-yukawa-cross-section-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Born Approximation for a Screened Potential</summary>
 Type: microsim
 **sim-id:** born-yukawa-cross-section-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine how the angular distribution of Born scattering depends on beam momentum and screening length.
@@ -349,3 +357,5 @@ Reused from this book (built for Chapter 1).
     You can now derive selection rules, compute an atomic lifetime and estimate a cross section. That completes the core theory of the course, and the math checks out.
 
 [Next: Quantum Mechanics at Work](../16-quantum-mechanics-at-work/index.md)
+
+[See Annotated References](./references.md)

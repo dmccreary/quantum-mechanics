@@ -1,0 +1,18 @@
+{
+  "title": "Uncertainty Product Explorer",
+  "description": "judge claimed values of position and momentum spread against the Heisenberg bound",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Evaluate",
+    "learningObjective": "judge claimed values of position and momentum spread against the Heisenberg bound"
+  },
+  "library": "p5.js",
+  "canvasHeight": 631
+}

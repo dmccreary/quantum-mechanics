@@ -111,12 +111,16 @@ A second example matters more. For the plane wave \( f = e^{i\mathbf{k}\cdot\mat
 
 #### Diagram: Divergence and Curl Field Probe
 
+<iframe src="../../sims/divergence-curl-field-probe/main.html" width="100%" height="535px" scrolling="no"></iframe>
+
+[Run the Divergence and Curl Field Probe MicroSim Fullscreen](../../sims/divergence-curl-field-probe/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Divergence and Curl Field Probe</summary>
 Type: microsim
 **sim-id:** divergence-curl-field-probe<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** differentiate<br/>
 **Learning Objective:** The learner will differentiate the divergence of a plane vector field from its curl by predicting, for each of six fields, whether each quantity is positive, zero or negative.
@@ -236,12 +240,16 @@ Adding the separate probabilities would give \( 0.09 + 0.16 = 0.25 \) every time
 
 #### Diagram: Two-Amplitude Phasor Adder
 
+<iframe src="../../sims/two-amplitude-phasor-adder/main.html" width="100%" height="615px" scrolling="no"></iframe>
+
+[Run the Two-Amplitude Phasor Adder MicroSim Fullscreen](../../sims/two-amplitude-phasor-adder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Two-Amplitude Phasor Adder</summary>
 Type: microsim
 **sim-id:** two-amplitude-phasor-adder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the squared modulus of a sum of two complex amplitudes from their moduli and phases, to within 0.02.
@@ -390,12 +398,16 @@ The \( 1/\sqrt{N} \) scaling is the shot noise of Chapter 1 in general dress. It
 
 #### Diagram: Energy Outcome Moment Lab
 
+<iframe src="../../sims/energy-outcome-moment-lab/main.html" width="100%" height="639px" scrolling="no"></iframe>
+
+[Run the Energy Outcome Moment Lab MicroSim Fullscreen](../../sims/energy-outcome-moment-lab/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Energy Outcome Moment Lab</summary>
 Type: microsim
 **sim-id:** energy-outcome-moment-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/statistics-course/tree/main/docs/sims/expected-value-calculator<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -489,12 +501,16 @@ The full width at half maximum, often what an experimenter reads from a plot, is
 
 #### Diagram: Wavefunction Density Interval Explorer
 
+<iframe src="../../sims/wavefunction-density-interval-explorer/main.html" width="100%" height="545px" scrolling="no"></iframe>
+
+[Run the Wavefunction Density Interval Explorer MicroSim Fullscreen](../../sims/wavefunction-density-interval-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Wavefunction Density Interval Explorer</summary>
 Type: microsim
 **sim-id:** wavefunction-density-interval-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the probability that a position lies in an interval, as an area under a probability density, to within 0.02.
@@ -641,12 +657,16 @@ One state gives very different statistics depending on the question asked. For t
 
 #### Diagram: Complex Basis Expansion Explorer
 
+<iframe src="../../sims/complex-basis-expansion-explorer/main.html" width="100%" height="550px" scrolling="no"></iframe>
+
+[Run the Complex Basis Expansion Explorer MicroSim Fullscreen](../../sims/complex-basis-expansion-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Complex Basis Expansion Explorer</summary>
 Type: microsim
 **sim-id:** complex-basis-expansion-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/linear-algebra/tree/main/docs/sims/orthonormal-basis-finder<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -774,12 +794,16 @@ Eigenvalue problems are the backbone of quantum mechanics. The allowed energies 
 
 #### Diagram: Eigenvector Direction Hunt
 
+<iframe src="../../sims/eigenvector-direction-hunt/main.html" width="100%" height="605px" scrolling="no"></iframe>
+
+[Run the Eigenvector Direction Hunt MicroSim Fullscreen](../../sims/eigenvector-direction-hunt/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Eigenvector Direction Hunt</summary>
 Type: microsim
 **sim-id:** eigenvector-direction-hunt<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/linear-algebra/tree/main/docs/sims/eigenvector-transformation<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
@@ -913,12 +937,16 @@ A system starting in \( (1,0)^T \) is found in \( (0,1)^T \) with probability \(
 
 #### Diagram: Unitary Evolution from a Matrix Exponential
 
+<iframe src="../../sims/matrix-exponential-spin-rotation/main.html" width="100%" height="581px" scrolling="no"></iframe>
+
+[Run the Unitary Evolution from a Matrix Exponential MicroSim Fullscreen](../../sims/matrix-exponential-spin-rotation/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Unitary Evolution from a Matrix Exponential</summary>
 Type: microsim
 **sim-id:** matrix-exponential-spin-rotation<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
 **Learning Objective:** The learner will compare truncated series approximations of exp(−iθσx/2) with the exact unitary matrix, judging which preserve total probability.
@@ -974,3 +1002,5 @@ Type: microsim
     You can now expand a state in any orthonormal basis, diagonalize a Hermitian matrix and read off the odds of each result. That is the computational core of quantum mechanics, and yes, the math checks out.
 
 [Next: Differential Equations, Fourier Analysis, and Hamiltonian Mechanics](../03-differential-equations-fourier-hamiltonian/index.md)
+
+[See Annotated References](./references.md)

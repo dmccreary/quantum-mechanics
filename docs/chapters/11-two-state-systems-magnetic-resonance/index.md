@@ -118,12 +118,16 @@ As a check, set \( \varepsilon=0 \) while keeping \( V=4 \) µeV. The gap is now
 
 #### Diagram: Two-Level Avoided Crossing Explorer
 
+<iframe src="../../sims/two-level-avoided-crossing-explorer/main.html" width="100%" height="605px" scrolling="no"></iframe>
+
+[Run the Two-Level Avoided Crossing Explorer MicroSim Fullscreen](../../sims/two-level-avoided-crossing-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Two-Level Avoided Crossing Explorer</summary>
 Type: microsim
 **sim-id:** two-level-avoided-crossing-explorer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine how the coupling V and detuning ε of a two-level system determine its energy gap and the composition of its eigenstates.
@@ -225,12 +229,16 @@ Two half-pi pulses separated by a waiting time make the **Ramsey sequence**. Dur
 
 #### Diagram: Rabi Oscillation Pulse Laboratory
 
+<iframe src="../../sims/rabi-oscillation-pulse-laboratory/main.html" width="100%" height="594px" scrolling="no"></iframe>
+
+[Run the Rabi Oscillation Pulse Laboratory MicroSim Fullscreen](../../sims/rabi-oscillation-pulse-laboratory/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Rabi Oscillation Pulse Laboratory</summary>
 Type: microsim
 **sim-id:** rabi-oscillation-pulse-laboratory<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** demonstrate<br/>
 **Learning Objective:** The learner will demonstrate pulses that move a spin to three target states by choosing pulse duration, detuning and drive phase.
@@ -311,3 +319,5 @@ where \( \Phi \) is the enclosed magnetic flux. The fringes shift although no fo
     You can now design a pulse that puts a spin wherever you like on the Bloch sphere. That is the control language of magnetic resonance, atomic clocks and qubits, and the math checks out.
 
 [Next: Identical Particles and Atomic Structure](../12-identical-particles-atomic-structure/index.md)
+
+[See Annotated References](./references.md)

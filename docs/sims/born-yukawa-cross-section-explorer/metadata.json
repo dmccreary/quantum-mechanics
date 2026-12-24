@@ -1,0 +1,18 @@
+{
+  "title": "Born Approximation for a Screened Potential",
+  "description": "examine how the angular distribution of Born scattering depends on beam momentum and screening length",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "examine how the angular distribution of Born scattering depends on beam momentum and screening length"
+  },
+  "library": "p5.js",
+  "canvasHeight": 611
+}

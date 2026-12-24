@@ -1,0 +1,18 @@
+{
+  "title": "Divergence and Curl Field Probe",
+  "description": "differentiate the divergence of a plane vector field from its curl by predicting, for each of six fields, whether each quantity is positive, zero or negative",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "differentiate the divergence of a plane vector field from its curl by predicting, for each of six fields, whether each quantity is positive, zero or negative"
+  },
+  "library": "p5.js",
+  "canvasHeight": 531
+}

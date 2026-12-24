@@ -1,6 +1,6 @@
 ---
 title: "Why Energy Steps Silence High Frequencies"
-description: "explain why discrete energy levels suppress high-frequency oscillators"
+description: "Explain why discrete energy levels suppress high-frequency oscillators"
 status: built
 ---
 

@@ -1,0 +1,18 @@
+{
+  "title": "Poisson Bracket Conservation Probe",
+  "description": "examine six phase-space functions of a harmonic oscillator and determine from their Poisson brackets with H which are conserved",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "examine six phase-space functions of a harmonic oscillator and determine from their Poisson brackets with H which are conserved"
+  },
+  "library": "p5.js",
+  "canvasHeight": 566
+}

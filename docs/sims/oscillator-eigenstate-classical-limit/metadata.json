@@ -1,0 +1,18 @@
+{
+  "title": "Oscillator Eigenstates and the Classical Limit",
+  "description": "compare quantum and classical position distributions of an oscillator at low and high quantum numbers",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "compare quantum and classical position distributions of an oscillator at low and high quantum numbers"
+  },
+  "library": "p5.js",
+  "canvasHeight": 580
+}

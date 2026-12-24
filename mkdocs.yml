@@ -34,26 +34,86 @@ nav:
 
   - Chapters:
       - List of Chapters: chapters/index.md
-      - '1. Experiments That Broke Classical Physics': chapters/01-classical-physics-breaks/index.md
-      - '2. Complex Numbers, Probability, and Linear Algebra': chapters/02-complex-numbers-probability-linear-algebra/index.md
-      - '3. Differential Equations, Fourier Analysis, and Hamiltonian Mechanics': chapters/03-differential-equations-fourier-hamiltonian/index.md
-      - '4. The Wavefunction and the Schrödinger Equation': chapters/04-wavefunction-schrodinger-equation/index.md
-      - '5. Bound States and the Harmonic Oscillator': chapters/05-bound-states-harmonic-oscillator/index.md
-      - '6. Wave Packets, Scattering, and Tunneling': chapters/06-wave-packets-scattering-tunneling/index.md
-      - '7. Hilbert Space, Operators, and Uncertainty': chapters/07-hilbert-space-operators-uncertainty/index.md
-      - '8. Measurement, Time Evolution, and Symmetry': chapters/08-measurement-time-evolution-symmetry/index.md
-      - '9. Three Dimensions and the Hydrogen Atom': chapters/09-three-dimensions-hydrogen-atom/index.md
-      - '10. Angular Momentum and Spin': chapters/10-angular-momentum-spin/index.md
-      - '11. Two-State Systems and Magnetic Resonance': chapters/11-two-state-systems-magnetic-resonance/index.md
-      - '12. Identical Particles and Atomic Structure': chapters/12-identical-particles-atomic-structure/index.md
-      - '13. Entanglement, Bell Inequalities, and Decoherence': chapters/13-entanglement-bell-decoherence/index.md
-      - '14. Perturbation, Variational, and WKB Methods': chapters/14-perturbation-variational-wkb/index.md
-      - '15. Transitions, Radiation, and Scattering Theory': chapters/15-transitions-radiation-scattering/index.md
-      - '16. Quantum Mechanics at Work': chapters/16-quantum-mechanics-at-work/index.md
-      - '17. Quantum Sensing: Limits and Methods': chapters/17-quantum-sensing-limits-methods/index.md
-      - '18. Quantum Sensors: Clocks, Atoms, and Products': chapters/18-quantum-sensors-clocks-products/index.md
-      - '19. Quantum Computing: Qubits, Algorithms, and Barriers': chapters/19-quantum-computing-qubits-barriers/index.md
-      - '20. The Economics of Quantum Computing: Testing the Claims': chapters/20-economics-of-quantum-computing/index.md
+      - '1. Experiments That Broke Classical Physics':
+          - Content: chapters/01-classical-physics-breaks/index.md
+          - Quiz: chapters/01-classical-physics-breaks/quiz.md
+          - Annotated References: chapters/01-classical-physics-breaks/references.md
+      - '2. Complex Numbers, Probability, and Linear Algebra':
+          - Content: chapters/02-complex-numbers-probability-linear-algebra/index.md
+          - Quiz: chapters/02-complex-numbers-probability-linear-algebra/quiz.md
+          - Annotated References: chapters/02-complex-numbers-probability-linear-algebra/references.md
+      - '3. Differential Equations, Fourier Analysis, and Hamiltonian Mechanics':
+          - Content: chapters/03-differential-equations-fourier-hamiltonian/index.md
+          - Quiz: chapters/03-differential-equations-fourier-hamiltonian/quiz.md
+          - Annotated References: chapters/03-differential-equations-fourier-hamiltonian/references.md
+      - '4. The Wavefunction and the Schrödinger Equation':
+          - Content: chapters/04-wavefunction-schrodinger-equation/index.md
+          - Quiz: chapters/04-wavefunction-schrodinger-equation/quiz.md
+          - Annotated References: chapters/04-wavefunction-schrodinger-equation/references.md
+      - '5. Bound States and the Harmonic Oscillator':
+          - Content: chapters/05-bound-states-harmonic-oscillator/index.md
+          - Quiz: chapters/05-bound-states-harmonic-oscillator/quiz.md
+          - Annotated References: chapters/05-bound-states-harmonic-oscillator/references.md
+      - '6. Wave Packets, Scattering, and Tunneling':
+          - Content: chapters/06-wave-packets-scattering-tunneling/index.md
+          - Quiz: chapters/06-wave-packets-scattering-tunneling/quiz.md
+          - Annotated References: chapters/06-wave-packets-scattering-tunneling/references.md
+      - '7. Hilbert Space, Operators, and Uncertainty':
+          - Content: chapters/07-hilbert-space-operators-uncertainty/index.md
+          - Quiz: chapters/07-hilbert-space-operators-uncertainty/quiz.md
+          - Annotated References: chapters/07-hilbert-space-operators-uncertainty/references.md
+      - '8. Measurement, Time Evolution, and Symmetry':
+          - Content: chapters/08-measurement-time-evolution-symmetry/index.md
+          - Quiz: chapters/08-measurement-time-evolution-symmetry/quiz.md
+          - Annotated References: chapters/08-measurement-time-evolution-symmetry/references.md
+      - '9. Three Dimensions and the Hydrogen Atom':
+          - Content: chapters/09-three-dimensions-hydrogen-atom/index.md
+          - Quiz: chapters/09-three-dimensions-hydrogen-atom/quiz.md
+          - Annotated References: chapters/09-three-dimensions-hydrogen-atom/references.md
+      - '10. Angular Momentum and Spin':
+          - Content: chapters/10-angular-momentum-spin/index.md
+          - Quiz: chapters/10-angular-momentum-spin/quiz.md
+          - Annotated References: chapters/10-angular-momentum-spin/references.md
+      - '11. Two-State Systems and Magnetic Resonance':
+          - Content: chapters/11-two-state-systems-magnetic-resonance/index.md
+          - Quiz: chapters/11-two-state-systems-magnetic-resonance/quiz.md
+          - Annotated References: chapters/11-two-state-systems-magnetic-resonance/references.md
+      - '12. Identical Particles and Atomic Structure':
+          - Content: chapters/12-identical-particles-atomic-structure/index.md
+          - Quiz: chapters/12-identical-particles-atomic-structure/quiz.md
+          - Annotated References: chapters/12-identical-particles-atomic-structure/references.md
+      - '13. Entanglement, Bell Inequalities, and Decoherence':
+          - Content: chapters/13-entanglement-bell-decoherence/index.md
+          - Quiz: chapters/13-entanglement-bell-decoherence/quiz.md
+          - Annotated References: chapters/13-entanglement-bell-decoherence/references.md
+      - '14. Perturbation, Variational, and WKB Methods':
+          - Content: chapters/14-perturbation-variational-wkb/index.md
+          - Quiz: chapters/14-perturbation-variational-wkb/quiz.md
+          - Annotated References: chapters/14-perturbation-variational-wkb/references.md
+      - '15. Transitions, Radiation, and Scattering Theory':
+          - Content: chapters/15-transitions-radiation-scattering/index.md
+          - Quiz: chapters/15-transitions-radiation-scattering/quiz.md
+          - Annotated References: chapters/15-transitions-radiation-scattering/references.md
+      - '16. Quantum Mechanics at Work':
+          - Content: chapters/16-quantum-mechanics-at-work/index.md
+          - Quiz: chapters/16-quantum-mechanics-at-work/quiz.md
+          - Annotated References: chapters/16-quantum-mechanics-at-work/references.md
+      - '17. Quantum Sensing: Limits and Methods':
+          - Content: chapters/17-quantum-sensing-limits-methods/index.md
+          - Quiz: chapters/17-quantum-sensing-limits-methods/quiz.md
+          - Annotated References: chapters/17-quantum-sensing-limits-methods/references.md
+      - '18. Quantum Sensors: Clocks, Atoms, and Products':
+          - Content: chapters/18-quantum-sensors-clocks-products/index.md
+          - Quiz: chapters/18-quantum-sensors-clocks-products/quiz.md
+          - Annotated References: chapters/18-quantum-sensors-clocks-products/references.md
+      - '19. Quantum Computing: Qubits, Algorithms, and Barriers':
+          - Content: chapters/19-quantum-computing-qubits-barriers/index.md
+          - Quiz: chapters/19-quantum-computing-qubits-barriers/quiz.md
+          - Annotated References: chapters/19-quantum-computing-qubits-barriers/references.md
+      - '20. The Economics of Quantum Computing: Testing the Claims':
+          - Content: chapters/20-economics-of-quantum-computing/index.md
+          - Quiz: chapters/20-economics-of-quantum-computing/quiz.md
+          - Annotated References: chapters/20-economics-of-quantum-computing/references.md
 
   - Learning Graph:
       - Introduction: learning-graph/index.md
@@ -62,31 +122,115 @@ nav:
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
       - Glossary Quality Report: learning-graph/glossary-quality-report.md
+      - FAQ Quality Report: learning-graph/faq-quality-report.md
+      - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
+      - Quiz Generation Report: learning-graph/quiz-generation-report.md
       - Mascot Test: learning-graph/mascot-test.md
 
   - MicroSims:
       - List of MicroSims: sims/index.md
       - Learning Graph Viewer: sims/graph-viewer/index.md
       - "A Point in Phase Space": sims/phase-space-point/index.md
+      - "Angular Momentum Cones": sims/angular-momentum-cone-model/index.md
+      - "Angular Momentum Ladder Explorer": sims/angular-momentum-ladder-explorer/index.md
+      - "Atom Interferometer Gravimeter": sims/atom-interferometer-gravimeter-phase/index.md
+      - "Band and Gap Finder": sims/delta-comb-band-gap-finder/index.md
+      - "Band Gap and Carrier Excitation Explorer": sims/band-gap-carrier-excitation-explorer/index.md
+      - "Barrier and Well Transmission Explorer": sims/barrier-well-transmission-resonance/index.md
       - "Blackbody Spectrum and the Ultraviolet Catastrophe": sims/blackbody-radiation/index.md
+      - "Bloch Sphere Gate Predictor": sims/bloch-sphere-gate-predictor/index.md
+      - "Bloch Sphere Spin State Explorer": sims/bloch-sphere-spin-state-explorer/index.md
       - "Bohr Model of Hydrogen": sims/bohr-model-transitions/index.md
+      - "Born Approximation for a Screened Potential": sims/born-yukawa-cross-section-explorer/index.md
+      - "Born Rule Position Sampler": sims/born-rule-position-sampler/index.md
+      - "Boundary Conditions Select the Energy": sims/box-energy-boundary-hunter/index.md
+      - "Box Levels and Degeneracy": sims/cuboid-box-degeneracy-ladder/index.md
+      - "Choosing a Model Potential": sims/model-potential-gallery/index.md
+      - "CHSH Bell Test Laboratory": sims/chsh-bell-test-laboratory/index.md
       - "Classical Oscillator and Phase Space": sims/phase-space-explorer/index.md
+      - "Coherent and Squeezed State Explorer": sims/coherent-squeezed-state-explorer/index.md
+      - "Complex Basis Expansion Explorer": sims/complex-basis-expansion-explorer/index.md
       - "Compton Scattering": sims/compton-scattering/index.md
       - "De Broglie Wavelength Comparator": sims/de-broglie-calculator/index.md
+      - "Divergence and Curl Field Probe": sims/divergence-curl-field-probe/index.md
+      - "Does Order Matter?": sims/operator-order-commutator-lab/index.md
+      - "Effective Potential and Turning Points": sims/centrifugal-barrier-turning-points/index.md
+      - "Eigenvector Direction Hunt": sims/eigenvector-direction-hunt/index.md
       - "Electromagnetic Wave Explorer": sims/electromagnetic-wave-explorer/index.md
       - "Electron Diffraction Through Graphite": sims/electron-diffraction/index.md
+      - "Energy Outcome Moment Lab": sims/energy-outcome-moment-lab/index.md
+      - "Exchange Symmetry in a Two-Particle Well": sims/exchange-symmetry-two-particle-well/index.md
+      - "Expected Value Break-Even Explorer": sims/quantum-program-breakeven-explorer/index.md
+      - "Fermi Sea Filling Explorer": sims/fermi-sea-filling-explorer/index.md
+      - "Finite Square Well Graphical Solver": sims/finite-square-well-graphical-solver/index.md
       - "Franck-Hertz Experiment (Mercury Vapor)": sims/franck-hertz/index.md
+      - "Functions as Vectors": sims/hilbert-basis-expansion-builder/index.md
+      - "Gaussian Position and Momentum Explorer": sims/gaussian-position-momentum-pair/index.md
+      - "Gaussian Wave Packet Spreading": sims/gaussian-packet-spreading/index.md
+      - "Hermitian, Unitary, or Neither": sims/hermitian-unitary-matrix-sorter/index.md
       - "Hydrogen Spectral Lines": sims/hydrogen-spectral-lines/index.md
       - "Interaction-Free Measurement: The Bomb Tester": sims/interaction-free-bomb-tester/index.md
+      - "Ket, Bra, and Bracket Lab": sims/ket-bra-inner-product-lab/index.md
+      - "Kronig-Penney Band Finder": sims/kronig-penney-band-finder/index.md
+      - "Ladder Operator Matrix Element Trainer": sims/ladder-operator-matrix-trainer/index.md
+      - "Laser Threshold Explorer": sims/laser-cavity-threshold-explorer/index.md
+      - "Legendre Polynomial Explorer": sims/legendre-node-counting-plot/index.md
+      - "Linear Operator and Eigenvector Explorer": sims/real-operator-eigendirection-finder/index.md
       - "Mach-Zehnder Interferometer, One Photon at a Time": sims/mach-zehnder-interferometer/index.md
+      - "MRI Gradient Position Decoder": sims/mri-gradient-position-decoder/index.md
+      - "One State, Two Bases": sims/two-basis-component-rotator/index.md
+      - "Orbital Cross Sections": sims/hydrogen-orbital-slice-identifier/index.md
+      - "Oscillator Eigenstates and the Classical Limit": sims/oscillator-eigenstate-classical-limit/index.md
+      - "Perturbative Versus Exact Driven Transition": sims/perturbative-versus-exact-transition-probability/index.md
       - "Photoelectric Effect Laboratory": sims/photoelectric-effect/index.md
+      - "PN Junction Bias Predictor": sims/pn-junction-bias-predictor/index.md
+      - "Poisson Bracket Conservation Probe": sims/poisson-bracket-conservation-probe/index.md
+      - "Projectors and Completeness": sims/projector-completeness-resolver/index.md
+      - "Quantum Claim Audit Bench": sims/quantum-claim-audit-bench/index.md
+      - "Qubit Decay on the Bloch Sphere": sims/qubit-t1-t2-bloch-decay/index.md
+      - "Rabi Oscillation Pulse Laboratory": sims/rabi-oscillation-pulse-laboratory/index.md
+      - "Radial Wavefunction Explorer": sims/hydrogen-radial-density-comparator/index.md
+      - "Ramsey Fringes and Spin Echo": sims/ramsey-fringe-spin-echo-lab/index.md
+      - "Relative and Global Phase Explorer": sims/relative-global-phase-explorer/index.md
       - "Rutherford Scattering from a Gold Nucleus": sims/rutherford-scattering/index.md
+      - "Scanning Tunneling Microscope Line Scan": sims/stm-constant-current-line-scan/index.md
+      - "Sensitivity Budget Workbench": sims/sensor-sensitivity-budget-workbench/index.md
+      - "Sensor Noise Scaling Challenge": sims/quantum-sensor-noise-scaling/index.md
+      - "Separation of the Central-Force Problem": sims/central-potential-separation-flow/index.md
+      - "Sequential Measurement Bench": sims/sequential-projective-measurement-bench/index.md
+      - "Shooting for Allowed Wave Numbers": sims/boundary-value-shooting-method/index.md
+      - "Shooting Method Eigenvalue Lab": sims/shooting-method-eigenvalue-lab/index.md
+      - "Spectral Decomposition and Measurement Statistics": sims/spectral-born-rule-sampler/index.md
+      - "Spherical Harmonic Shapes": sims/spherical-harmonic-shape-viewer/index.md
+      - "Spherical Volume Element": sims/spherical-volume-element-probe/index.md
+      - "Square Box Degeneracy Breaker": sims/box-symmetry-degeneracy-splitter/index.md
+      - "Square Wave Harmonic Builder": sims/square-wave-harmonic-builder/index.md
+      - "Stern-Gerlach Analyzer Chain": sims/stern-gerlach-analyzer-chain/index.md
+      - "Subshell Filling and the Periodic Table": sims/subshell-filling-periodic-table-builder/index.md
+      - "Superposition Slosh": sims/well-superposition-slosh-timer/index.md
+      - "Superposition Sloshing and Probability Current": sims/superposition-sloshing-current/index.md
+      - "Surface Code Overhead Calculator": sims/surface-code-overhead-calculator/index.md
       - "The Classical Atom Collapses": sims/classical-atom-collapse/index.md
+      - "Two Pictures, One Prediction": sims/spin-precession-picture-switch/index.md
       - "Two Slits, One Particle at a Time": sims/two-slit-single-particle/index.md
+      - "Two-Amplitude Phasor Adder": sims/two-amplitude-phasor-adder/index.md
+      - "Two-Level Avoided Crossing Explorer": sims/two-level-avoided-crossing-explorer/index.md
+      - "Two-Qubit Circuit Predictor": sims/two-qubit-circuit-outcome-predictor/index.md
       - "Two-Source Wave Interference": sims/two-source-interference/index.md
+      - "Two-State Sloshing in a Box": sims/box-superposition-sloshing/index.md
+      - "Uncertainty Product Explorer": sims/uncertainty-product-state-explorer/index.md
+      - "Unitary Evolution from a Matrix Exponential": sims/matrix-exponential-spin-rotation/index.md
+      - "Variational Trial Wavefunction Tuner": sims/variational-trial-wavefunction-tuner/index.md
+      - "Watched Pot Calculator": sims/quantum-zeno-survival-curve/index.md
+      - "Wave Packet Width Trade-Off": sims/gaussian-packet-width-tradeoff/index.md
+      - "Wavefunction Density Interval Explorer": sims/wavefunction-density-interval-explorer/index.md
+      - "When Does a Packet Behave Classically?": sims/ehrenfest-packet-versus-newton/index.md
       - "Why Energy Steps Silence High Frequencies": sims/planck-quantization/index.md
+      - "WKB Phase Area Quantization": sims/wkb-phase-area-quantization/index.md
 
   - Glossary: glossary.md
+  - References: references.md
+  - FAQ: faq.md
   - License: license.md
   - Contact: contact.md
 
@@ -97,9 +241,8 @@ theme:
   variant: classic
   # overrides/main.html adds the social preview meta tags.
   custom_dir: overrides
-  # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
-  # logo: img/logo.png
-  # favicon: img/favicon.ico
+  logo: img/mascot/neutral-head.png
+  favicon: img/favicon.ico
   palette:
     primary: 'indigo'
     accent: 'orange'

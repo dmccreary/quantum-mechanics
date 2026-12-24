@@ -141,12 +141,16 @@ A **quantum gravimeter** drops cold atoms and reads \( g \) from the interferome
 
 #### Diagram: Atom Interferometer Gravimeter
 
+<iframe src="../../sims/atom-interferometer-gravimeter-phase/main.html" width="100%" height="605px" scrolling="no"></iframe>
+
+[Run the Atom Interferometer Gravimeter MicroSim Fullscreen](../../sims/atom-interferometer-gravimeter-phase/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Atom Interferometer Gravimeter</summary>
 Type: microsim
 **sim-id:** atom-interferometer-gravimeter-phase<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the interferometer phase and the smallest detectable change in gravity from the free-fall time and phase noise.
@@ -250,12 +254,16 @@ The unrounded sum of squares is \( 5^2+8^2+20^2+12^2=633 \), giving \( \sqrt{633
 
 #### Diagram: Sensitivity Budget Workbench
 
+<iframe src="../../sims/sensor-sensitivity-budget-workbench/main.html" width="100%" height="625px" scrolling="no"></iframe>
+
+[Run the Sensitivity Budget Workbench MicroSim Fullscreen](../../sims/sensor-sensitivity-budget-workbench/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Sensitivity Budget Workbench</summary>
 Type: microsim
 **sim-id:** sensor-sensitivity-budget-workbench<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** prioritize<br/>
 **Learning Objective:** The learner will prioritize noise-reduction projects by their effect on total noise per unit cost.
@@ -321,3 +329,5 @@ To judge whether an instrument justifies its cost, write down the task, the clas
     You can now write a sensitivity budget, rank the fixes and ask what evidence separates a demonstration from a product. Those are exactly the tools the next two chapters turn on computing.
 
 [Next: Quantum Computing: Qubits, Algorithms, and Barriers](../19-quantum-computing-qubits-barriers/index.md)
+
+[See Annotated References](./references.md)

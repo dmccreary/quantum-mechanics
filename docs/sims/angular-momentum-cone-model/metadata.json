@@ -1,0 +1,18 @@
+{
+  "title": "Angular Momentum Cones",
+  "description": "calculate the angle between the angular momentum cone and the z axis from ℓ and m",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the angle between the angular momentum cone and the z axis from ℓ and m"
+  },
+  "library": "p5.js",
+  "canvasHeight": 579
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Bloch Sphere Gate Predictor",
+  "description": "calculate the probability of measuring 0 after a sequence of single-qubit gates applied to the state 0",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the probability of measuring 0 after a sequence of single-qubit gates applied to the state 0"
+  },
+  "library": "p5.js",
+  "canvasHeight": 544
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Superposition Sloshing and Probability Current",
+  "description": "explain how the relative phase of two stationary states produces oscillating probability density and current",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "explain how the relative phase of two stationary states produces oscillating probability density and current"
+  },
+  "library": "p5.js",
+  "canvasHeight": 649
+}

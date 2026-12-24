@@ -1,0 +1,18 @@
+{
+  "title": "Atom Interferometer Gravimeter",
+  "description": "calculate the interferometer phase and the smallest detectable change in gravity from the free-fall time and phase noise",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the interferometer phase and the smallest detectable change in gravity from the free-fall time and phase noise"
+  },
+  "library": "p5.js",
+  "canvasHeight": 601
+}

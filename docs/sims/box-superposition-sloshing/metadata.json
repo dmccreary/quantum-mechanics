@@ -1,0 +1,18 @@
+{
+  "title": "Two-State Sloshing in a Box",
+  "description": "explain why a superposition of two separated solutions has a time-dependent probability density while each solution alone does not",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "explain why a superposition of two separated solutions has a time-dependent probability density while each solution alone does not"
+  },
+  "library": "p5.js",
+  "canvasHeight": 546
+}

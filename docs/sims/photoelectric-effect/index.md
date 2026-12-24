@@ -1,6 +1,6 @@
 ---
 title: "Photoelectric Effect Laboratory"
-description: "determine the maximum electron kinetic energy from frequency and work function"
+description: "Determine the maximum electron kinetic energy from frequency and work function"
 status: built
 ---
 

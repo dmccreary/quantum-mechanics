@@ -1,6 +1,6 @@
 ---
 title: "Two-Source Wave Interference"
-description: "compare the intensity at a point with the difference of its two path lengths"
+description: "Compare the intensity at a point with the difference of its two path lengths"
 status: built
 ---
 

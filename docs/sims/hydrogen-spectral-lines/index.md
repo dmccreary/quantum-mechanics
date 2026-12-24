@@ -1,6 +1,6 @@
 ---
 title: "Hydrogen Spectral Lines"
-description: "predict which hydrogen transitions give visible, ultraviolet or infrared lines"
+description: "Predict which hydrogen transitions give visible, ultraviolet or infrared lines"
 status: built
 ---
 

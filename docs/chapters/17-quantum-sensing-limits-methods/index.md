@@ -134,12 +134,16 @@ The catch is decoherence. A state that accumulates phase \( N \) times faster ca
 
 #### Diagram: Sensor Noise Scaling Challenge
 
+<iframe src="../../sims/quantum-sensor-noise-scaling/main.html" width="100%" height="568px" scrolling="no"></iframe>
+
+[Run the Sensor Noise Scaling Challenge MicroSim Fullscreen](../../sims/quantum-sensor-noise-scaling/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Sensor Noise Scaling Challenge</summary>
 Type: microsim
 **sim-id:** quantum-sensor-noise-scaling<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate phase uncertainty at the standard quantum limit and the Heisenberg limit for a given number of probes and repetitions.
@@ -222,12 +226,16 @@ Often the ensemble dephases only because each member sees a slightly different b
 
 #### Diagram: Ramsey Fringes and Spin Echo
 
+<iframe src="../../sims/ramsey-fringe-spin-echo-lab/main.html" width="100%" height="608px" scrolling="no"></iframe>
+
+[Run the Ramsey Fringes and Spin Echo MicroSim Fullscreen](../../sims/ramsey-fringe-spin-echo-lab/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Ramsey Fringes and Spin Echo</summary>
 Type: microsim
 **sim-id:** ramsey-fringe-spin-echo-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** differentiate<br/>
 **Learning Objective:** The learner will differentiate the effects of free evolution time, decoherence and a spin echo pulse on an ensemble's fringe signal.
@@ -356,3 +364,5 @@ A fair comparison fixes the task and then checks:
     Given a particle number, a coherence time and an averaging time, you can now compute a noise floor and compare it with a rival instrument. That single calculation filters out a surprising number of claims.
 
 [Next: Quantum Sensors: Clocks, Atoms, and Products](../18-quantum-sensors-clocks-products/index.md)
+
+[See Annotated References](./references.md)

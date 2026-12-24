@@ -1,0 +1,18 @@
+{
+  "title": "Finite Square Well Graphical Solver",
+  "description": "calculate the number of bound states of a finite square well from its depth and width",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the number of bound states of a finite square well from its depth and width"
+  },
+  "library": "p5.js",
+  "canvasHeight": 619
+}

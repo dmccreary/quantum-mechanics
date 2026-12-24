@@ -1,0 +1,18 @@
+{
+  "title": "Rabi Oscillation Pulse Laboratory",
+  "description": "demonstrate pulses that move a spin to three target states by choosing pulse duration, detuning and drive phase",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "demonstrate pulses that move a spin to three target states by choosing pulse duration, detuning and drive phase"
+  },
+  "library": "p5.js",
+  "canvasHeight": 590
+}

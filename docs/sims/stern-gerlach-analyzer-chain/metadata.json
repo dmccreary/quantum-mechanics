@@ -1,0 +1,18 @@
+{
+  "title": "Stern-Gerlach Analyzer Chain",
+  "description": "predict the fraction of spin one-half atoms reaching each output of a chain of up to three tilted Stern-Gerlach analyzers",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "predict the fraction of spin one-half atoms reaching each output of a chain of up to three tilted Stern-Gerlach analyzers"
+  },
+  "library": "p5.js",
+  "canvasHeight": 646
+}

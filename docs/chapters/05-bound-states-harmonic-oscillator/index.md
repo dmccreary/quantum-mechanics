@@ -140,12 +140,16 @@ Every level lies below its infinite-well partner, because the wavefunction leaks
 
 #### Diagram: Finite Square Well Graphical Solver
 
+<iframe src="../../sims/finite-square-well-graphical-solver/main.html" width="100%" height="623px" scrolling="no"></iframe>
+
+[Run the Finite Square Well Graphical Solver MicroSim Fullscreen](../../sims/finite-square-well-graphical-solver/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Finite Square Well Graphical Solver</summary>
 Type: microsim
 **sim-id:** finite-square-well-graphical-solver<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the number of bound states of a finite square well from its depth and width.
@@ -239,12 +243,16 @@ At a wrong energy the solution blows up at large \( x \), upward on one side of 
 
 #### Diagram: Shooting Method Eigenvalue Lab
 
+<iframe src="../../sims/shooting-method-eigenvalue-lab/main.html" width="100%" height="699px" scrolling="no"></iframe>
+
+[Run the Shooting Method Eigenvalue Lab MicroSim Fullscreen](../../sims/shooting-method-eigenvalue-lab/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Shooting Method Eigenvalue Lab</summary>
 Type: microsim
 **sim-id:** shooting-method-eigenvalue-lab<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** execute<br/>
 **Learning Objective:** The learner will execute a bracketing search with the shooting method to find the three lowest energies of a symmetric potential to within 0.01.
@@ -303,12 +311,16 @@ A classical oscillator with energy \( E \) stays between turning points \( \pm\s
 
 #### Diagram: Oscillator Eigenstates and the Classical Limit
 
+<iframe src="../../sims/oscillator-eigenstate-classical-limit/main.html" width="100%" height="584px" scrolling="no"></iframe>
+
+[Run the Oscillator Eigenstates and the Classical Limit MicroSim Fullscreen](../../sims/oscillator-eigenstate-classical-limit/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Oscillator Eigenstates and the Classical Limit</summary>
 Type: microsim
 **sim-id:** oscillator-eigenstate-classical-limit<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
 **Learning Objective:** The learner will compare quantum and classical position distributions of an oscillator at low and high quantum numbers.
@@ -394,12 +406,16 @@ Only the ground state is a minimum-uncertainty state. Off-diagonal elements are 
 
 #### Diagram: Ladder Operator Matrix Element Trainer
 
+<iframe src="../../sims/ladder-operator-matrix-trainer/main.html" width="100%" height="596px" scrolling="no"></iframe>
+
+[Run the Ladder Operator Matrix Element Trainer MicroSim Fullscreen](../../sims/ladder-operator-matrix-trainer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Ladder Operator Matrix Element Trainer</summary>
 Type: microsim
 **sim-id:** ladder-operator-matrix-trainer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the result of a product of ladder operators acting on an oscillator state, giving the final level and the numerical coefficient.
@@ -479,3 +495,5 @@ The levels are equally spaced, so every allowed \( n \to n-1 \) transition emits
     You can now find bound levels by matching, by shooting and by algebra, and you can evaluate oscillator matrix elements without a single integral. That ladder trick returns for angular momentum, and the math checks out.
 
 [Next: Wave Packets, Scattering, and Tunneling](../06-wave-packets-scattering-tunneling/index.md)
+
+[See Annotated References](./references.md)

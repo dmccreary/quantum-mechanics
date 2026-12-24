@@ -1,0 +1,18 @@
+{
+  "title": "Subshell Filling and the Periodic Table",
+  "description": "use the Pauli principle, the n+l filling order and Hund's first rule to build ground-state configurations of light elements",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "use the Pauli principle, the n+l filling order and Hund's first rule to build ground-state configurations of light elements"
+  },
+  "library": "p5.js",
+  "canvasHeight": 579
+}

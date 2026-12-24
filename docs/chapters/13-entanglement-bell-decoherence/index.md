@@ -157,12 +157,16 @@ A measured \( S \) comes from a finite number of pairs, so it carries a **standa
 
 #### Diagram: CHSH Bell Test Laboratory
 
+<iframe src="../../sims/chsh-bell-test-laboratory/main.html" width="100%" height="643px" scrolling="no"></iframe>
+
+[Run the CHSH Bell Test Laboratory MicroSim Fullscreen](../../sims/chsh-bell-test-laboratory/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>CHSH Bell Test Laboratory</summary>
 Type: microsim
 **sim-id:** chsh-bell-test-laboratory<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 **Learning Objective:** The learner will judge whether a set of simulated coincidence data is compatible with a local hidden-variable model, using the CHSH bound and the statistical uncertainty.
@@ -269,12 +273,16 @@ where \( T_\phi \) covers pure dephasing, random shifts of the level spacing tha
 
 #### Diagram: Qubit Decay on the Bloch Sphere
 
+<iframe src="../../sims/qubit-t1-t2-bloch-decay/main.html" width="100%" height="639px" scrolling="no"></iframe>
+
+[Run the Qubit Decay on the Bloch Sphere MicroSim Fullscreen](../../sims/qubit-t1-t2-bloch-decay/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Qubit Decay on the Bloch Sphere</summary>
 Type: microsim
 **sim-id:** qubit-t1-t2-bloch-decay<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** infer<br/>
 **Learning Objective:** The learner will infer the relative sizes of T1 and T2 from the path of a decaying Bloch vector.
@@ -323,3 +331,5 @@ Type: microsim
     You can now tell a superposition from a mixture on paper, compute a CHSH value and estimate how coherence decays. Few ideas in physics have been tested this hard, and the math checks out.
 
 [Next: Perturbation, Variational, and WKB Methods](../14-perturbation-variational-wkb/index.md)
+
+[See Annotated References](./references.md)

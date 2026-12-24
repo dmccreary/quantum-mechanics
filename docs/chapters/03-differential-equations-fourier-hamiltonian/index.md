@@ -114,12 +114,16 @@ Accuracy is not the only concern. Applied to an oscillator of angular frequency 
 
 #### Diagram: Shooting for Allowed Wave Numbers
 
+<iframe src="../../sims/boundary-value-shooting-method/main.html" width="100%" height="526px" scrolling="no"></iframe>
+
+[Run the Shooting for Allowed Wave Numbers MicroSim Fullscreen](../../sims/boundary-value-shooting-method/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Shooting for Allowed Wave Numbers</summary>
 Type: microsim
 **sim-id:** boundary-value-shooting-method<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** solve<br/>
 **Learning Objective:** The learner will solve a two-point eigenvalue problem by adjusting a trial wave number until the far boundary condition is met to within 0.02.
@@ -249,12 +253,16 @@ Each state alone has a density that never changes. Their sum sloshes from side t
 
 #### Diagram: Two-State Sloshing in a Box
 
+<iframe src="../../sims/box-superposition-sloshing/main.html" width="100%" height="550px" scrolling="no"></iframe>
+
+[Run the Two-State Sloshing in a Box MicroSim Fullscreen](../../sims/box-superposition-sloshing/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Two-State Sloshing in a Box</summary>
 Type: microsim
 **sim-id:** box-superposition-sloshing<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** explain<br/>
 **Learning Objective:** The learner will explain why a superposition of two separated solutions has a time-dependent probability density while each solution alone does not.
@@ -317,12 +325,16 @@ The average error falls steadily, yet near each jump the partial sums overshoot 
 
 #### Diagram: Square Wave Harmonic Builder
 
+<iframe src="../../sims/square-wave-harmonic-builder/main.html" width="100%" height="645px" scrolling="no"></iframe>
+
+[Run the Square Wave Harmonic Builder MicroSim Fullscreen](../../sims/square-wave-harmonic-builder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Square Wave Harmonic Builder</summary>
 Type: microsim
 **sim-id:** square-wave-harmonic-builder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/microsims/tree/main/docs/sims/fourier<br/>
 **Bloom Level:** Create<br/>
 **Bloom Verb:** construct<br/>
@@ -424,12 +436,16 @@ This is the smallest product any state can have, as a later chapter proves. For 
 
 #### Diagram: Wave Packet Width Trade-Off
 
+<iframe src="../../sims/gaussian-packet-width-tradeoff/main.html" width="100%" height="576px" scrolling="no"></iframe>
+
+[Run the Wave Packet Width Trade-Off MicroSim Fullscreen](../../sims/gaussian-packet-width-tradeoff/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Wave Packet Width Trade-Off</summary>
 Type: microsim
 **sim-id:** gaussian-packet-width-tradeoff<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** infer<br/>
 **Learning Objective:** The learner will infer how the width and center of a Fourier transform change when a Gaussian packet's width and carrier wave number change.
@@ -534,12 +550,16 @@ You can verify the first quantum entry now: \( \hat{x}\hat{p}\psi - \hat{p}\hat{
 
 #### Diagram: Poisson Bracket Conservation Probe
 
+<iframe src="../../sims/poisson-bracket-conservation-probe/main.html" width="100%" height="570px" scrolling="no"></iframe>
+
+[Run the Poisson Bracket Conservation Probe MicroSim Fullscreen](../../sims/poisson-bracket-conservation-probe/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Poisson Bracket Conservation Probe</summary>
 Type: microsim
 **sim-id:** poisson-bracket-conservation-probe<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine six phase-space functions of a harmonic oscillator and determine from their Poisson brackets with H which are conserved.
@@ -595,3 +615,5 @@ Type: microsim
     You can now solve a two-wall eigenvalue problem, build its time-dependent superpositions and move between position and wave-number pictures. Those are the working moves of one-dimensional quantum mechanics, and the math checks out.
 
 [Next: The Wavefunction and the Schrödinger Equation](../04-wavefunction-schrodinger-equation/index.md)
+
+[See Annotated References](./references.md)

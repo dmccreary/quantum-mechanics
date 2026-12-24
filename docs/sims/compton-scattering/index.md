@@ -1,6 +1,6 @@
 ---
 title: "Compton Scattering"
-description: "calculate the wavelength shift of a scattered photon as a function of angle"
+description: "Calculate the wavelength shift of a scattered photon as a function of angle"
 status: built
 ---
 

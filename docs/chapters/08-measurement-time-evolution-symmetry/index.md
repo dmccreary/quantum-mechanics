@@ -117,12 +117,16 @@ Real detectors are often not projective. A photodetector absorbs the photon it c
 
 #### Diagram: Sequential Measurement Bench
 
+<iframe src="../../sims/sequential-projective-measurement-bench/main.html" width="100%" height="568px" scrolling="no"></iframe>
+
+[Run the Sequential Measurement Bench MicroSim Fullscreen](../../sims/sequential-projective-measurement-bench/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Sequential Measurement Bench</summary>
 Type: microsim
 **sim-id:** sequential-projective-measurement-bench<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the probability and post-measurement state for sequences of projective measurements on a three-state system.
@@ -190,12 +194,16 @@ A **repeated measurement** of the same observable, made immediately, returns the
 
 #### Diagram: Watched Pot Calculator
 
+<iframe src="../../sims/quantum-zeno-survival-curve/main.html" width="100%" height="582px" scrolling="no"></iframe>
+
+[Run the Watched Pot Calculator MicroSim Fullscreen](../../sims/quantum-zeno-survival-curve/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Watched Pot Calculator</summary>
 Type: chart
 **sim-id:** quantum-zeno-survival-curve<br/>
 **Library:** Chart.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** infer<br/>
 **Learning Objective:** The learner will infer the trend of the survival probability as the number of intermediate measurements grows.
@@ -281,12 +289,16 @@ The charge oscillates with amplitude \( 0.180 \) nm and period \( h/3E_1 = 3.67 
 
 #### Diagram: Superposition Slosh
 
+<iframe src="../../sims/well-superposition-slosh-timer/main.html" width="100%" height="625px" scrolling="no"></iframe>
+
+[Run the Superposition Slosh MicroSim Fullscreen](../../sims/well-superposition-slosh-timer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Superposition Slosh</summary>
 Type: microsim
 **sim-id:** well-superposition-slosh-timer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the oscillation period of the probability density for a two-state superposition in an infinite well.
@@ -361,12 +373,16 @@ The solution is \( \sigma_x(t) = \sigma_x\cos\omega t - \sigma_y\sin\omega t \).
 
 #### Diagram: Two Pictures, One Prediction
 
+<iframe src="../../sims/spin-precession-picture-switch/main.html" width="100%" height="599px" scrolling="no"></iframe>
+
+[Run the Two Pictures, One Prediction MicroSim Fullscreen](../../sims/spin-precession-picture-switch/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Two Pictures, One Prediction</summary>
 Type: microsim
 **sim-id:** spin-precession-picture-switch<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
 **Learning Objective:** The learner will compare the Schrödinger and Heisenberg descriptions of spin precession and identify which objects move in each.
@@ -445,12 +461,16 @@ The **classical limit** is the regime in which quantum predictions reproduce cla
 
 #### Diagram: When Does a Packet Behave Classically?
 
+<iframe src="../../sims/ehrenfest-packet-versus-newton/main.html" width="100%" height="599px" scrolling="no"></iframe>
+
+[Run the When Does a Packet Behave Classically? MicroSim Fullscreen](../../sims/ehrenfest-packet-versus-newton/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>When Does a Packet Behave Classically?</summary>
 Type: microsim
 **sim-id:** ehrenfest-packet-versus-newton<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Evaluate<br/>
 **Bloom Verb:** judge<br/>
 **Learning Objective:** The learner will judge whether a wave packet's mean position will track the Newtonian trajectory in a given potential.
@@ -561,12 +581,16 @@ The link between **symmetry and degeneracy** is this: if two symmetries commute 
 
 #### Diagram: Square Box Degeneracy Breaker
 
+<iframe src="../../sims/box-symmetry-degeneracy-splitter/main.html" width="100%" height="595px" scrolling="no"></iframe>
+
+[Run the Square Box Degeneracy Breaker MicroSim Fullscreen](../../sims/box-symmetry-degeneracy-splitter/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Square Box Degeneracy Breaker</summary>
 Type: microsim
 **sim-id:** box-symmetry-degeneracy-splitter<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** attribute<br/>
 **Learning Objective:** The learner will attribute each degeneracy in a two-dimensional box to exchange symmetry or to an accidental coincidence.
@@ -633,12 +657,16 @@ Between them lies a 1.38 eV gap. Bands and gaps of this origin separate metals f
 
 #### Diagram: Band and Gap Finder
 
+<iframe src="../../sims/delta-comb-band-gap-finder/main.html" width="100%" height="623px" scrolling="no"></iframe>
+
+[Run the Band and Gap Finder MicroSim Fullscreen](../../sims/delta-comb-band-gap-finder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Band and Gap Finder</summary>
 Type: chart
 **sim-id:** delta-comb-band-gap-finder<br/>
 **Library:** Plotly<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine the Kronig-Penney condition to locate allowed bands and see how barrier strength changes them.
@@ -692,3 +720,5 @@ Type: chart
     You can now evolve a state, update it after a measurement, and read conservation laws and degeneracies straight from symmetry. You even got energy bands out of one commutator, and the math checks out.
 
 [Next: Three Dimensions and the Hydrogen Atom](../09-three-dimensions-hydrogen-atom/index.md)
+
+[See Annotated References](./references.md)

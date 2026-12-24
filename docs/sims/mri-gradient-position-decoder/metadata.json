@@ -1,0 +1,18 @@
+{
+  "title": "MRI Gradient Position Decoder",
+  "description": "calculate the position of a water sample from its resonance frequency offset in a known field gradient",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the position of a water sample from its resonance frequency offset in a known field gradient"
+  },
+  "library": "p5.js",
+  "canvasHeight": 579
+}

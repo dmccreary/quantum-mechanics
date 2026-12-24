@@ -1,0 +1,18 @@
+{
+  "title": "Relative and Global Phase Explorer",
+  "description": "distinguish phase changes that alter position probabilities from phase changes that do not, for a two-term superposition",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "distinguish phase changes that alter position probabilities from phase changes that do not, for a two-term superposition"
+  },
+  "library": "p5.js",
+  "canvasHeight": 532
+}

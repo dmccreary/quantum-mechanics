@@ -1,6 +1,6 @@
 ---
 title: "De Broglie Wavelength Comparator"
-description: "calculate matter wavelengths and judge when diffraction is observable"
+description: "Calculate matter wavelengths and judge when diffraction is observable"
 status: built
 ---
 

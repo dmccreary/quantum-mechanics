@@ -1,0 +1,18 @@
+{
+  "title": "Gaussian Wave Packet Spreading",
+  "description": "calculate the width of a free Gaussian electron packet at a given time from its initial width",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate the width of a free Gaussian electron packet at a given time from its initial width"
+  },
+  "library": "p5.js",
+  "canvasHeight": 642
+}

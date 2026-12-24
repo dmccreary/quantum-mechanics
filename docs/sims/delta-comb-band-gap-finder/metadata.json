@@ -1,0 +1,18 @@
+{
+  "title": "Band and Gap Finder",
+  "description": "examine the Kronig-Penney condition to locate allowed bands and see how barrier strength changes them",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "examine the Kronig-Penney condition to locate allowed bands and see how barrier strength changes them"
+  },
+  "library": "Plotly",
+  "canvasHeight": 619
+}

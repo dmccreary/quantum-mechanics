@@ -1,0 +1,18 @@
+{
+  "title": "Projectors and Completeness",
+  "description": "infer whether a set of projectors resolves the identity from the way the projected pieces add",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "infer whether a set of projectors resolves the identity from the way the projected pieces add"
+  },
+  "library": "p5.js",
+  "canvasHeight": 554
+}

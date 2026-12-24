@@ -1,6 +1,6 @@
 ---
 title: "Electromagnetic Wave Explorer"
-description: "explain how wavelength, frequency and field directions are related in a light wave"
+description: "Explain how wavelength, frequency and field directions are related in a light wave"
 status: built
 ---
 

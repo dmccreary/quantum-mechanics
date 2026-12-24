@@ -120,12 +120,16 @@ All energies scale as \( 1/L^2 \), so shrinking the box raises them. This is the
 
 #### Diagram: Box Levels and Degeneracy
 
+<iframe src="../../sims/cuboid-box-degeneracy-ladder/main.html" width="100%" height="600px" scrolling="no"></iframe>
+
+[Run the Box Levels and Degeneracy MicroSim Fullscreen](../../sims/cuboid-box-degeneracy-ladder/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Box Levels and Degeneracy</summary>
 Type: microsim
 **sim-id:** cuboid-box-degeneracy-ladder<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/semiconductor-physics-course/tree/main/docs/sims/particle-in-a-box-explorer<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -195,12 +199,16 @@ So \( C = 1/\sqrt{\pi a^3} \). The probability of \( r<a \) follows from the sam
 
 #### Diagram: Spherical Volume Element
 
+<iframe src="../../sims/spherical-volume-element-probe/main.html" width="100%" height="603px" scrolling="no"></iframe>
+
+[Run the Spherical Volume Element MicroSim Fullscreen](../../sims/spherical-volume-element-probe/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Spherical Volume Element</summary>
 Type: microsim
 **sim-id:** spherical-volume-element-probe<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/geometry-course/tree/main/docs/sims/volume-explorer<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
@@ -279,12 +287,16 @@ Adding the \( \phi \) term, \( -e^{i\phi}/\sin\theta \), the sum is \( (\cos^2\t
 
 #### Diagram: Separation of the Central-Force Problem
 
+<iframe src="../../sims/central-potential-separation-flow/main.html" width="100%" height="608px" scrolling="no"></iframe>
+
+[Run the Separation of the Central-Force Problem MicroSim Fullscreen](../../sims/central-potential-separation-flow/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Separation of the Central-Force Problem</summary>
 Type: workflow
 **sim-id:** central-potential-separation-flow<br/>
 **Library:** Mermaid<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** organize<br/>
 **Learning Objective:** The learner will organize the steps of separating the central-potential Schrödinger equation and the condition that quantizes each quantum number.
@@ -371,12 +383,16 @@ The algebra of these commutators alone also permits half-integer values. Single-
 
 #### Diagram: Angular Momentum Cones
 
+<iframe src="../../sims/angular-momentum-cone-model/main.html" width="100%" height="583px" scrolling="no"></iframe>
+
+[Run the Angular Momentum Cones MicroSim Fullscreen](../../sims/angular-momentum-cone-model/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Angular Momentum Cones</summary>
 Type: microsim
 **sim-id:** angular-momentum-cone-model<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the angle between the angular momentum cone and the z axis from ℓ and m.
@@ -438,12 +454,16 @@ They are orthogonal, \( \int_{-1}^{1}P_\ell P_{\ell'}du = 2\delta_{\ell\ell'}/(2
 
 #### Diagram: Legendre Polynomial Explorer
 
+<iframe src="../../sims/legendre-node-counting-plot/main.html" width="100%" height="594px" scrolling="no"></iframe>
+
+[Run the Legendre Polynomial Explorer MicroSim Fullscreen](../../sims/legendre-node-counting-plot/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Legendre Polynomial Explorer</summary>
 Type: chart
 **sim-id:** legendre-node-counting-plot<br/>
 **Library:** Plotly<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/functions/tree/main/docs/sims/polynomial-graph-explorer<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
@@ -496,12 +516,16 @@ A measurement of \( L_z \) gives \( \pm\hbar \), each with probability 1/2, neve
 
 #### Diagram: Spherical Harmonic Shapes
 
+<iframe src="../../sims/spherical-harmonic-shape-viewer/main.html" width="100%" height="600px" scrolling="no"></iframe>
+
+[Run the Spherical Harmonic Shapes MicroSim Fullscreen](../../sims/spherical-harmonic-shape-viewer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Spherical Harmonic Shapes</summary>
 Type: microsim
 **sim-id:** spherical-harmonic-shape-viewer<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** deconstruct<br/>
 **Learning Objective:** The learner will deconstruct a spherical harmonic shape into its values of ℓ and |m|.
@@ -568,12 +592,16 @@ For \( \ell\ge1 \), setting the derivative to zero gives a minimum at \( \rho = 
 
 #### Diagram: Effective Potential and Turning Points
 
+<iframe src="../../sims/centrifugal-barrier-turning-points/main.html" width="100%" height="642px" scrolling="no"></iframe>
+
+[Run the Effective Potential and Turning Points MicroSim Fullscreen](../../sims/centrifugal-barrier-turning-points/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Effective Potential and Turning Points</summary>
 Type: chart
 **sim-id:** centrifugal-barrier-turning-points<br/>
 **Library:** Plotly<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine the hydrogen effective potential to determine which energies are possible for a given ℓ and where the classical turning points lie.
@@ -733,12 +761,16 @@ It is defined with the electron mass; the length \( a \) used above is \( a_0 m_
 
 #### Diagram: Radial Wavefunction Explorer
 
+<iframe src="../../sims/hydrogen-radial-density-comparator/main.html" width="100%" height="628px" scrolling="no"></iframe>
+
+[Run the Radial Wavefunction Explorer MicroSim Fullscreen](../../sims/hydrogen-radial-density-comparator/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Radial Wavefunction Explorer</summary>
 Type: chart
 **sim-id:** hydrogen-radial-density-comparator<br/>
 **Library:** Plotly<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
 **Learning Objective:** The learner will compare radial wavefunctions and radial probability densities of hydrogen states by node count and peak position.
@@ -797,12 +829,16 @@ Each is a two-lobed shape along its axis with a nodal plane through the nucleus,
 
 #### Diagram: Orbital Cross Sections
 
+<iframe src="../../sims/hydrogen-orbital-slice-identifier/main.html" width="100%" height="573px" scrolling="no"></iframe>
+
+[Run the Orbital Cross Sections MicroSim Fullscreen](../../sims/hydrogen-orbital-slice-identifier/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Orbital Cross Sections</summary>
 Type: microsim
 **sim-id:** hydrogen-orbital-slice-identifier<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Template:** https://github.com/dmccreary/chemistry/tree/main/docs/sims/orbital-shape-visualizer<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** differentiate<br/>
@@ -909,3 +945,5 @@ For a stationary state, the time derivative of \( \langle\mathbf{r}\cdot\mathbf{
     You separated a three-dimensional equation, built the spherical harmonics, and derived the hydrogen spectrum from a series that had to stop. The math checks out, to the accuracy that fine structure will soon sharpen.
 
 [Next: Angular Momentum and Spin](../10-angular-momentum-spin/index.md)
+
+[See Annotated References](./references.md)

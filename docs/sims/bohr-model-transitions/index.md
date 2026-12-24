@@ -1,6 +1,6 @@
 ---
 title: "Bohr Model of Hydrogen"
-description: "calculate the photon energy and wavelength for a transition between Bohr levels"
+description: "Calculate the photon energy and wavelength for a transition between Bohr levels"
 status: built
 ---
 

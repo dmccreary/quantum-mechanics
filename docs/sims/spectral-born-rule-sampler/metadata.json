@@ -1,0 +1,18 @@
+{
+  "title": "Spectral Decomposition and Measurement Statistics",
+  "description": "calculate outcome probabilities and the expectation value of a 2×2 observable from its eigenvalues and projectors",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate outcome probabilities and the expectation value of a 2×2 observable from its eigenvalues and projectors"
+  },
+  "library": "p5.js",
+  "canvasHeight": 560
+}

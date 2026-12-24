@@ -102,12 +102,16 @@ A **single-qubit gate** is a unitary \( 2\times2 \) operator, physically a contr
 
 #### Diagram: Bloch Sphere Gate Predictor
 
+<iframe src="../../sims/bloch-sphere-gate-predictor/main.html" width="100%" height="548px" scrolling="no"></iframe>
+
+[Run the Bloch Sphere Gate Predictor MicroSim Fullscreen](../../sims/bloch-sphere-gate-predictor/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Bloch Sphere Gate Predictor</summary>
 Type: microsim
 **sim-id:** bloch-sphere-gate-predictor<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the probability of measuring 0 after a sequence of single-qubit gates applied to the state 0.
@@ -183,12 +187,16 @@ A **quantum circuit** is the program: initialize qubits, apply a sequence of gat
 
 #### Diagram: Two-Qubit Circuit Predictor
 
+<iframe src="../../sims/two-qubit-circuit-outcome-predictor/main.html" width="100%" height="589px" scrolling="no"></iframe>
+
+[Run the Two-Qubit Circuit Predictor MicroSim Fullscreen](../../sims/two-qubit-circuit-outcome-predictor/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Two-Qubit Circuit Predictor</summary>
 Type: microsim
 **sim-id:** two-qubit-circuit-outcome-predictor<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** distinguish<br/>
 **Learning Objective:** The learner will distinguish entangled from product output states of short two-qubit circuits by their amplitudes and outcome statistics.
@@ -348,12 +356,16 @@ For scale, [Gidney's May 2025 estimate](https://arxiv.org/abs/2505.15917) for fa
 
 #### Diagram: Surface Code Overhead Calculator
 
+<iframe src="../../sims/surface-code-overhead-calculator/main.html" width="100%" height="610px" scrolling="no"></iframe>
+
+[Run the Surface Code Overhead Calculator MicroSim Fullscreen](../../sims/surface-code-overhead-calculator/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Surface Code Overhead Calculator</summary>
 Type: microsim
 **sim-id:** surface-code-overhead-calculator<br/>
 **Library:** p5.js<br/>
-**Status:** Specified<br/>
+**Status:** Built<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the code distance and physical qubit count needed to reach a target logical error rate.
@@ -437,3 +449,5 @@ The **cryogenic bottleneck** is the limit set by how much heat a refrigerator ca
     You can now say where a quantum speedup exists and price it in qubits, time, loading and readout. That is the hard part of judging any claim, and you have done it.
 
 [Next: The Economics of Quantum Computing](../20-economics-of-quantum-computing/index.md)
+
+[See Annotated References](./references.md)

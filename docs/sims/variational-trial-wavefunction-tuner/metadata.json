@@ -1,0 +1,18 @@
+{
+  "title": "Variational Trial Wavefunction Tuner",
+  "description": "judge which trial wavefunction gives the best ground-state bound for the quartic oscillator and estimate its remaining error",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Evaluate",
+    "learningObjective": "judge which trial wavefunction gives the best ground-state bound for the quartic oscillator and estimate its remaining error"
+  },
+  "library": "p5.js",
+  "canvasHeight": 579
+}

@@ -1,6 +1,6 @@
 ---
 title: "Electron Diffraction Through Graphite"
-description: "predict how electron diffraction ring radii change with accelerating voltage"
+description: "Predict how electron diffraction ring radii change with accelerating voltage"
 status: built
 ---
 
