@@ -1,0 +1,153 @@
+{
+  "slug": "quantum-mechanics",
+  "output": "quantum-mechanics-promo-30s",
+  "book": {
+    "title": "Quantum Mechanics",
+    "url": "dmccreary.github.io/quantum-mechanics/",
+    "cover": "../../docs/img/cover.png"
+  },
+  "mascot": {
+    "name": "Fermi the Ferret",
+    "rig": "fermi",
+    "script": "fermi/rig.js"
+  },
+  "theme": {
+    "accent": "#3546ac",
+    "accent2": "#b84310",
+    "word": "#384fc2",
+    "bg1": "#e3eaff",
+    "bg2": "#fbfaff",
+    "bg3": "#fff0d7",
+    "glow": "#bfdfff"
+  },
+  "voice": "af_heart",
+  "speed": 1.08,
+  "beats": [
+    {
+      "text": "Hi!"
+    },
+    {
+      "text": "I'm Fermi!",
+      "pause": 0.45
+    },
+    {
+      "text": "But does the math check out?",
+      "pause": 0.45
+    },
+    {
+      "text": "In this interactive textbook for physics majors, you run the experiment."
+    },
+    {
+      "text": "Fire one particle at a time. Watch stripes appear. Record which slit each particle takes, and the stripes disappear."
+    },
+    {
+      "text": "Explore twenty chapters, ninety-seven simulations, and three hundred eighty-seven concepts."
+    },
+    {
+      "text": "Fellow investigators, can you explain what changed?"
+    },
+    {
+      "text": "Quantum Mechanics. Free online, for every investigator."
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 0,
+      "kind": "shot",
+      "head": "Where did the <em>stripes</em> go?",
+      "img": "experiment/fringes.png",
+      "pose": "welcome",
+      "zoom": 1.012,
+      "size": [
+        1200,
+        708
+      ],
+      "crop": [
+        245,
+        72,
+        710,
+        300
+      ]
+    },
+    {
+      "beat": 3,
+      "kind": "title",
+      "head": null,
+      "big": "Two slits.<br><em>One particle.</em>",
+      "small": "What will the detector see?",
+      "pills": [
+        "Predict",
+        "Run",
+        "Compare"
+      ],
+      "pose": "tip"
+    },
+    {
+      "beat": 4,
+      "kind": "shot",
+      "head": "<em>One</em> at a time",
+      "img": "experiment/dots.png",
+      "zoom": 1.012
+    },
+    {
+      "beat": 4,
+      "word": "Watch",
+      "kind": "shot",
+      "head": "An <em>interference</em> pattern",
+      "img": "experiment/fringes.png",
+      "zoom": 1.012
+    },
+    {
+      "beat": 4,
+      "word": "Record",
+      "kind": "shot",
+      "head": "Measure the <em>path</em>",
+      "img": "experiment/paths.png",
+      "pose": "thinking",
+      "zoom": 1.012
+    },
+    {
+      "beat": 5,
+      "kind": "stats",
+      "head": "Inside the <em>book</em>",
+      "items": [
+        {
+          "word": "twenty",
+          "n": 20,
+          "label": "Chapters"
+        },
+        {
+          "word": "ninety-seven",
+          "n": 97,
+          "label": "Simulations"
+        },
+        {
+          "word": "three",
+          "n": 387,
+          "label": "Concepts"
+        }
+      ],
+      "pose": "encouraging"
+    },
+    {
+      "beat": 6,
+      "kind": "title",
+      "head": null,
+      "big": "<em>What changed?</em>",
+      "small": "Try the two-slit experiment yourself.",
+      "pills": [
+        "Path unknown",
+        "Path recorded"
+      ],
+      "pose": "thinking"
+    },
+    {
+      "beat": 7,
+      "kind": "cover",
+      "head": "<em>Quantum</em> Mechanics",
+      "free": "Read free online",
+      "freeWord": "Free",
+      "pose": "celebration"
+    }
+  ]
+}

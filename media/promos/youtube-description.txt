@@ -1,0 +1,30 @@
+=== TITLE ===
+Quantum Mechanics | Try the Two-Slit Experiment in a Free Textbook
+
+=== DESCRIPTION ===
+Why do the stripes disappear? Try the experiment in Quantum Mechanics, a free interactive textbook for undergraduate physics majors.
+📖 https://dmccreary.github.io/quantum-mechanics/
+
+Meet Fermi the Ferret. Send particles through two slits one at a time, then compare the pattern of hits with the red prediction curve. Turn on “Record which slit” and watch what changes. As Fermi asks, “But does the math check out?”
+
+WHAT'S INSIDE
+• 20 chapters covering topics from wave mechanics to quantum computing
+• 97 interactive simulations with predictions you can test in your browser
+• 387 concepts connected in a learning graph
+
+SEEN IN THIS VIDEO
+Two Slits, One Particle at a Time
+https://dmccreary.github.io/quantum-mechanics/sims/two-slit-single-particle/
+
+TEACHERS AND MENTORS
+Explore Dan McCreary’s source material on GitHub.
+https://github.com/dmccreary/quantum-mechanics
+The textbook and adapted Fermi artwork are licensed under CC BY-NC-SA 4.0.
+Kokoro generated Fermi’s voice. OpenAI Sound generated the instrumental track.
+
+What would you predict if you doubled the slit separation?
+
+#QuantumMechanics #DoubleSlit #Physics
+
+=== TAGS ===
+quantum mechanics, double slit experiment, quantum interference, physics textbook, college physics, wave particle duality, quantum measurement, interactive physics, MicroSims, Fermi the Ferret

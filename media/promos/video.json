@@ -1,0 +1,79 @@
+{
+  "slug": "quantum-mechanics",
+  "title": "Quantum Mechanics: 30-second promo, narrated by Fermi the Ferret",
+  "duration": 30,
+  "fps": 30,
+  "animation": "animation.html",
+  "output": {
+    "name": "quantum-mechanics-promo-30s"
+  },
+  "formats": {
+    "portrait": {
+      "default": true,
+      "width": 720,
+      "height": 1280,
+      "scale": 1.5,
+      "suffix": ""
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.5,
+      "suffix": "-landscape"
+    }
+  },
+  "storyboard": [
+    {
+      "from": 0.0,
+      "to": 4.048,
+      "scene": "shot",
+      "caption": "Where did the stripes go?"
+    },
+    {
+      "from": 4.048,
+      "to": 8.263,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 8.263,
+      "to": 10.139,
+      "scene": "shot",
+      "caption": "One at a time"
+    },
+    {
+      "from": 10.139,
+      "to": 11.503,
+      "scene": "shot",
+      "caption": "An interference pattern"
+    },
+    {
+      "from": 11.503,
+      "to": 15.109,
+      "scene": "shot",
+      "caption": "Measure the path"
+    },
+    {
+      "from": 15.109,
+      "to": 20.591,
+      "scene": "stats",
+      "caption": "Inside the book"
+    },
+    {
+      "from": 20.591,
+      "to": 23.515,
+      "scene": "title",
+      "caption": ""
+    },
+    {
+      "from": 23.515,
+      "to": 30.0,
+      "scene": "cover",
+      "caption": "Quantum Mechanics"
+    }
+  ],
+  "music": {
+    "source": "OpenAI Sound",
+    "duration": 30
+  }
+}
