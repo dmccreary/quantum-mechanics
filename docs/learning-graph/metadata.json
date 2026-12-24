@@ -1,0 +1,10 @@
+{
+  "title": "Quantum Mechanics",
+  "description": "Upper-division quantum mechanics for physics majors, with applications, quantum sensing and a skeptical assessment of quantum computing.",
+  "creator": "Dan McCreary",
+  "date": "2026-12-23",
+  "version": "1.0",
+  "format": "Learning Graph JSON v1.0",
+  "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+  "license": "CC BY-NC-SA 4.0 DEED"
+}

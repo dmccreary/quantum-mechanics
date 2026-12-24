@@ -1,0 +1,388 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,Classical Mechanics,,FOUND
+2,Electromagnetic Waves,,FOUND
+3,Classical Wave Interference,2,FOUND
+4,Phase Space and Trajectories,1,FOUND
+5,Hamiltonian Mechanics,1,FOUND
+6,Poisson Brackets,5,FOUND
+7,Blackbody Radiation,2,FOUND
+8,Ultraviolet Catastrophe,7,FOUND
+9,Planck Quantization,8,FOUND
+10,Planck Constant,9,FOUND
+11,Photoelectric Effect,2|10,FOUND
+12,Photon,11,FOUND
+13,Compton Scattering,12|1,FOUND
+14,Atomic Spectral Lines,2,FOUND
+15,Rutherford Atomic Model,1,FOUND
+16,Classical Atomic Instability,15|2,FOUND
+17,Bohr Model,14|16|10,FOUND
+18,Franck-Hertz Experiment,17,FOUND
+19,De Broglie Wavelength,12,FOUND
+20,Electron Diffraction,19|3,FOUND
+21,Two-Slit Experiment,20,FOUND
+22,Wave-Particle Duality,21|11,FOUND
+23,Single-Photon Interference,12|3,FOUND
+24,Mach-Zehnder Interferometer,23,FOUND
+25,Which-Path Information,21|24,FOUND
+26,Interaction-Free Measurement,25,FOUND
+27,Multivariable Calculus,,MATH
+28,Vector Calculus,27,MATH
+29,Complex Numbers,,MATH
+30,Euler Formula,29,MATH
+31,Complex Conjugate and Modulus,29,MATH
+32,Probability Basics,,MATH
+33,Probability Distribution,32,MATH
+34,Probability Density Function,33|27,MATH
+35,Mean and Variance,33,MATH
+36,Standard Deviation,35,MATH
+37,Gaussian Distribution,34|36,MATH
+38,Vector Space,29,MATH
+39,Basis and Dimension,38,MATH
+40,Inner Product,38|31,MATH
+41,Orthonormal Basis,39|40,MATH
+42,Gram-Schmidt Procedure,41,MATH
+43,Matrix Algebra,39,MATH
+44,Determinant and Trace,43,MATH
+45,Eigenvalues and Eigenvectors,43|44,MATH
+46,Hermitian Matrix,43|31,MATH
+47,Unitary Matrix,46,MATH
+48,Matrix Diagonalization,45|47,MATH
+49,Matrix Exponential,48|30,MATH
+50,Ordinary Differential Equations,,MATH
+51,Boundary Value Problem,50,MATH
+52,Power Series Solution,50,MATH
+53,Partial Differential Equations,50|27,MATH
+54,Separation of Variables,53,MATH
+55,Fourier Series,30|50,MATH
+56,Fourier Transform,55,MATH
+57,Dirac Delta Function,56,MATH
+58,Gaussian Integrals,27|37,MATH
+59,Even and Odd Functions,27,MATH
+60,Special Functions,52,MATH
+61,Numerical Integration of ODEs,50,MATH
+62,Wavefunction,22|29,WAVE
+63,Probability Amplitude,62|31,WAVE
+64,Born Rule,63|34,WAVE
+65,Wavefunction Normalization,64|58,WAVE
+66,Superposition Principle,62|25,WAVE
+67,Relative and Global Phase,66|30,WAVE
+68,Quantum Interference,67|64,WAVE
+69,Schrodinger Equation,66|53|19,WAVE
+70,Linearity of Quantum Mechanics,69,WAVE
+71,Potential Energy Function,1|69,WAVE
+72,Probability Current,64|69|28,WAVE
+73,Conservation of Probability,72|65,WAVE
+74,Time-Independent Equation,69|54,WAVE
+75,Stationary State,74|64,WAVE
+76,Energy Eigenfunction,74,WAVE
+77,Energy Quantization,76|51,WAVE
+78,Boundary Conditions,74|51,WAVE
+79,Position Operator,64,WAVE
+80,Momentum Operator,69|19,WAVE
+81,Hamiltonian Operator,80|5|71,WAVE
+82,Expectation Value,64|35|79,WAVE
+83,Quantum Uncertainty,82|36,WAVE
+84,Momentum-Space Wavefunction,56|80|64,WAVE
+85,Wave Packet,66|56,WAVE
+86,Phase and Group Velocity,85,WAVE
+87,Wave Packet Spreading,86|69,WAVE
+88,Gaussian Wave Packet,85|58,WAVE
+89,Heisenberg Uncertainty Principle,84|83,WAVE
+90,Minimum-Uncertainty State,88|89,WAVE
+91,Bound and Scattering States,78|71,ONED
+92,Infinite Square Well,77|78,ONED
+93,Zero-Point Energy,92|89,ONED
+94,Particle on a Ring,77|30,ONED
+95,Degeneracy,94,ONED
+96,Finite Square Well,92|91,ONED
+97,Classically Forbidden Region,96,ONED
+98,Delta-Function Potential,57|91,ONED
+99,Double-Well Potential,96|66,ONED
+100,Parity of Eigenstates,92|59,ONED
+101,Node Theorem,92,ONED
+102,Shooting Method,61|101,ONED
+103,Quantum Harmonic Oscillator,77|71,ONED
+104,Hermite Polynomials,103|60,ONED
+105,Ladder Operators,103|80,ONED
+106,Number Operator,105,ONED
+107,Oscillator Energy Spectrum,106|93,ONED
+108,Coherent State,105|90,ONED
+109,Squeezed State,108,ONED
+110,Free Particle,74|85,ONED
+111,Plane-Wave Normalization,110|57,ONED
+112,Potential Step,110|72,ONED
+113,Reflection and Transmission,112|91,ONED
+114,Quantum Tunneling,113|97,ONED
+115,Rectangular Barrier,114,ONED
+116,Alpha Decay,114,ONED
+117,Scattering from a Square Well,113|96,ONED
+118,Transmission Resonance,117,ONED
+119,Resonance Lifetime,118,ONED
+120,Scattering Matrix,113|47,ONED
+121,Periodic Potential,98|113,ONED
+122,Hilbert Space,41|65,FORM
+123,State Vector,122|66,FORM
+124,Dirac Notation,123|40,FORM
+125,Dual Space and Bras,124,FORM
+126,Linear Operator,124|43,FORM
+127,Outer Product and Projector,125|126,FORM
+128,Completeness Relation,127|41,FORM
+129,Adjoint Operator,126|125,FORM
+130,Hermitian Operator,129|46,FORM
+131,Observable,130|82,FORM
+132,Operator Eigenvalue Problem,130|45,FORM
+133,Spectral Decomposition,132|128,FORM
+134,Unitary Operator,129|47,FORM
+135,Matrix Representation,126|128,FORM
+136,Change of Basis,135|134,FORM
+137,Position and Momentum Bases,135|84,FORM
+138,Commutator,126,FORM
+139,Canonical Commutation Relation,138|80|6,FORM
+140,Compatible Observables,138|132,FORM
+141,Complete Set of Observables,140|95,FORM
+142,General Uncertainty Relation,138|131|83,FORM
+143,Energy-Time Uncertainty,142|119,FORM
+144,Quantum Postulates,131|123|64,FORM
+145,Projective Measurement,144|133,FORM
+146,State Collapse,145,FORM
+147,Measurement Problem,146|70,FORM
+148,Repeated Measurement,146|140,FORM
+149,Time Evolution Operator,134|81|49,FORM
+150,Energy Basis Time Evolution,149|75,FORM
+151,Schrodinger Picture,149,FORM
+152,Heisenberg Picture,151|138,FORM
+153,Interaction Picture,152,FORM
+154,Ehrenfest Theorem,152|82,FORM
+155,Classical Limit,154|4,FORM
+156,Symmetry Transformation,134,FORM
+157,Generator of Transformations,156|49,FORM
+158,Translation Symmetry,157|80,FORM
+159,Rotational Symmetry,157|28,FORM
+160,Parity Operator,156|100,FORM
+161,Quantum Conservation Laws,157|154,FORM
+162,Symmetry and Degeneracy,156|95|140,FORM
+163,Bloch Theorem,158|121,FORM
+164,3D Schrodinger Equation,69|28,ATOM
+165,3D Infinite Box,164|92|95,ATOM
+166,Density of States,165,ATOM
+167,Spherical Coordinates,27,ATOM
+168,Central Potential,164|167,ATOM
+169,Angular and Radial Separation,168|54,ATOM
+170,Orbital Angular Momentum,139|169,ATOM
+171,Legendre Polynomials,169|60,ATOM
+172,Spherical Harmonics,171|170,ATOM
+173,Radial Equation,169,ATOM
+174,Effective Potential,173,ATOM
+175,Infinite Spherical Well,173|92,ATOM
+176,Two-Body Reduced Mass,168|1,ATOM
+177,Coulomb Potential,174|176,ATOM
+178,Hydrogen Atom,177|52|172,ATOM
+179,Principal Quantum Number,178,ATOM
+180,Orbital and Magnetic Numbers,178|170,ATOM
+181,Hydrogen Energy Levels,179|17,ATOM
+182,Radial Wavefunction,179|174,ATOM
+183,Atomic Orbital,182|180,ATOM
+184,Radial Probability Density,182|64,ATOM
+185,Bohr Radius,181|184,ATOM
+186,Hydrogen Degeneracy,181|180|162,ATOM
+187,Hydrogen Spectrum,181|14,ATOM
+188,Hydrogen-Like Ions,181,ATOM
+189,Rydberg Atoms,188|185,ATOM
+190,Virial Theorem,154|178,ATOM
+191,Molecular Rotor,172|176,ATOM
+192,Molecular Vibration,103|176,ATOM
+193,Angular Momentum Commutators,170|138,SPIN
+194,Angular Momentum Ladder,193|105,SPIN
+195,Angular Momentum Eigenstates,194|140,SPIN
+196,Orbital Magnetic Moment,170|2,SPIN
+197,Stern-Gerlach Experiment,196|145,SPIN
+198,Electron Spin,197|195,SPIN
+199,Spin One-Half,198,SPIN
+200,Spinor,199|123,SPIN
+201,Pauli Matrices,200|46,SPIN
+202,Spin Along Arbitrary Axis,201|45,SPIN
+203,Sequential Stern-Gerlach,202|148,SPIN
+204,Bloch Sphere,202|67,SPIN
+205,Spin Rotation Operator,201|159,SPIN
+206,Spin Magnetic Moment,198|196,SPIN
+207,Spin in Magnetic Field,206|201|150,SPIN
+208,Larmor Precession,207|204,SPIN
+209,Two-State System,200|48,SPIN
+210,Avoided Level Crossing,209,SPIN
+211,Ammonia Molecule,209|99,SPIN
+212,Neutrino Oscillation,209|150,SPIN
+213,Rotating Frame,208|153,SPIN
+214,Rabi Oscillation,213|209,SPIN
+215,Resonance and Detuning,214,SPIN
+216,Pi and Half-Pi Pulses,214|205,SPIN
+217,Magnetic Resonance,215,SPIN
+218,Landau Levels,103|81|2,SPIN
+219,Aharonov-Bohm Effect,67|28|81,SPIN
+220,Addition of Angular Momenta,195|199,SPIN
+221,Singlet and Triplet States,220,SPIN
+222,Clebsch-Gordan Coefficients,220|136,SPIN
+223,Total Angular Momentum,222|198,SPIN
+224,Tensor Product Space,122|123,MANY
+225,Multiparticle Wavefunction,224|164,MANY
+226,Indistinguishable Particles,225,MANY
+227,Exchange Operator,226|156,MANY
+228,Bosons and Fermions,227,MANY
+229,Symmetrized States,228,MANY
+230,Slater Determinant,229|44,MANY
+231,Pauli Exclusion Principle,230|198,MANY
+232,Exchange Interaction,229|221,MANY
+233,Helium Atom,231|232|178,MANY
+234,Electron Configuration,231|183,MANY
+235,Periodic Table Structure,234,MANY
+236,Fermi Gas,231|166,MANY
+237,Fermi Energy,236,MANY
+238,Bose-Einstein Condensation,228|166,MANY
+239,Covalent Bond,232|183,MANY
+240,Entangled State,224|221,MANY
+241,Product and Separable States,224,MANY
+242,EPR Argument,240|146,MANY
+243,Local Hidden Variables,242,MANY
+244,Bell Inequality,243|202,MANY
+245,CHSH Inequality,244,MANY
+246,Bell Test Experiments,245|23,MANY
+247,No-Signaling Principle,242|241,MANY
+248,No-Cloning Theorem,240|70,MANY
+249,Quantum Teleportation,248|247,MANY
+250,Quantum Key Distribution,248|244,MANY
+251,Density Matrix,127|44|35,MANY
+252,Superposition Versus Mixture,251|68,MANY
+253,Reduced Density Matrix,251|240,MANY
+254,Decoherence,253|252,MANY
+255,Relaxation and Dephasing Times,254|208,MANY
+256,Perturbation Expansion,132|52,APPR
+257,Nondegenerate Perturbation,256|128,APPR
+258,Second-Order Energy Correction,257,APPR
+259,Degenerate Perturbation Theory,257|48|95,APPR
+260,Relativistic Kinetic Correction,257|178,APPR
+261,Spin-Orbit Coupling,223|259|178,APPR
+262,Fine Structure,260|261,APPR
+263,Hyperfine Structure,262|221,APPR
+264,Zeeman Effect,259|206|223,APPR
+265,Stark Effect,259|178,APPR
+266,Variational Principle,128|82,APPR
+267,Trial Wavefunction,266,APPR
+268,Helium Ground State Estimate,267|233,APPR
+269,Hydrogen Molecule Ion,267|239,APPR
+270,WKB Approximation,74|155,APPR
+271,WKB Quantization Condition,270|77,APPR
+272,WKB Tunneling Rate,270|114,APPR
+273,Adiabatic Theorem,150|210,APPR
+274,Berry Phase,273|67,APPR
+275,Time-Dependent Perturbation,153|256,APPR
+276,Sudden Approximation,149|128,APPR
+277,Transition Probability,275|64,APPR
+278,Fermi Golden Rule,277|166,APPR
+279,Light-Atom Interaction,275|2|183,APPR
+280,Electric Dipole Approximation,279,APPR
+281,Stimulated Emission,280|277,APPR
+282,Spontaneous Emission,281|278,APPR
+283,Einstein Coefficients,281|7,APPR
+284,Selection Rules,280|172|160,APPR
+285,Natural Linewidth,282|143,APPR
+286,Scattering Cross Section,113|167,APPR
+287,Born Approximation,286|278,APPR
+288,Rutherford Scattering,287|177,APPR
+289,Energy Band,163|231,TECH
+290,Band Gap,289,TECH
+291,Metals Insulators Semiconductors,290|237,TECH
+292,Semiconductor Doping,291,TECH
+293,PN Junction,292,TECH
+294,Transistor,293,TECH
+295,Flash Memory,294|272,TECH
+296,Tunnel Diode,293|114,TECH
+297,Light-Emitting Diode,293|282,TECH
+298,Solar Cell,293|11,TECH
+299,Quantum Well and Quantum Dot,165|290,TECH
+300,Population Inversion,283,TECH
+301,Laser,300|281,TECH
+302,Semiconductor Laser,301|293,TECH
+303,Optical Fiber Communication,302,TECH
+304,Scanning Tunneling Microscope,115|237,TECH
+305,Nuclear Magnetic Resonance,217|255,TECH
+306,Magnetic Resonance Imaging,305|56,TECH
+307,Molecular Spectroscopy,191|192|284,TECH
+308,Quantum Chemistry,266|239,TECH
+309,Density Functional Theory,308|236,TECH
+310,Materials Design,309|289,TECH
+311,Superconductivity,238|237,TECH
+312,Josephson Junction,311|114,TECH
+313,Value of Quantum Technologies,294|301|306,TECH
+314,Quantum Sensor,209|145,SENS
+315,Measurement Sensitivity,314|36,SENS
+316,Quantum Projection Noise,315|64,SENS
+317,Shot Noise,12|315,SENS
+318,Standard Quantum Limit,316|317,SENS
+319,Heisenberg Limit,318|240|142,SENS
+320,Coherence Time,314|255,SENS
+321,Ramsey Interferometry,216|314,SENS
+322,Spin Echo,216|255,SENS
+323,Laser Cooling,301|285,SENS
+324,Atom Trapping,323|265,SENS
+325,Atomic Clock,321|263,SENS
+326,Optical Lattice Clock,325|324,SENS
+327,GPS Timing,325,SENS
+328,Atom Interferometry,321|323|19,SENS
+329,Quantum Gravimeter,328,SENS
+330,Inertial Navigation Sensor,328,SENS
+331,SQUID Magnetometer,312|219|314,SENS
+332,Optically Pumped Magnetometer,264|208|314,SENS
+333,Nitrogen-Vacancy Center,207|284|314,SENS
+334,Magnetoencephalography,331|332,SENS
+335,Rydberg Electric Field Sensor,189|265|314,SENS
+336,Squeezed Light Sensing,109|317,SENS
+337,Gravitational Wave Detection,336|24,SENS
+338,Sensor Sensitivity Budget,318|320,SENS
+339,Classical Sensor Baseline,315,SENS
+340,Lab-to-Product Path,338|339,SENS
+341,Qubit,209|204,QCOMP
+342,Single-Qubit Gate,341|205,QCOMP
+343,Multi-Qubit Register,341|224,QCOMP
+344,Two-Qubit Entangling Gate,343|240,QCOMP
+345,Quantum Circuit,342|344,QCOMP
+346,Computational Complexity,32,QCOMP
+347,Grover Search Algorithm,345|346|68,QCOMP
+348,Quantum Fourier Transform,345|56,QCOMP
+349,Shor Factoring Algorithm,348|346,QCOMP
+350,Quantum Simulation,345|149,QCOMP
+351,Quantum Annealing,273|343,QCOMP
+352,Variational Quantum Algorithm,345|266,QCOMP
+353,Data Loading Bottleneck,343|346,QCOMP
+354,Readout and Sampling Cost,345|316,QCOMP
+355,Gate Fidelity,344|251,QCOMP
+356,Qubit Decoherence Budget,345|255,QCOMP
+357,Quantum Error Correction,248|355,QCOMP
+358,Error Correction Overhead,357|356,QCOMP
+359,Fault-Tolerance Threshold,357,QCOMP
+360,Qubit Connectivity,344,QCOMP
+361,Superconducting Qubit,312|341,QCOMP
+362,Trapped-Ion Qubit,324|341,QCOMP
+363,Neutral-Atom Qubit,324|189|341,QCOMP
+364,Photonic Qubit,23|341,QCOMP
+365,Cryogenic Bottleneck,361,QCOMP
+366,Resource Estimation,358|349|360,QCOMP
+367,Post-Quantum Cryptography,349,QCOMP
+368,Technology Readiness Level,,ECON
+369,Lab-to-Market Gap,368|340,ECON
+370,General Purpose Technology,313,ECON
+371,Expected Value of Investment,32|368,ECON
+372,Opportunity Cost,371,ECON
+373,Classical Computing Baseline,346,ECON
+374,Quantum Supremacy Benchmark,345|373,ECON
+375,Commercial Quantum Advantage,374|366,ECON
+376,Independent Reproduction,374,ECON
+377,Quantum Chemistry Pilot,352|350|309,ECON
+378,Optimization Pilot,351|347|373,ECON
+379,Finance Pilot,347|353|354,ECON
+380,Machine Learning Pilot,352|353,ECON
+381,Quantum Revenue Sources,375,ECON
+382,Vendor Roadmap Analysis,366|368,ECON
+383,Engineering Versus Physics Limit,365|358,ECON
+384,Technology Hype Cycle,369,ECON
+385,Cognitive Bias in Forecasting,384,ECON
+386,Quantum Claim Audit,375|376|381,ECON
+387,Quantum Investment Memo,386|372|383,ECON

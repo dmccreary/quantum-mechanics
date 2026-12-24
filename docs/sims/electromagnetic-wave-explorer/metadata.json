@@ -1,0 +1,18 @@
+{
+  "title": "Electromagnetic Wave Explorer",
+  "description": "explain how wavelength, frequency and field directions are related in a light wave",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "explain how wavelength, frequency and field directions are related in a light wave"
+  },
+  "library": "p5.js",
+  "canvasHeight": 530
+}

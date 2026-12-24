@@ -1,0 +1,18 @@
+{
+  "title": "A Point in Phase Space",
+  "description": "identify the state of a particle as a point in phase space and its motion as a curve through that point",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Understand",
+    "learningObjective": "identify the state of a particle as a point in phase space and its motion as a curve through that point"
+  },
+  "library": "p5.js",
+  "canvasHeight": 440
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Classical Oscillator and Phase Space",
+  "description": "calculate how position, momentum and energy of a classical oscillator depend on amplitude and stiffness",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "calculate how position, momentum and energy of a classical oscillator depend on amplitude and stiffness"
+  },
+  "library": "p5.js",
+  "canvasHeight": 550
+}

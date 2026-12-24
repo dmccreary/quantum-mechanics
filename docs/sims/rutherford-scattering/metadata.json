@@ -1,0 +1,18 @@
+{
+  "title": "Rutherford Scattering from a Gold Nucleus",
+  "description": "relate the deflection of an alpha particle to how close it passes to a nucleus",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Analyze",
+    "learningObjective": "relate the deflection of an alpha particle to how close it passes to a nucleus"
+  },
+  "library": "p5.js",
+  "canvasHeight": 570
+}

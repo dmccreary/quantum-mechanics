@@ -1,0 +1,18 @@
+{
+  "title": "Electron Diffraction Through Graphite",
+  "description": "predict how electron diffraction ring radii change with accelerating voltage",
+  "creator": "Dan McCreary",
+  "subject": "Physics",
+  "date": "2026-12-23",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "level": "Undergraduate",
+    "bloomLevel": "Apply",
+    "learningObjective": "predict how electron diffraction ring radii change with accelerating voltage"
+  },
+  "library": "p5.js",
+  "canvasHeight": 530
+}
