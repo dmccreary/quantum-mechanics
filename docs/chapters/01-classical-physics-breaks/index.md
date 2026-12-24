@@ -10,11 +10,12 @@ version: 1.11
 
 ## Summary
 
-Blackbody radiation, the photoelectric and Compton effects, atomic spectra, matter waves, and interference experiments show where classical physics fails. After this chapter, students can state what each experiment rules out and why superposition is needed.
+Why does a hot object glow across a broad range of colors while hydrogen gas emits sharp lines? How can opening a second slit make one spot on a screen go dark? In this chapter you will compare classical predictions with measurements, use energy differences to predict the color of light, and calculate where individual particles are likely to land.
 
 ## Concepts Covered
 
-This chapter covers the following 23 concepts from the learning graph:
+<details markdown="1">
+<summary>23 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -41,6 +42,8 @@ This chapter covers the following 23 concepts from the learning graph:
 | Mach-Zehnder Interferometer | 21534 |
 | Which-Path Information | 21532 |
 | Interaction-Free Measurement | 1 |
+
+</details>
 
 ## Prerequisites
 
@@ -83,13 +86,13 @@ The plane whose axes are \( x \) and \( p \) is called **phase space**. A state 
 
 [Run the A Point in Phase Space MicroSim Fullscreen](../../sims/phase-space-point/main.html){ .md-button .md-button--primary }
 
-The blue point is one state. What shape would a mass on a spring generate?
+The blue point is one state. Imagine a mass passing through the center of its swing twice, once going right and once going left. Both times \( x = 0 \), but the sign of \( p \) tells you which way it will move next. What shape would a mass on a spring generate?
 
 **Worked example.** A mass \( m = 1 \) kg sits on a spring with constant \( k = 4 \) N/m and is released from rest at \( x = A = 1 \) m. The angular frequency is \( \omega = \sqrt{k/m} = 2 \) rad/s, so \( x(t) = A\cos\omega t \) and \( p(t) = -m\omega A \sin\omega t \). The total energy
 
 \[ E = \frac{p^2}{2m} + \frac{1}{2}kx^2 = \frac{1}{2}kA^2 = 2 \text{ J} \]
 
-is constant, so the point \( (x, p) \) travels around an ellipse with semi-axes 1 m and 2 kg·m/s. Double the amplitude and the energy becomes 8 J. Any amplitude is permitted, so any energy is permitted. Keep that last sentence in mind.
+is constant, so the point \( (x, p) \) travels around an ellipse with semi-axes 1 m and 2 kg·m/s. Double the amplitude and the energy becomes 8 J. You could also choose any amplitude in between. The classical spring can store every energy from 2 J to 8 J without skipping a single value.
 
 #### Diagram: Classical Oscillator and Phase Space
 
@@ -124,11 +127,13 @@ A plane wave traveling in the \( z \) direction can be written
 
 \[ E_x(z,t) = E_0 \cos(kz - \omega t), \]
 
-where \( E_0 \) is the amplitude, \( k = 2\pi/\lambda \) is the wave number, \( \lambda \) is the wavelength, and \( \omega = 2\pi f \) is the angular frequency. Wavelength and frequency are locked together by \( c = \lambda f \). The magnetic field is perpendicular both to the electric field and to the direction of travel.
+where \( E_0 \) is the maximum electric field strength (the amplitude), \( k = 2\pi/\lambda \) is the wave number, \( \lambda \) is the wavelength, and \( \omega = 2\pi f \) is the angular frequency. Wavelength and frequency are locked together by \( c = \lambda f \). The magnetic field is perpendicular both to the electric field and to the direction of travel.
 
-Two properties carry the rest of the chapter:
+The angle \( kz-\omega t \) is the **phase**. It tells you where the field is in its cycle. At a fixed time, moving one wavelength along the beam advances the phase by \( 2\pi \) radians, a full turn. Moving half a wavelength changes a crest into a trough.
 
-- **Energy is continuous.** The average intensity is \( I = \tfrac{1}{2}\epsilon_0 c E_0^2 \). Turn the amplitude down smoothly and the energy delivered falls smoothly, with no smallest packet.
+Two properties will help us predict what a detector measures.
+
+- **Energy is continuous.** Intensity measures the power crossing a unit area perpendicular to the beam. For this wave, the average intensity is \( I = \tfrac{1}{2}\epsilon_0 c E_0^2 \). Here \( \epsilon_0 \) is the vacuum permittivity. Halving the amplitude reduces the intensity to one quarter.
 - **Waves add.** Maxwell's equations are linear, so the sum of two solutions is a solution. This is **superposition**, and it is why waves interfere.
 
 **Worked example.** Green light has \( \lambda = 550 \) nm, so \( f = c/\lambda = 5.45 \times 10^{14} \) Hz. A beam of intensity \( 100 \text{ W/m}^2 \) then has \( E_0 = \sqrt{2I/(\epsilon_0 c)} \approx 275 \) V/m. Classically, the frequency sets the color and the amplitude sets the brightness, and the two are independent. The photoelectric effect will show that this division of labor is incomplete.
@@ -160,7 +165,7 @@ Maxwell's theory is not wrong for radio antennas or optical fibers. What fails i
 
 ### Classical Wave Interference
 
-When two waves occupy the same place, their fields add. If crest meets crest, the result is large, which is **constructive interference**. If crest meets trough, the waves cancel, which is **destructive interference**. For two sources that oscillate in step, the outcome at a point depends only on the difference of the two path lengths, \( \Delta = r_2 - r_1 \):
+When two waves occupy the same place, their fields add. If crest meets crest, the result is large, which is **constructive interference**. When a crest meets a trough, the fields oppose each other. This **destructive interference** gives complete cancellation if the amplitudes are equal and the fields point in opposite directions. For two sources with the same polarization that oscillate in step, the outcome at a point depends only on the difference of the two path lengths, \( \Delta = r_2 - r_1 \):
 
 - Constructive when \( \Delta = n\lambda \) for an integer \( n \).
 - Destructive when \( \Delta = (n + \tfrac12)\lambda \).
@@ -171,7 +176,7 @@ Intensity is proportional to the square of the total field, not the sum of the s
 
 The result ranges from zero to four times the single-source intensity, and it averages to \( 2I_1 \). Energy is not created or destroyed; it is redistributed.
 
-**Worked example.** Two slits separated by \( d = 0.10 \) mm are lit by 500 nm light, and a screen stands \( L = 1.0 \) m away. Near the center, \( \Delta \approx d\,y/L \), so bright fringes are spaced by \( \lambda L / d = 5.0 \) mm. Fringes you can measure with a ruler reveal a wavelength ten thousand times smaller. That leverage is why interferometers are the most sensitive measuring instruments ever built.
+**Worked example.** Two slits separated by \( d = 0.10 \) mm are lit by 500 nm light, and a screen stands \( L = 1.0 \) m away. Let \( y \) measure distance along the screen from its center. Near the center, \( \Delta \approx d\,y/L \), so bright fringes are spaced by \( \lambda L / d = 5.0 \) mm. Fringes you can measure with a ruler reveal a wavelength ten thousand times smaller. That leverage is why interferometers are the most sensitive measuring instruments ever built.
 
 #### Diagram: Two-Source Wave Interference
 
@@ -211,11 +216,11 @@ The remarkable experimental fact is that the spectrum depends only on temperatur
 - **Wien's displacement law:** the peak wavelength is \( \lambda_{\max} = b/T \) with \( b = 2.898 \times 10^{-3} \) m·K.
 - **Stefan-Boltzmann law:** the total power per unit area is \( \sigma T^4 \) with \( \sigma = 5.67 \times 10^{-8} \text{ W m}^{-2}\text{K}^{-4} \).
 
-**Worked example.** The Sun's surface behaves approximately as a blackbody at 5772 K. Wien's law gives \( \lambda_{\max} = 502 \) nm, in the middle of the visible band. Stefan-Boltzmann gives \( 6.3 \times 10^7 \) W from every square meter. A person, with skin near 305 K, peaks at about 9.5 µm in the infrared, which is why thermal cameras see warm bodies in total darkness. The same reasoning lets astronomers read the temperature of a star from its color, and it dates the afterglow of the Big Bang at 2.7 K.
+**Worked example.** The Sun's surface behaves approximately as a blackbody at 5772 K. Wien's law gives \( \lambda_{\max} = 502 \) nm, in the middle of the visible band. Stefan-Boltzmann gives \( 6.3 \times 10^7 \) W from every square meter. A person, with skin near 305 K, peaks at about 9.5 µm in the infrared, which is why thermal cameras see warm bodies in total darkness. The same reasoning lets astronomers read the temperature of a star from its color, and the spectrum of the Big Bang’s afterglow gives its present temperature of about 2.7 K.
 
 ### The Ultraviolet Catastrophe
 
-Classical physics attacks the cavity problem as follows. The radiation inside is a collection of standing waves, or **modes**. The number of modes per unit volume in the frequency interval \( df \) is
+So far we have measured light leaving the cavity. To explain the glow, look inside and count how much energy the waves store in each frequency band. The radiation inside is a collection of standing waves, or **modes**. Each mode is a distinct field pattern that fits the cavity, much as a vibrating string can fit one, two or more half-wavelengths between its ends. The number of modes per unit volume in the frequency interval \( df \) is
 
 \[ g(f)\,df = \frac{8\pi f^2}{c^3}\,df. \]
 
@@ -227,9 +232,11 @@ At low frequencies this agrees with experiment. At high frequencies it is a disa
 
 \[ \int_0^\infty u(f,T)\,df \]
 
-is infinite. This divergence is called the **ultraviolet catastrophe**. It predicts that a warm cup of coffee should emit unlimited power in ultraviolet light and X-rays.
+is infinite. This divergence is called the **ultraviolet catastrophe**. Every finite band contributes a finite amount. The sum grows without limit as we include ever higher frequencies, even at the temperature of a cup of coffee.
 
 **Worked example.** Compare two frequency bands of equal width in a cavity, one at \( f \) and one at \( 10f \). The higher band contains 100 times as many modes, so equipartition gives it 100 times the energy. The measured spectrum does the opposite: far above the peak, the energy falls exponentially. No adjustment of the cavity can repair this, because both ingredients, mode counting and equipartition, follow directly from classical theory. Mode counting is just wave geometry. The faulty part must be the assumption about energy.
+
+**Reading the graph.** The simulation plots radiance per unit wavelength. Since \( f=c/\lambda \), look at the **left** edge for high frequencies. Equal steps in wavelength span wider frequency bands there than they do on the right. That is why converting a spectrum from “per hertz” to “per nanometer” also changes the vertical scale.
 
 #### Diagram: Blackbody Spectrum and the Ultraviolet Catastrophe
 
@@ -260,13 +267,17 @@ In 1900 Max Planck found a formula that fit the data perfectly, and then found t
 
 \[ E_n = n h f, \qquad n = 0, 1, 2, \ldots \]
 
-This restriction is **Planck quantization**. In thermal equilibrium, the probability of level \( n \) is proportional to the **Boltzmann factor** \( e^{-E_n/kT} \). Writing \( x = hf/kT \), the average energy is a ratio of two geometric series:
+This restriction is **Planck quantization**. The constant \( h \) sets the energy scale. We measure energy from the lowest level, so the first step costs \( hf \). In thermal equilibrium, the probability of level \( n \) is proportional to the **Boltzmann factor** \( e^{-E_n/kT} \). The ratio \( x = hf/(kT) \) compares the cost of one step with the thermal energy scale. Each successive level is \( e^{-x} \) times as likely as the one below it. At \( x=5 \), for instance, the first excited level is only about 0.7% as likely as the lowest level.
+
+To find the average, multiply each energy by its weight and divide the sum by the total weight. With \( q=e^{-x} \), the denominator is the geometric series \( 1+q+q^2+\cdots=1/(1-q) \). Differentiating this series and multiplying by \( q \) gives \( \sum_{n=0}^{\infty} n q^n=q/(1-q)^2 \). Taking the ratio gives
 
 \[ \langle E \rangle = \frac{\sum_n n h f\, e^{-nx}}{\sum_n e^{-nx}} = \frac{hf}{e^{x} - 1}. \]
 
 Look at the two limits. When \( x \ll 1 \), the steps are tiny compared with thermal energy, \( e^x - 1 \approx x \), and \( \langle E\rangle \approx kT \): equipartition returns. When \( x \gg 1 \), \( \langle E\rangle \approx hf\,e^{-x} \), which is nearly zero. The oscillator cannot afford even its first step. High-frequency modes exist, but they sit empty, and the catastrophe disappears. Replacing \( kT \) with this average gives **Planck's law**:
 
 \[ u(f,T) = \frac{8\pi h f^3}{c^3}\,\frac{1}{e^{hf/kT} - 1}. \]
+
+For atomic energies we use the **electron volt** (eV), the energy an electron gains when accelerated through a potential difference of one volt. One eV is about \( 1.602\times10^{-19} \) J. To compare the quantum and classical predictions, divide the mean energy by \( kT \) to get \( \langle E\rangle/(kT)=x/(e^x-1) \).
 
 **Worked example.** At \( T = 5000 \) K, \( kT = 0.431 \) eV. For an infrared mode at 30 THz, \( hf = 0.124 \) eV and \( x = 0.29 \), so the mode holds 86% of its classical share. For a mode at 600 THz, in the visible, \( hf = 2.48 \) eV and \( x = 5.76 \), so it holds only 1.8%. The same temperature treats the two modes completely differently, purely because of the size of the step.
 
@@ -303,9 +314,9 @@ The number \( h \) that sets the size of the energy step is the **Planck constan
 
 \[ h = 6.62607015 \times 10^{-34} \text{ J·s}. \]
 
-Since 2019 this value has been exact by definition, and it is used to define the kilogram. It often appears in the reduced form \( \hbar = h/2\pi = 1.055 \times 10^{-34} \) J·s. Its units, energy times time, are those of **action**, which are also the units of angular momentum and of momentum times position.
+Since 2019 this value has been exact by definition, and it is used to define the kilogram. It often appears in the reduced form \( \hbar = h/(2\pi) \approx 1.055 \times 10^{-34} \) J·s. Its units, energy times time, are those of **action**, which are also the units of angular momentum and of momentum times position.
 
-The constant provides a practical test for when quantum effects matter. Form a quantity with units of action from the typical momentum, length, energy or time of a system. If it is enormously larger than \( h \), classical physics will serve. If it is comparable to \( h \), it will not.
+To estimate whether wave effects matter for motion over a distance \( L \), compare \( pL \) with \( h \). When \( pL \) is comparable to \( h \), a particle’s wavelength is comparable to \( L \), as we will see later in the chapter. When \( pL \) is much larger, a classical trajectory often works well on that scale.
 
 **Worked example.** A 1 kg mass swinging with speed 1 m/s over 1 m has an action scale near 1 J·s, about \( 10^{33} \) times \( h \). Its energy steps are far too fine to detect. An electron in hydrogen has momentum about \( 2 \times 10^{-24} \) kg·m/s in a region of radius \( 5 \times 10^{-11} \) m, giving \( 10^{-34} \) J·s, which is \( \hbar \). Classical physics has no chance.
 
@@ -324,21 +335,25 @@ Two conversions save a great deal of arithmetic:
 
 Shine light on a clean metal in vacuum and, under the right conditions, electrons come out. This is the **photoelectric effect**. A collector plate catches them, and a reverse voltage can be raised until even the fastest electron is turned back. That **stopping voltage** \( V_s \) measures the maximum kinetic energy, \( K_{\max} = eV_s \).
 
-Classical wave theory makes clear predictions, and experiment contradicts each one:
+Suppose an electron could store the energy delivered continuously by a classical wave until it had enough to escape. Compare that prediction with measurements at ordinary intensities, where an electron absorbs one photon at a time.
 
 | Question | Wave theory predicts | Experiment shows |
 |----------|----------------------|------------------|
-| What does brighter light do? | Faster electrons | More electrons, same maximum energy |
+| What does brighter light do? | Faster electrons | Above threshold, more electrons per second with the same maximum energy |
 | Does color matter? | Any color works if bright enough | Nothing below a **threshold frequency** |
-| How long is the wait? | Time to accumulate energy | No measurable delay |
+| How long is the wait? | Time to accumulate energy | No long wait to accumulate energy |
 
 In 1905 Einstein proposed that light itself delivers energy in quanta of size \( hf \). One quantum is absorbed by one electron. The electron spends at least the **work function** \( \phi \), the minimum energy needed to leave the metal, and keeps the rest:
 
 \[ K_{\max} = hf - \phi. \]
 
+At the threshold, \( hf_0=\phi \). Below it, the formula would give a negative kinetic energy. That signals that one photon cannot free an electron. Since \( f=c/\lambda \), the lowest usable frequency corresponds to the *longest* usable wavelength.
+
 A graph of \( K_{\max} \) against \( f \) is therefore a straight line whose slope is \( h \) for every metal and whose intercept depends on the metal. Millikan set out to disprove this and ended up confirming it, measuring \( h \) in the process.
 
-**Worked example.** Sodium has \( \phi \approx 2.36 \) eV. For 400 nm light, \( hf = 1239.84/400 = 3.10 \) eV, so \( K_{\max} = 0.74 \) eV and the stopping voltage is 0.74 V. The threshold wavelength is \( 1239.84/2.36 = 525 \) nm, so red light does nothing however intense. Now test the classical delay. At an intensity of \( 10^{-2} \text{ W/m}^2 \), an atom with cross-section \( 10^{-19} \text{ m}^2 \) intercepts \( 10^{-21} \) W and would need about six minutes to collect 2.36 eV. Electrons appear essentially at once.
+**Worked example.** Sodium has \( \phi \approx 2.36 \) eV. For 400 nm light, \( hf = 1239.84/400 = 3.10 \) eV, so \( K_{\max} = 0.74 \) eV and the stopping voltage is 0.74 V. The threshold wavelength is \( 1239.84/2.36 = 525 \) nm, so a single red photon at 650 nm falls short.
+
+**How long would energy collection take?** At an intensity of \( 10^{-2} \text{ W/m}^2 \), an atom with cross-section \( 10^{-19} \text{ m}^2 \) intercepts \( 10^{-21} \) W and would need about six minutes to collect 2.36 eV. To check the time, convert the energy to joules and divide by the power. The result is \( (3.78\times10^{-19}\text{ J})/(10^{-21}\text{ J/s})=378 \) s. In the experiment, a weak beam can leave long gaps between detections, but an electron can escape as soon as a photon of sufficient energy arrives.
 
 #### Diagram: Photoelectric Effect Laboratory
 
@@ -377,7 +392,7 @@ Intensity now has a new reading. A beam of frequency \( f \) and power \( P \) d
 
 A photon is not a tiny bullet with a definite path. The word names the unit in which the field exchanges energy and momentum. Careful experiments later in this chapter show that a single photon can still interfere, which no bullet can do.
 
-The photon also has a practical consequence for measurement. Because photons arrive at random times, a count of \( N \) photons fluctuates by about \( \sqrt{N} \). This **shot noise** limits the precision of optical instruments. Gravitational-wave observatories now use specially prepared "squeezed" light to beat it, one of the clearest cases of quantum mechanics earning its keep in sensing.
+The photon also has a practical consequence for measurement. For independent photon arrivals at a steady average rate, a detector that counts an average of \( N \) photons in a fixed interval sees a typical fluctuation of \( \sqrt{N} \). At 100 counts that is about 10%, while at 10,000 counts it is only 1%. This **shot noise** limits the precision of optical instruments. Gravitational-wave observatories now use specially prepared "squeezed" light to beat it, one of the clearest cases of quantum mechanics earning its keep in sensing.
 
 !!! mascot-warning "Brightness Is Not Photon Energy"
     ![Fermi warning you](../../img/mascot/warning.png){ class="mascot-admonition-img" }
@@ -385,7 +400,7 @@ The photon also has a practical consequence for measurement. Because photons arr
 
 ### Compton Scattering
 
-If photons carry momentum, a collision with an electron should look like a collision. In 1923 Arthur Compton scattered X-rays from graphite and found that the scattered radiation had a **longer** wavelength than the incoming beam, by an amount that depended on the angle. A classical wave would shake the electron at the incoming frequency and re-radiate at that frequency. This change of wavelength is **Compton scattering**.
+When a photon transfers energy to a recoiling electron, the photon’s remaining energy is smaller. Since \( E=hc/\lambda \), we can look for that loss as an increase in wavelength. In 1923 Arthur Compton scattered X-rays from graphite and found that the scattered radiation had a **longer** wavelength than the incoming beam, by an amount that depended on the angle. A classical wave would shake the electron at the incoming frequency and re-radiate at that frequency. This change of wavelength is **Compton scattering**.
 
 Conserving relativistic energy and momentum for a photon striking a free electron at rest gives
 
@@ -418,7 +433,7 @@ Type: microsim
 **Model and limits:** Scattering from a free electron at rest. The drawn wavelengths are not to scale.
 </details>
 
-## Atoms Should Not Exist
+## Why Classical Atoms Would Collapse
 
 ### Atomic Spectral Lines
 
@@ -453,11 +468,11 @@ Type: microsim
 **Model and limits:** Rydberg formula for hydrogen; line brightness is not modeled. If the upper level is not above the lower one, the next level is used.
 </details>
 
-Classical theory offers no reason for integers to appear at all.
+The formula predicts where to look for a line, but what do the two integers count? To answer that, we need a model of the atom that emitted the light.
 
 ### The Rutherford Atomic Model
 
-In 1909 Geiger and Marsden, working with Rutherford, fired alpha particles at gold foil. Nearly all passed through with small deflections, but a few came almost straight back. Rutherford concluded in 1911 that the positive charge and almost all the mass of an atom sit in a tiny **nucleus**, with electrons occupying the far larger space around it. This is the **Rutherford atomic model**.
+In 1909 Geiger and Marsden, working with Rutherford, fired alpha particles at gold foil. Each alpha particle is a positively charged helium nucleus. Nearly all the particles passed through with small deflections, but a few came almost straight back. Positive charge spread throughout the atom would exert too weak a force to reverse a fast alpha particle in one encounter. Rutherford concluded in 1911 that the positive charge and almost all the mass of an atom sit in a tiny **nucleus**, with electrons occupying the far larger space around it. This is the **Rutherford atomic model**.
 
 The deflection of an alpha particle of kinetic energy \( K \) depends on its **impact parameter** \( b \), the distance by which it would miss the nucleus if there were no force:
 
@@ -492,7 +507,7 @@ Type: microsim
 
 ### Classical Atomic Instability
 
-Rutherford's atom has a fatal flaw. An electron in orbit is accelerating, and Maxwell's theory says an accelerating charge radiates. The power is given by the **Larmor formula**, \( P = e^2 a^2 / (6\pi\epsilon_0 c^3) \), where \( a \) is the acceleration. Radiating energy, the electron must spiral inward, orbiting ever faster and emitting a continuous sweep of frequencies. This **classical atomic instability** contradicts both the existence of matter and the sharpness of spectral lines.
+Rutherford's atom has a fatal flaw. Even at constant speed, an orbiting electron accelerates because its velocity changes direction, and Maxwell's theory says an accelerating charge radiates. The power is given by the **Larmor formula**, \( P = e^2 a^2 / (6\pi\epsilon_0 c^3) \), where \( a \) is the acceleration. Radiating energy, the electron must spiral inward, orbiting ever faster and emitting a continuous sweep of frequencies. This **classical atomic instability** contradicts both the existence of matter and the sharpness of spectral lines.
 
 **Example.** Applying the Larmor formula to an orbit starting at 52.9 pm gives a lifetime of about \( 1.6 \times 10^{-11} \) s. Every hydrogen atom in your body should have collapsed long ago. That you are reading this is experimental evidence against the classical atom.
 
@@ -527,7 +542,13 @@ In 1913 Niels Bohr simply postulated a way out. Electrons occupy certain **stati
 
 where \( a_0 = 52.9 \) pm is the **Bohr radius**. The energy differences reproduce the Rydberg formula, constant and all. This is the **Bohr model**.
 
-**Example.** The jump from \( n = 3 \) to \( n = 2 \) releases \( 13.6(1/4 - 1/9) = 1.89 \) eV, or 656 nm, matching H-alpha.
+The minus sign tells us the electron is bound. We set zero energy at a free electron at rest far from the nucleus. The lowest level, \( n=1 \), lies 13.6 eV below that reference, so freeing an electron from this level requires 13.6 eV.
+
+**Worked example.** Return to the red hydrogen line. At \( n=3 \) the atom has energy \( -1.51 \) eV. At \( n=2 \) it has energy \( -3.40 \) eV. The photon carries away the difference
+
+\[ E_i-E_f=(-1.51)-(-3.40)=1.89 \quad \text{(in eV)}. \]
+
+Its wavelength is \( hc/(E_i-E_f)\approx 656 \) nm. The two integers in the Rydberg formula label the final and initial energy levels of the emitting atom.
 
 #### Diagram: Bohr Model of Hydrogen
 
@@ -562,7 +583,9 @@ The model is a stepping stone, not the answer. It gets the hydrogen ground state
 
 Are energy levels real, or merely a feature of light emission? In 1914 James Franck and Gustav Hertz sent electrons through mercury vapor and measured the current reaching a collector as they raised the accelerating voltage. The current climbed, then dropped sharply about every 4.9 V. This is the **Franck-Hertz experiment**.
 
-An electron with less than 4.9 eV bounces elastically off a mercury atom and loses almost nothing. Above 4.9 eV it can excite the atom, give up that amount, and arrive too slow to be collected.
+A small opposing voltage just before the collector turns back slow electrons. Near 4.9 eV an electron can transfer 4.9 eV to a mercury atom in an **inelastic collision**, leaving the atom excited. If that happens just before the collector, the electron has too little energy left to reach it, so the current drops.
+
+Raise the accelerating voltage further and the electron can excite an atom earlier in its flight. It then has room to speed up again, and the current recovers. The next dip occurs when there is enough energy for a second excitation near the collector. This is why the *spacing* between dips measures the excitation energy.
 
 **Example.** At 10 V an electron can do this twice. The excited mercury then emits light at \( 1239.84/4.9 = 253 \) nm, and that ultraviolet line was observed. Discrete levels show up even when no light is used to probe them.
 
@@ -640,9 +663,11 @@ For a row of atoms or a set of planes spaced by \( d \), strong scattering occur
 
 \[ 2 d \sin\theta = n\lambda, \]
 
-where \( \theta \) is the angle between the beam and the planes, and the beam is deflected by \( 2\theta \). Because a film contains many small crystals at random orientations, each spacing produces a ring.
+where \( \theta \) is the angle between the beam and the planes, and the beam is deflected by \( 2\theta \). The factor of two arises because a wave scattered by the next plane travels an extra \( d\sin\theta \) on the way in and another \( d\sin\theta \) on the way out. In a polycrystalline film, many tiny crystals scatter at the same deflection angle in different directions around the beam. The resulting cone meets the screen in a ring.
 
-**Worked example.** Davisson and Germer used 54 eV electrons, so de Broglie predicts \( \lambda = 1.226/\sqrt{54} = 0.167 \) nm. The peak appeared at \( 50^\circ \) from the incoming beam, and the surface rows of nickel are spaced \( d = 0.215 \) nm apart. The grating condition gives \( \lambda = d \sin 50^\circ = 0.165 \) nm. Two completely independent routes to the wavelength agree to about 1%.
+**Worked example.** Davisson and Germer used 54 eV electrons, so de Broglie predicts \( \lambda = 1.226/\sqrt{54} = 0.167 \) nm. Here we use a surface grating with the beam perpendicular to the nickel surface. The wave reaches neighboring rows at the same time, so only the outgoing paths differ. The peak appeared at \( 50^\circ \) from the outward surface normal, and the surface rows are spaced \( d = 0.215 \) nm apart. The grating condition gives \( \lambda = d \sin 50^\circ = 0.165 \) nm. Two completely independent routes to the wavelength agree to about 1%.
+
+**Try the film geometry.** At 3000 V the simulation gives \( \lambda=0.0224 \) nm. For planes spaced 0.213 nm apart, the first ring has \( \sin\theta=0.0224/(2\times0.213) \), so \( \theta\approx3.0^\circ \). The screen is 13.5 cm away. Check that the inner ring radius is about \( 13.5\tan(6.0^\circ)\approx1.42 \) cm.
 
 #### Diagram: Electron Diffraction Through Graphite
 
@@ -687,9 +712,11 @@ The explanation uses a **probability amplitude** \( \psi \), a complex number at
 
 \[ P = |\psi_1 + \psi_2|^2 = |\psi_1|^2 + |\psi_2|^2 + 2\,\mathrm{Re}(\psi_1^* \psi_2). \]
 
-The last term is the **interference term**. It can be negative, so opening a second path can lower the probability of arriving at a point.
+Picture each amplitude as an arrow. Its length squared gives the probability for that route alone, and its direction represents phase. Place the tail of the second arrow at the tip of the first. The arrow from the starting point to the final tip gives the combined amplitude.
 
-**Worked example.** Suppose that at some point each slit alone gives probability 0.01 per unit length. If the two amplitudes are in phase, the total is \( |0.1 + 0.1|^2 = 0.04 \). If they are out of phase by \( \pi \), the total is \( |0.1 - 0.1|^2 = 0 \). Ordinary probabilities would give 0.02 in both places. The average over many points is still 0.02, so no particles are lost.
+In the equation, the star means complex conjugation and \( \mathrm{Re} \) picks out the real part. If the angle between the arrows is \( \delta \), the last term equals \( 2|\psi_1||\psi_2|\cos\delta \). This is the **interference term**. It can be negative, so opening a second path can lower the probability of arriving at a point.
+
+**Worked example.** Choose a small detector pixel. Suppose each slit alone gives a 1% chance of a hit there per incident electron. Each amplitude then has length \( \sqrt{0.01}=0.1 \). With both slits open, arrows pointing the same way give \( |0.1+0.1|^2=0.04 \), or about 40 hits per 1,000 electrons. Opposite arrows give \( |0.1-0.1|^2=0 \). At that dark pixel, closing one slit restores about 10 hits per 1,000 electrons.
 
 #### Diagram: Two Slits, One Particle at a Time
 
@@ -736,21 +763,21 @@ The behavior is not limited to tiny things. In 1999 a Vienna group observed inte
 
 ### Single-Photon Interference
 
-Dim a light source until, on average, only one photon is in the apparatus at a time, and the interference pattern still builds up. G. I. Taylor tried this with very feeble light in 1909. Feeble classical light still contains random bunches of photons, so the decisive test came in 1986, when Grangier, Roger and Aspect used a source that emits photons one at a time.
+Dim a light source until, on average, only one photon is in the apparatus at a time, and the interference pattern still builds up. G. I. Taylor tried this with very feeble light in 1909. Even a weak beam can occasionally send two or more photons through the apparatus together, so the decisive test came in 1986, when Grangier, Roger and Aspect used a source that emits photons one at a time.
 
 Their apparatus relied on a **beam splitter**, a partially reflecting mirror that divides an incoming wave into a transmitted part and a reflected part. When single photons hit a 50/50 beam splitter with a detector in each output, the two detectors essentially never click together. The photon is not split in half. Yet when the two outputs are recombined, the counts show interference. Both results together are **single-photon interference**.
 
-**Example.** If 10,000 single photons meet a 50/50 beam splitter, each detector records about 5,000, with random fluctuations near \( \sqrt{2500} = 50 \). Which detector fires for a given photon cannot be predicted, only the probability.
+**Example.** Send exactly 10,000 single photons through a 50/50 beam splitter. Each trial is like a fair coin toss. For either detector, the expected count is 5,000 and the standard deviation is \( \sqrt{10{,}000(1/2)(1/2)}=50 \). Here the total count is fixed, so every extra click at one detector means one fewer at the other. Which detector fires for a given photon cannot be predicted, only the probability.
 
 ### The Mach-Zehnder Interferometer
 
 The **Mach-Zehnder interferometer** is the cleanest place to practice amplitude reasoning, because there are exactly two paths and two outputs. A first beam splitter creates the paths, two mirrors bring them together, and a second beam splitter recombines them. Detectors \( D_1 \) and \( D_2 \) watch the outputs. A **phase shifter** in one arm, for instance a thin piece of glass, multiplies that path's amplitude by \( e^{i\phi} \).
 
-A 50/50 splitter multiplies the transmitted amplitude by \( 1/\sqrt2 \) and the reflected amplitude by \( i/\sqrt2 \). Each output can be reached two ways. Adding the two amplitudes for each output and squaring gives
+The factor \( e^{i\phi} \) rotates the amplitude arrow by \( \phi \) without changing its length. A 50/50 splitter multiplies the transmitted amplitude by \( 1/\sqrt2 \) and the reflected amplitude by \( i/\sqrt2 \). Each output can be reached two ways. Adding the two amplitudes for each output and squaring gives
 
 \[ P(D_1) = \cos^2\frac{\phi}{2}, \qquad P(D_2) = \sin^2\frac{\phi}{2}. \]
 
-The probabilities always sum to 1.
+You can check the zero-phase case using arrows alone. Each route passes through two splitters, so its amplitude has length \( (1/\sqrt{2})^2=1/2 \). Multiplication by \( i \) turns an arrow by a quarter-turn. At \( D_1 \) each route includes one splitter reflection. The arrows line up, giving \( (1/2+1/2)^2=1 \). At \( D_2 \) one route has two splitter reflections and the other has none. Two quarter-turns from the reflections give a half-turn, so the arrows cancel.
 
 **Worked example.** At \( \phi = 0 \), every photon goes to \( D_1 \) and none to \( D_2 \). At \( \phi = 60^\circ \), \( P(D_2) = \sin^2 30^\circ = 0.25 \). At \( \phi = 180^\circ \) the roles are fully exchanged. Block one arm, and a surviving photon meets the second splitter with only one amplitude, so it reaches either detector with equal chance. Removing a path made a previously impossible outcome possible.
 
@@ -777,6 +804,8 @@ Type: microsim
 **Model and limits:** Ideal lossless 50/50 beam splitters and perfect detectors.
 </details>
 
+**Check the counts.** Set the phase to 60° and press **Send 500**. Expect about 125 clicks at \( D_2 \). Turn on **Detect path** and repeat. Why does the count move toward 250? Try changing the phase with the detector still on.
+
 This device is more than a teaching aid. Phase differences convert directly into count differences, so anything that changes a path length or a refractive index can be measured. Optical gyroscopes, the integrated modulators that drive fiber-optic links, and the kilometer-scale detectors of gravitational waves are all interferometers.
 
 !!! mascot-tip "Count the Routes"
@@ -799,19 +828,21 @@ No person needs to read the record. It is enough that the information exists, fo
 
 A recorder that identifies the path with \( \mathcal{D} = 0.8 \) limits visibility to 0.6. Full knowledge, \( \mathcal{D} = 1 \), forces \( \mathcal{V} = 0 \).
 
-This is why large warm objects do not show interference: air molecules and thermal photons constantly record their positions. It is also the central engineering obstacle in quantum computing, where any leaked information destroys the amplitudes the machine depends on. Note also what superposition does not mean. A detector yields one outcome per photon, so a device in superposition does not hand you the results of all its paths. Any useful algorithm must arrange for interference to favor the right answer, which is possible only for special problems.
+This is why large warm objects do not show interference: air molecules and thermal photons constantly record their positions. It is also the central engineering obstacle in quantum computing, where information leaking into the environment can weaken the interference a calculation depends on. Note also what superposition does not mean. A detector yields one outcome per photon, so a device in superposition does not hand you the results of all its paths. Any useful algorithm must arrange for interference to favor the right answer, which is possible only for special problems.
 
 ### Interaction-Free Measurement
 
-Here is a result that no classical theory can imitate. Suppose some bombs have a trigger so sensitive that a single photon sets it off, while duds let light pass untouched. Can you identify a live bomb without exploding it? Avshalom Elitzur and Lev Vaidman showed in 1993 that sometimes you can. This is **interaction-free measurement**.
+Suppose some bombs have a trigger so sensitive that a single photon sets it off, while duds let light pass untouched. Can you identify a live bomb without exploding it? Avshalom Elitzur and Lev Vaidman showed in 1993 that sometimes you can. This is **interaction-free measurement**.
 
 Place the bomb in one arm of a Mach-Zehnder interferometer set so that \( D_2 \) never clicks. A dud changes nothing. A live bomb acts as a which-path detector, with these results:
 
 - Probability 1/2: the photon takes the bomb's arm and it explodes.
-- Probability 1/4: the photon reaches \( D_1 \), which tells us nothing.
+- Probability 1/4: the photon reaches \( D_1 \), which is inconclusive because a dud can also give this result.
 - Probability 1/4: the photon reaches \( D_2 \), proving the bomb is live, although it did not explode.
 
-**Example.** Retesting whenever \( D_1 \) clicks eventually certifies one third of the live bombs intact. More elaborate arrangements using many weak passes push the success rate toward 100%, and Paul Kwiat's group demonstrated the principle with photons in 1995.
+**Worked example.** Imagine testing 100 live bombs. About 50 absorb the photon. Of the 50 surviving photons, the second splitter sends about 25 to each detector. Thus the chance of a successful \( D_2 \) click per trial is \( (1/2)(1/2)=1/4 \).
+
+If you retry every inconclusive result, let \( S \) be the eventual chance of success for a live bomb. You succeed immediately with probability \( 1/4 \) and start over with probability \( 1/4 \). Thus \( S=1/4+S/4 \), giving \( S=1/3 \). More elaborate arrangements using many weak passes push the success rate toward 100%, and Paul Kwiat's group demonstrated the principle with photons in 1995.
 
 #### Diagram: Interaction-Free Measurement: The Bomb Tester
 
@@ -842,13 +873,13 @@ Each experiment removes a specific classical assumption:
 
 | Experiment or fact | What it rules out |
 |--------------------|-------------------|
-| Blackbody spectrum | Continuous energy for oscillators |
-| Photoelectric effect | Energy arriving smoothly from a light wave |
-| Compton scattering | Light without particle-like momentum |
-| Spectral lines and Franck-Hertz | Atoms with a continuum of energies |
+| Blackbody spectrum | Classical equipartition at all frequencies |
+| Photoelectric effect | An electron accumulating energy from any color until it escapes |
+| Compton scattering | Re-emission at the incident frequency for every scattering angle |
+| Spectral lines and Franck-Hertz | Arbitrarily small electronic excitation energies in ground-state atoms |
 | Stability of atoms | Orbiting point charges obeying classical electrodynamics |
 | Electron diffraction | Matter as particles with trajectories only |
-| Single-particle interference | Adding probabilities for unrecorded alternatives |
+| Single-particle interference | Adding probabilities for coherent, indistinguishable paths |
 
 What survives is **superposition** of complex amplitudes, together with a rule that turns amplitudes into probabilities. To work with these we need the mathematics of complex numbers, probability and linear vector spaces, which is the business of the next chapter.
 

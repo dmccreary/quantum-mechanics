@@ -14,7 +14,8 @@ This chapter covers the differential equations, series methods, Fourier analysis
 
 ## Concepts Covered
 
-This chapter covers the following 15 concepts from the learning graph:
+<details markdown="1">
+<summary>15 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -34,6 +35,8 @@ This chapter covers the following 15 concepts from the learning graph:
 | Special Functions | 159 |
 | Numerical Integration of ODEs | 2 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -50,6 +53,8 @@ This chapter builds on concepts from:
 Chapter 1 showed that atoms accept only certain energies, and [Chapter 2](../02-complex-numbers-probability-linear-algebra/index.md) showed that allowed values are the eigenvalues of operators. When the vector is a function and the operator involves derivatives, finding eigenvalues means solving a differential equation. This chapter collects the methods, then ends with the formulation of classical mechanics from which quantum mechanics takes its Hamiltonian and its commutation rules.
 
 ## Equations in One Variable
+
+In Chapter 2 we looked for a column that a matrix sends to a multiple of itself. Now the input can be a function. For example, \( -d^2/dx^2 \) sends \( \sin kx \) to \( k^2\sin kx \). Which values of \( k \) survive if the function has to vanish at two walls?
 
 ### Ordinary Differential Equations
 
@@ -149,7 +154,7 @@ Type: microsim
 
 ### Power Series Solution
 
-When coefficients depend on \( x \), exponentials no longer work. A **power series solution** assumes \( y = \sum_{j=0}^{\infty} a_j x^j \), substitutes it into the equation, and requires the coefficient of every power to vanish. The result is a **recursion relation** that generates later coefficients from earlier ones.
+When coefficients depend on \( x \), trying \( e^{rx} \) often leaves an equation for \( r \) that still depends on \( x \). A single constant \( r \) may then fail to work across the interval. A **power series solution** assumes \( y = \sum_{j=0}^{\infty} a_j x^j \), substitutes it into the equation, and requires the coefficient of every power to vanish. The result is a **recursion relation** that generates later coefficients from earlier ones.
 
 **Worked example.** The **Hermite equation** is
 
@@ -160,6 +165,8 @@ where \( \nu \) is a constant. Differentiating the series term by term and colle
 \[ a_{j+2} = \frac{2(j - \nu)}{(j+1)(j+2)}\,a_j. \]
 
 The two starting values \( a_0 \) and \( a_1 \) are free, matching the order of the equation. For large \( j \) the ratio \( a_{j+2}/a_j \) approaches \( 2/j \), which is the behavior of \( e^{x^2} \). Such growth is unacceptable for a wavefunction of the oscillator, where this equation arises after a factor \( e^{-x^2/2} \) is removed. The only escape is for the series to stop. It stops if \( \nu = n \), a non-negative integer, and the series of the other parity is set to zero.
+
+Follow the indices. Starting with \( j=0 \) gives \( a_0\to a_2\to a_4\to\cdots \), while \( j=1 \) starts the separate chain \( a_1\to a_3\to a_5\to\cdots \). For \( \nu=4 \) the even chain stops at \( a_4 \). The odd chain never encounters \( j=4 \), so we choose \( a_1=0 \) to remove it.
 
 For \( n = 4 \) and \( a_0 = 1 \): \( a_2 = -4 \), \( a_4 = \tfrac{-4}{12}(-4) = \tfrac43 \) and \( a_6 = 0 \). Multiplying by 12 gives the standard **Hermite polynomial** \( H_4(x) = 16x^4 - 48x^2 + 12 \).
 
@@ -351,6 +358,8 @@ Type: microsim
 
 ### Fourier Transform
 
+Imagine placing a localized pulse in a periodic interval of length \( \ell \). The copies of the pulse are \( \ell \) apart, while adjacent wave numbers are only \( \Delta k=2\pi/\ell \) apart. Double the interval and the copies move farther away while the wave numbers crowd closer together. In the limit, the sum over modes becomes an integral over \( k \).
+
 For a function on the whole line that falls off suitably, let the period grow without limit. The sum becomes an integral over a continuous wave number, giving the **Fourier transform** \( \phi(k) \) and its inverse:
 
 \[ \phi(k) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \psi(x)\,e^{-ikx}\,dx, \qquad \psi(x) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k)\,e^{ikx}\,dk. \]
@@ -461,6 +470,8 @@ Type: microsim
 </details>
 
 ## Hamiltonian Mechanics
+
+Fourier analysis tells us how much of each wave number a packet contains. To predict how those components evolve for a free particle, we also need their energies. The link is momentum, \( p=\hbar k \). We will start with the classical expression for energy in terms of position and momentum, then use it to build the operator that evolves the wavefunction.
 
 ### Hamiltonian Mechanics
 

@@ -14,7 +14,8 @@ This chapter extends the Schrödinger equation to three dimensions and solves th
 
 ## Concepts Covered
 
-This chapter covers the following 25 concepts from the learning graph:
+<details markdown="1">
+<summary>25 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -44,6 +45,8 @@ This chapter covers the following 25 concepts from the learning graph:
 | Hydrogen-Like Ions | 4 |
 | Virial Theorem | 1 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -65,6 +68,8 @@ This chapter builds on concepts from:
 Everything so far carries over: states, operators, commutators and the [symmetry arguments of Chapter 8](../08-measurement-time-evolution-symmetry/index.md). What is new is that one differential equation now has three variables. The strategy is to let symmetry cut it into three equations in one variable each, most of which you will solve once and reuse for every spherical problem.
 
 ## Schrödinger in Three Dimensions
+
+A box has walls facing particular directions. A hydrogen atom in isolation has no preferred direction. In the box, ask how far the particle is from each wall. In the atom, ask how far it is from the nucleus and in which direction. The symmetry we studied in Chapter 8 guides our choice of coordinates before we take a single derivative.
 
 ### 3D Schrodinger Equation
 
@@ -332,6 +337,8 @@ Type: workflow
 
 ## Angular Momentum and the Angular Solutions
 
+Imagine replacing the electric attraction in hydrogen by a spherical confining wall. At any fixed radius the potential is still the same in every direction. We can keep the same angular functions in both problems. Their separation constants will determine which radial equation each function accompanies.
+
 ### Orbital Angular Momentum
 
 **Orbital angular momentum** is the operator version of \( \mathbf{r}\times\mathbf{p} \):
@@ -537,13 +544,13 @@ Type: microsim
 
 ### Radial Equation
 
-Set \( u(r) = rR(r) \). The radial derivative simplifies, and with \( \lambda = \ell(\ell+1) \) the **radial equation** becomes
+Set \( u(r)=rR(r) \). Substituting \( R=u/r \) gives \( r^2R'=ru'-u \). Differentiate once more and the two first derivatives cancel, leaving \( (r^2R')'=ru'' \). Thus the radial part of the Laplacian becomes \( u''/r \). Multiply the equation by \( r \), and with \( \lambda = \ell(\ell+1) \) the **radial equation** becomes
 
 \[ -\frac{\hbar^2}{2m}\frac{d^2u}{dr^2} + \left[V(r) + \frac{\ell(\ell+1)\hbar^2}{2mr^2}\right]u = Eu . \]
 
 This is a one-dimensional Schrödinger equation on \( r>0 \) with two conditions: \( u(0)=0 \), so that \( R \) stays finite, and \( \int_0^\infty|u|^2dr = 1 \). The quantity \( |u|^2 \) is a probability per unit radius.
 
-**Worked example.** Near the origin, when \( V \) grows more slowly than \( 1/r^2 \), the centrifugal term dominates and \( u'' \approx \ell(\ell+1)u/r^2 \). Trying \( u = r^s \) gives \( s(s-1) = \ell(\ell+1) \), so \( s = \ell+1 \) or \( -\ell \). The second is rejected, leaving \( R \approx r^\ell \). Only \( \ell = 0 \) states have a nonzero density at the nucleus. That fact controls hyperfine structure, including the hydrogen 21 cm line and the cesium clock transition, and nuclear capture of atomic electrons.
+**Worked example.** Near the origin, for \( \ell>0 \) and \( V \) less singular than \( 1/r^2 \), the centrifugal term dominates and \( u'' \approx \ell(\ell+1)u/r^2 \). Trying \( u = r^s \) gives \( s(s-1) = \ell(\ell+1) \), so \( s = \ell+1 \) or \( -\ell \). The second is rejected, leaving \( R \approx r^\ell \). For \( \ell=0 \) the centrifugal term vanishes. In hydrogen the regular solution begins with \( u(r)\propto r \), so \( R=u/r \) approaches a finite nonzero value. Only these s states have nonzero density at the nucleus. That fact controls hyperfine structure, including the hydrogen 21 cm line and the cesium clock transition, and nuclear capture of atomic electrons.
 
 ### Effective Potential
 
@@ -709,6 +716,8 @@ The **radial wavefunction** \( R_{n\ell}(r) = u_{n\ell}/r \) carries the size an
 The sign change of 2s at \( x=2 \) is what allows this. The 1s and 2p states are orthogonal for a different reason: their angular parts differ, so the angular integral vanishes whatever the radial overlap.
 
 ### Radial Probability Density
+
+Imagine moving a tiny detector of fixed volume away from the nucleus. Then imagine covering an entire spherical shell with copies of that detector. Twice the radius takes four times as many copies at the same shell thickness. The count in one detector can fall while the combined count rises.
 
 The **radial probability density** \( P(r) = r^2|R_{n\ell}(r)|^2 \) gives the probability per unit radius of finding the electron between \( r \) and \( r+dr \), in any direction. For 1s, \( P = 4r^2e^{-2r/a}/a^3 \), which vanishes at the origin and peaks at \( r=a \). The volume density \( |\psi_{100}|^2 \), by contrast, is largest at the origin. The 2p density peaks at \( 4a \), and the outer, larger peak of 2s lies at \( 5.24a \).
 

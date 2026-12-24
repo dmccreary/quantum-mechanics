@@ -14,7 +14,8 @@ This chapter develops time-independent approximation methods and applies them to
 
 ## Concepts Covered
 
-This chapter covers the following 19 concepts from the learning graph:
+<details markdown="1">
+<summary>19 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -37,6 +38,8 @@ This chapter covers the following 19 concepts from the learning graph:
 | WKB Tunneling Rate | 2 |
 | Adiabatic Theorem | 4 |
 | Berry Phase | 1 |
+
+</details>
 
 ## Prerequisites
 
@@ -64,6 +67,8 @@ Three families of approximation cover most of time-independent quantum mechanics
 
 ## Perturbation Theory
 
+Return to the avoided crossing of Chapter 11. A coupling of 1 meV barely mixes two levels separated by 1 eV, yet the same coupling can completely change the eigenvectors at a crossing. Compare the coupling with the spacing of the levels it connects. That comparison will explain when we need a separate method for degenerate states.
+
 ### Perturbation Expansion
 
 Write \( \hat{H} = \hat{H}_0 + \lambda\hat{H}' \), where \( \hat{H}_0|n^{(0)}\rangle = E_n^{(0)}|n^{(0)}\rangle \) is solved and the extra term is small. The **perturbation expansion** assumes that energies and states are power series in the bookkeeping parameter \( \lambda \):
@@ -84,7 +89,7 @@ The expansion parameter is \( V/\varepsilon \), and the series converges only fo
 
 ### Nondegenerate Perturbation
 
-For a level with no degeneracy, **nondegenerate perturbation** theory follows from taking inner products of the first order equation. Projecting onto \( \langle n^{(0)}| \) kills the left side and gives
+For a level with no degeneracy, **nondegenerate perturbation** theory follows from taking inner products of the first order equation. Since \( \hat H_0 \) is Hermitian, taking the adjoint of its eigenvalue equation gives \( \langle n^{(0)}|\hat H_0=E_n^{(0)}\langle n^{(0)}| \). Multiply the first-order equation from the left by this bra. The two terms on the left cancel for any \( |n^{(1)}\rangle \). On the right the unperturbed state's norm is one, leaving
 
 \[ E_n^{(1)} = \langle n^{(0)}|\hat{H}'|n^{(0)}\rangle. \]
 
@@ -170,6 +175,8 @@ An electric field \( \mathcal{E} \) adds \( H' = e\mathcal{E}z \), producing the
 
 ## The Variational Method
 
+Suppose two trial states give energies of \( -11 \) eV and \( -12 \) eV for the same Hamiltonian. If both estimates are upper bounds, the true ground energy must be at or below \( -12 \) eV. We can choose the tighter bound without knowing the exact answer. Why does a trial state give a bound in the first place?
+
 ### Variational Principle
 
 Expand any normalized state in exact eigenstates, \( |\psi\rangle = \sum c_n|n\rangle \). Then \( \langle\psi|\hat{H}|\psi\rangle = \sum|c_n|^2E_n \ge E_0 \). This is the **variational principle**: every trial state gives an upper bound on the ground energy. No small parameter is required. The bound also tells you which of two guesses is better, the lower one. It applies to an excited state only if the trial is orthogonal to all states below it.
@@ -230,6 +237,8 @@ Type: microsim
 </details>
 
 ## Semiclassical and Slow Changes
+
+There are two different comparisons ahead. For a particle moving through a fixed potential, ask how much the local wavelength changes over one wavelength. For a Hamiltonian that changes in time, ask whether the system can follow a changing eigenstate. A potential can be perfectly static and still have a spatial edge too abrupt for the first approximation.
 
 ### WKB Approximation
 

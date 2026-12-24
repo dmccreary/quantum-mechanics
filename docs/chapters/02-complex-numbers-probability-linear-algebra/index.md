@@ -14,7 +14,8 @@ This chapter reviews calculus tools and then develops complex numbers, probabili
 
 ## Concepts Covered
 
-This chapter covers the following 23 concepts from the learning graph:
+<details markdown="1">
+<summary>23 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -41,6 +42,8 @@ This chapter covers the following 23 concepts from the learning graph:
 | Unitary Matrix | 828 |
 | Matrix Diagonalization | 476 |
 | Matrix Exponential | 262 |
+
+</details>
 
 ## Prerequisites
 
@@ -77,7 +80,7 @@ Second, mixed partial derivatives of smooth functions can be taken in either ord
 
 The extra factors are not decoration. A shell of radius \( r \) and thickness \( dr \) has volume \( 4\pi r^2\,dr \), so there is more room far from the origin than near it.
 
-**Worked example.** The ground state of hydrogen, derived later in the book, has the form \( \psi(r) = A e^{-r/a} \), where \( a \) is a length. Chapter 1 said that \( |\psi|^2 \) gives probability, so the integral of \( |\psi|^2 \) over all space must equal 1. The angular integrals give \( 4\pi \), and \( \int_0^\infty r^n e^{-\alpha r}\,dr = n!/\alpha^{n+1} \) does the rest:
+**Worked example.** The ground state of hydrogen, derived later in the book, has the form \( \psi(r) = A e^{-r/a} \), where \( a \) is a length. In Chapter 1 we asked whether a particle hit a particular pixel. Now imagine a detector made of tiny volume elements. Near a point where the wavefunction varies little across one element, the probability of a hit in it is approximately \( |\psi|^2\,dV \). Adding up all those probabilities gives \( \int |\psi|^2\,dV=1 \). The angular integrals give \( 4\pi \), and \( \int_0^\infty r^n e^{-\alpha r}\,dr = n!/\alpha^{n+1} \) does the rest:
 
 \[ 1 = |A|^2\, 4\pi \int_0^\infty r^2 e^{-2r/a}\,dr = |A|^2\,4\pi\,\frac{2}{(2/a)^3} = |A|^2 \pi a^3 . \]
 
@@ -283,6 +286,8 @@ Type: microsim
     Think of each amplitude as a clock hand: no experiment can tell what time a lone hand shows, but every interference pattern reads the angle between two of them. Much of quantum sensing is the art of letting a small force or field advance one hand relative to the other.
 
 ## From Chance to Distributions
+
+Suppose the screen has two pixels, left and right, and either slit can lead to either pixel. To find the probability of a left click, add the two indistinguishable path amplitudes leading there and square the magnitude. To find the probability of a click anywhere, add the left and right probabilities. A single detection can light up only one pixel.
 
 ### Probability Basics
 
@@ -531,6 +536,8 @@ Type: microsim
 
 ## Linear Algebra in Complex Vector Spaces
 
+Two preparations give the same left and right probabilities of \( 1/2 \). Could you tell them apart? Their amplitude columns might be \( (1,1)^T/\sqrt 2 \) and \( (1,-1)^T/\sqrt 2 \), where \( T \) turns a row into a column. If we recombine the beams, the sign changes which output goes dark. Keeping the amplitudes together in a vector lets us predict the result of either experiment.
+
 !!! mascot-encourage "A New Language"
     ![Fermi encouraging you](../../img/mascot/encouraging.png){ class="mascot-admonition-img" }
     The notation that follows looks abstract, and most people need to work with it before it feels natural. You have already added arrows and taken dot products, so try every definition on two-component columns first; the two-dimensional case shows nearly everything.
@@ -680,6 +687,8 @@ Type: microsim
 </details>
 
 ### Gram-Schmidt Procedure
+
+Imagine a second vector that points partly along the first. Keeping that shared component would count the same direction twice. To isolate the new direction, first measure the overlap with the unit vector already chosen, then subtract that much of it.
 
 The **Gram-Schmidt procedure** turns any linearly independent set \( |v_1\rangle, |v_2\rangle, \ldots \) into an orthonormal set spanning the same space. Normalize the first vector to get \( |e_1\rangle \). For each later vector, subtract its projections onto those already built, then normalize what remains:
 
@@ -883,6 +892,8 @@ Note that \( P_1 + P_4 = I \) and \( P_1 + 4P_4 = M \). Replacing each eigenvalu
 Squaring this matrix returns \( M \). The same three steps, diagonalize, apply the function to each eigenvalue, transform back, will propagate any quantum state forward in time.
 
 ### Matrix Exponential
+
+Think of evolution over one second as many short steps. If each step acts on a column by \( I+A/N \), then \( N \) identical steps act by \( (I+A/N)^N \). As \( N \) grows this approaches \( e^A \). In particular, when \( A=0 \) the column stays unchanged, so the constant term in the series must be the identity matrix.
 
 The **matrix exponential** is defined by the same series as the ordinary one:
 

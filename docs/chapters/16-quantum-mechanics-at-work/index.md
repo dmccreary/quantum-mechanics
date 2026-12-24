@@ -14,7 +14,8 @@ This chapter traces working technologies back to the physics of earlier chapters
 
 ## Concepts Covered
 
-This chapter covers the following 25 concepts from the learning graph:
+<details markdown="1">
+<summary>25 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -44,6 +45,8 @@ This chapter covers the following 25 concepts from the learning graph:
 | Materials Design | 1 |
 | Value of Quantum Technologies | 2 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -71,6 +74,8 @@ Fifteen chapters have built a toolkit: energy levels, tunneling, spin, exchange 
 We start with molecules, where the oscillator and rotor give sharp spectra. We then pack atoms into solids and get bands, which leads to the semiconductor devices. Light and matter together give the laser, tunneling gives a microscope, spin gives medical imaging, and many-electron theory gives computational chemistry.
 
 ## Molecules: Rotation and Vibration
+
+An isolated atom can change its electronic state. Bind two atoms together and the pair can also turn or stretch while remaining in the same electronic state. Chapter 15 tells us to look for a photon whose energy matches a level difference. To interpret a molecular spectrum we first need to identify which motion produced that difference.
 
 ### Molecular Rotor
 
@@ -114,7 +119,9 @@ The simplest model is a chain of atoms spaced by \( a \), each with one orbital 
 
 \[ E\,e^{ikna} = E_0 e^{ikna} - t\left(e^{ik(n-1)a} + e^{ik(n+1)a}\right), \]
 
-so that
+At site \( n \), the two neighboring amplitudes differ from the local one by factors \( e^{-ika} \) and \( e^{ika} \). Their sum relative to the local amplitude is \( 2\cos(ka) \). In phase, the neighbors contribute equally with the same sign. Half a cycle out of phase with the central site, they reverse the sign of the energy shift.
+
+Dividing the site equation by \( e^{ikna} \) therefore gives
 
 \[ E(k) = E_0 - 2t\cos ka. \]
 
@@ -224,7 +231,7 @@ With \( m^* \approx 0.26\,m_e \) this gives about 26 meV, comparable to \( kT \)
 
 ### PN Junction
 
-Join p-type and n-type regions and you have a **PN junction**. Electrons diffuse into the p side and holes into the n side, where they recombine. They leave a **depletion region** of fixed charged ions whose electric field stops further diffusion. The resulting **built-in voltage** is
+Join p-type and n-type regions and you have a **PN junction**. Electrons diffuse into the p side and holes into the n side, where they recombine. They leave a **depletion region** with exposed positive donor ions on the n side and negative acceptor ions on the p side. The field points from n to p, pushing electrons back toward n and holes toward p. At equilibrium this drift current balances the diffusion current for each carrier type, so the net current vanishes. The resulting **built-in voltage** is
 
 \[ V_{bi} = \frac{kT}{e}\ln\frac{N_A N_D}{n_i^2}, \]
 
@@ -326,6 +333,8 @@ For cadmium selenide (\( E_g = 1.74 \) eV, \( \mu \approx 0.10\,m_e \)), a radiu
     To estimate a confinement energy fast, remember that an electron of free mass in a 1 nm box has a ground energy of about 0.38 eV. Divide by the effective mass ratio and by the width in nanometers squared.
 
 ## Light: Inversion and Lasers
+
+An LED shows that a junction can emit photons. Now send a weak beam through the emitting material. Some photons are absorbed and others stimulate emission into the beam. To build a laser we need the beam to gain enough power on each trip through the material to make up for losses in the cavity.
 
 ### Population Inversion
 
@@ -462,6 +471,8 @@ Type: microsim
 
 **Magnetic resonance imaging** (MRI) adds a field gradient \( G \) so that the resonance frequency depends on position, \( f(x) = (\gamma/2\pi)(B_0 + Gx) \). A Fourier transform of the received signal, the tool of [Chapter 3](../03-differential-equations-fourier-hamiltonian/index.md), then sorts signal by location.
 
+With a gradient along \( x \), two points with the same \( x \) coordinate have the same resonance frequency. A single frequency spectrum therefore combines signals from many locations. Additional gradients encode the other coordinates, allowing the scanner to separate contributions that overlap in the first readout.
+
 **Example.** A gradient of 10 mT/m shifts the proton frequency by 425.8 Hz per millimeter. Contrast between tissues comes mostly from two relaxation times: \( T_1 \), for spins to return to equilibrium, and \( T_2 \), for their phases to scramble. These are decoherence times of the kind introduced in [Chapter 13](../13-entanglement-bell-decoherence/index.md). MRI uses no ionizing radiation; the price is a large superconducting magnet.
 
 #### Diagram: MRI Gradient Position Decoder
@@ -504,6 +515,8 @@ Type: microsim
 </details>
 
 ## Computing Molecules and Materials
+
+We used a band gap to estimate the color of an LED. A designer faces the reverse problem. Which combination of atoms might produce the desired gap? To compare materials before making samples, we need a practical way to estimate the energies of many interacting electrons.
 
 ### Quantum Chemistry
 

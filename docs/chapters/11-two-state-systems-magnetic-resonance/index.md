@@ -14,7 +14,8 @@ This chapter studies spins in magnetic fields and other two-level systems, from 
 
 ## Concepts Covered
 
-This chapter covers the following 13 concepts from the learning graph:
+<details markdown="1">
+<summary>13 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -31,6 +32,8 @@ This chapter covers the following 13 concepts from the learning graph:
 | Magnetic Resonance | 5 |
 | Landau Levels | 1 |
 | Aharonov-Bohm Effect | 3 |
+
+</details>
 
 ## Prerequisites
 
@@ -52,6 +55,8 @@ This chapter builds on concepts from:
 [Chapter 10](../10-angular-momentum-spin/index.md) described spin states. Now we make them evolve, using the time-evolution operator \( \hat{U}(t) = e^{-i\hat{H}t/\hbar} \) from [Chapter 8](../08-measurement-time-evolution-symmetry/index.md).
 
 ## Spins in Static Fields
+
+In Chapter 10 we chose a rotation axis and angle. In the laboratory we choose a field direction, a field strength and a time. Our first task is to translate between those descriptions. Watch for the energy difference between spin up and spin down, since it determines how fast their relative phase changes.
 
 ### Spin in a Magnetic Field
 
@@ -87,6 +92,8 @@ The precession frequency is proportional to the field and independent of the til
 
 ## The General Two-State System
 
+Suppose we prepare the first of two basis states. A diagonal Hamiltonian can only multiply that state by a phase. To build up amplitude in the second state we need a nonzero second entry in the first column of the Hamiltonian. This is where the physics of a transition appears in a two-by-two matrix.
+
 ### Two-State Systems
 
 A **two-state system** is any system whose dynamics stays within a two-dimensional space: a spin, two nearly degenerate molecular configurations, two neutrino flavors, or the two lowest levels of a superconducting circuit. By the Pauli decomposition of Chapter 10, its Hamiltonian in a chosen basis \( |1\rangle, |2\rangle \) is
@@ -107,7 +114,7 @@ and the eigenstates are the spin-along-\( n \) states with **mixing angle** \( \
 
 Plot \( E_\pm \) against \( \varepsilon \), a quantity an experimenter can often tune with a field. With \( V = 0 \) the two levels are straight lines that cross at \( \varepsilon = 0 \). With \( V \neq 0 \) they repel, approaching no closer than \( 2|V| \), and the eigenstates exchange character as \( \varepsilon \) sweeps through zero. This is an **avoided level crossing**. Far to one side the lower state is essentially \( |1\rangle \), far to the other it is essentially \( |2\rangle \), and at the center it is an equal superposition. Measuring the minimum gap measures the coupling directly. Avoided crossings govern chemical reaction paths, electron transfer, and the control of superconducting and semiconductor qubits.
 
-The sim below uses the two ideas just defined, the gap \( 2|V| \) and the mixing angle.
+As a check, set \( \varepsilon=0 \) while keeping \( V=4 \) µeV. The gap is now 8 µeV and the two basis states mix equally. The population can reach 100% in the second state even though the gap never closes.
 
 #### Diagram: Two-Level Avoided Crossing Explorer
 
@@ -174,6 +181,8 @@ With the global-fit values \( \sin^2\theta_{12} \approx 0.31 \) and \( \Delta m^
 
 ## Driving a Two-State System
 
+A weak push can accumulate if each push arrives at the same point in a cycle. To see whether the drive keeps pace with the spin, imagine watching the spin from axes that turn with the drive. A spin and drive turning together have zero relative angular speed, even if both turn millions of times per second in the laboratory.
+
 ### The Rotating Frame
 
 A static field only makes a spin precess at fixed latitude. To flip it, add a weak field \( B_1 \) rotating in the transverse plane in the same sense as the precession, at angular frequency \( \omega \):
@@ -209,6 +218,8 @@ The difference \( \Delta = \omega - \omega_0 \) between drive and natural freque
 ### Pi and Half-Pi Pulses
 
 On resonance, a drive applied for time \( \tau \) rotates the Bloch vector through the angle \( \omega_1\tau \). A **pi pulse** has \( \omega_1\tau = \pi \) and exchanges up and down. A **half-pi pulse** has \( \omega_1\tau = \pi/2 \) and turns a definite state into an equal superposition. The phase of the drive chooses the rotation axis in the transverse plane. With \( \omega_1/2\pi = 250 \) Hz these pulses last 2.0 ms and 1.0 ms.
+
+A useful unit check is to turn 250 Hz into a period first. One full rotation takes \( 1/250 \) s, or 4 ms. A rotation through \( \pi \) uses half a turn and a rotation through \( \pi/2 \) uses a quarter. Doubling the rotating field strength halves both pulse durations.
 
 Two half-pi pulses separated by a waiting time make the **Ramsey sequence**. During the wait the spin precesses relative to the drive by \( \Delta\,T \), and the second pulse converts that phase into a population, \( P_\downarrow = \cos^2(\Delta T/2) \) for short pulses. Fringe spacing is set by the wait \( T \), not by the pulse length. It is an interferometer built in time.
 
@@ -266,6 +277,8 @@ The signal comes from the small excess of spins in the lower level. For \( hf_0 
     A spinning frame, a tilted field and a state on a sphere make three rotations to track, and nearly everyone loses one the first time. You already solved the static case, and the rotating frame turns the hard problem back into exactly that one.
 
 ## Charges in Magnetic Fields
+
+So far the field has acted on an intrinsic magnetic moment. A charged particle also moves through space, and a magnetic field can bend that motion. Set spin aside for a moment to isolate what the field does to the orbital state.
 
 The last two effects concern orbital motion. A charge \( q \) in a field described by a vector potential \( \mathbf{A} \), with \( \mathbf{B} = \nabla\times\mathbf{A} \), has \( \hat{H} = (\hat{\mathbf{p}} - q\mathbf{A})^2/2m \).
 

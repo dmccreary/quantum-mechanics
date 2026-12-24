@@ -14,7 +14,8 @@ This chapter solves the standard one-dimensional bound-state problems analytical
 
 ## Concepts Covered
 
-This chapter covers the following 17 concepts from the learning graph:
+<details markdown="1">
+<summary>17 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -36,6 +37,8 @@ This chapter covers the following 17 concepts from the learning graph:
 | Number Operator | 2 |
 | Oscillator Energy Spectrum | 1 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -53,6 +56,8 @@ This chapter builds on concepts from:
 [Chapter 4](../04-wavefunction-schrodinger-equation/index.md) showed that for a time-independent potential the work is to solve \( \hat H\psi = E\psi \) with the right boundary conditions. This chapter does that work, first exactly for piecewise-constant potentials, then numerically for any potential, and finally for the harmonic oscillator, both by power series and by algebra.
 
 ## The Shape of the Problem
+
+Sketch a horizontal line at the trial energy \( E \) across the potential. Mark the regions where \( E>V \) and where \( E<V \). Now look at the two far ends of the sketch. If the wavefunction must decay at both ends, a solution started at one end has a second test to pass at the other.
 
 ### Bound and Scattering States
 
@@ -110,11 +115,15 @@ Real walls have finite height. The **finite square well** is \( V = -V_0 \) for 
 
 \[ k = \frac{\sqrt{2m(E + V_0)}}{\hbar}, \qquad \kappa = \frac{\sqrt{-2mE}}{\hbar}. \]
 
-Inside, the solution is a cosine or sine of \( kx \); outside it is \( e^{-\kappa\lvert x\rvert} \). Matching \( \psi \) and \( \psi' \) at \( x = a \) gives \( \kappa = k\tan ka \) for even states and \( \kappa = -k\cot ka \) for odd states. In the dimensionless variables \( z = ka \) and \( z_0 = a\sqrt{2mV_0}/\hbar \), these become
+For an even state use \( A\cos kx \) inside and \( B e^{-\kappa(x-a)} \) to the right. At \( x=a \), continuity of the value and slope gives
+
+\[ A\cos(ka)=B,\qquad -Ak\sin(ka)=-\kappa B. \]
+
+Divide the slope equation by the value equation. Both amplitudes drop out, leaving \( \kappa=k\tan(ka) \). For an odd state the interior sine gives \( \kappa=-k\cot(ka) \) by the same division. Reflect the right tail to obtain the left tail, reversing its sign for the odd state. In the dimensionless variables \( z = ka \) and \( z_0 = a\sqrt{2mV_0}/\hbar \), these become
 
 \[ \tan z = \sqrt{(z_0/z)^2 - 1}\quad\text{(even)}, \qquad -\cot z = \sqrt{(z_0/z)^2 - 1}\quad\text{(odd)}. \]
 
-These **transcendental equations** have no closed-form solution but are easy to solve graphically or numerically. One new branch appears each time \( z_0 \) passes a multiple of \( \pi/2 \), so the number of bound states is \( \lfloor 2z_0/\pi\rfloor + 1 \). There is always at least one.
+These **transcendental equations** have no closed-form solution but are easy to solve graphically or numerically. One new branch appears each time \( z_0 \) passes a multiple of \( \pi/2 \), so the number of bound states is \( \lceil 2z_0/\pi\rceil \) for a well of positive depth. The ceiling rounds up to the nearest integer. Exactly at a threshold the candidate new state has \( E=0 \) and its tail fails to decay, so it enters the count only as the well deepens further. There is always at least one.
 
 **Worked example.** An electron, \( V_0 = 10 \) eV, width \( 2a = 1.0 \) nm. Then \( z_0 = 8.10 \) and there are 6 bound states. Solving numerically:
 
@@ -159,7 +168,7 @@ Type: microsim
 
 **Provenance:** Chapter section "Finite Square Well"; values computed from the Rules for an electron.
 
-**Rules:** z0 = a sqrt(2 m V0)/hbar with m = 9.109e-31 kg. Number of states = floor(2 z0/pi) + 1. Energy above bottom = hbar² z²/(2 m a²). Free exploration: V0 0.5 to 20 eV, step 0.5, default 10; a 0.1 to 1.0 nm, step 0.05, default 0.50.
+**Rules:** z0 = a sqrt(2 m V0)/hbar with m = 9.109e-31 kg. Number of states = ceil(2 z0/pi) for positive depth. Energy above bottom = hbar² z²/(2 m a²). Free exploration: V0 0.5 to 20 eV, step 0.5, default 10; a 0.1 to 1.0 nm, step 0.05, default 0.50.
 
 **Learner Activity:**
 
@@ -269,6 +278,8 @@ Type: microsim
 </details>
 
 ## The Harmonic Oscillator
+
+Near a smooth minimum \( x_* \), the slope vanishes and the first correction to the minimum energy is usually \( \tfrac12 V''(x_*)(x-x_*)^2 \). Measure displacement from the minimum and set its energy to zero. The curvature now plays the role of a spring constant, which is why the same calculation describes a vibrating bond and a trapped atom.
 
 ### Quantum Harmonic Oscillator
 

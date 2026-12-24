@@ -14,7 +14,8 @@ This chapter covers the EPR argument, Bell tests, the no-cloning theorem, densit
 
 ## Concepts Covered
 
-This chapter covers the following 16 concepts from the learning graph:
+<details markdown="1">
+<summary>16 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -34,6 +35,8 @@ This chapter covers the following 16 concepts from the learning graph:
 | Reduced Density Matrix | 26 |
 | Decoherence | 25 |
 | Relaxation and Dephasing Times | 24 |
+
+</details>
 
 ## Prerequisites
 
@@ -58,6 +61,8 @@ This chapter builds on concepts from:
 
 ## Composite States
 
+Chapter 12 gave us a basis of product states. Now imagine sending one particle to Alice and the other to Bob, so the two locations are clearly distinguishable. Can we specify the state of the pair by giving Alice one state vector and Bob another? Even for distinguishable systems, the answer depends on the joint amplitudes.
+
 ### Entangled State
 
 Most vectors in \( \mathcal{H}_A\otimes\mathcal{H}_B \) cannot be written as a single product \( |a\rangle|b\rangle \). Such a vector is an **entangled state**. The standard examples are the four **Bell states** of two qubits (two-level systems with basis \( |0\rangle, |1\rangle \), such as spin up and down),
@@ -77,6 +82,8 @@ The results agree in this basis as well. A classical 50-50 mixture of \( |00\ran
 A pure state \( |a\rangle\otimes|b\rangle \) is a **product state**: each part has its own state vector. A mixed state is **separable** if it can be prepared as a random mixture of product states, \( \rho = \sum_k p_k\,\rho_A^{(k)}\otimes\rho_B^{(k)} \) (the notation \( \rho \) is defined in the next section). Product and separable states can be made by local operations and classical communication; entangled states cannot. For two qubits, \( c_{00}|00\rangle + c_{01}|01\rangle + c_{10}|10\rangle + c_{11}|11\rangle \) is a product exactly when \( c_{00}c_{11} - c_{01}c_{10} = 0 \). For example, \( (|00\rangle+|01\rangle+|10\rangle+|11\rangle)/2 \) passes and factors as \( |{+}\rangle|{+}\rangle \), whereas \( |\Phi^+\rangle \) gives \( 1/2 \).
 
 ## Density Matrices
+
+Compare two sources. One emits \( |\Phi^+\rangle \) every time. The other flips a fair coin and emits either \( |00\rangle \) or \( |11\rangle \). Both sources give equal numbers of 00 and 11 in a long run. In the \( x \) basis the Bell pair still gives matching results, while each coin-selected product state gives a match only half the time. We need a way to keep track of which amplitudes can interfere.
 
 ### Density Matrix
 
@@ -103,6 +110,8 @@ Both give 0 or 1 with probability 1/2. Measure in the \( x \) basis and they sep
     To tell a superposition from a mixture, compute the trace of rho squared: 1 means some measurement has a certain outcome, less than 1 means none does. It takes one matrix multiplication.
 
 ### Reduced Density Matrix
+
+Suppose Alice records 0 and Bob keeps his log private. For Alice's probability we add \( P(00)+P(01) \), since either entry in Bob's log is consistent with hers. The partial trace performs this sum over Bob's alternatives while retaining the information Alice needs to predict measurements in other bases too.
 
 Suppose Alice holds only part A of a joint system. All her predictions come from the **reduced density matrix**, obtained by the **partial trace** over B:
 
@@ -142,7 +151,9 @@ Real detectors are imperfect and perfect anticorrelation cannot be assumed. Clau
 
 For each \( \lambda \) the combination is \( A(B - B') + A'(B + B') \). One bracket is zero and the other \( \pm2 \), so the average obeys the **CHSH inequality** \( |S| \le 2 \). The singlet with \( a = 0^\circ, a' = 90^\circ, b = 45^\circ, b' = 135^\circ \) gives four terms of magnitude \( 1/\sqrt2 \) that all add, \( |S| = 2\sqrt2 \approx 2.83 \), the largest value quantum mechanics allows (Tsirelson's bound).
 
-A measured \( S \) comes from a finite number of pairs, so it carries a **standard error**, the typical size of its chance scatter, which shrinks as \( 1/\sqrt{N} \). An excess over 2 means something only if it is several times larger than that. The sim uses these ideas.
+To calculate one entry in \( S \), assign each outcome the value \( +1 \) or \( -1 \). The product is positive for a match and negative for a disagreement. If 15 of 100 pairs match and 85 disagree, the estimated correlation is \( (15-85)/100=-0.70 \). Repeat with a fresh set of pairs for each of the other three settings, then combine the four estimates with the signs shown above.
+
+A measured \( S \) comes from a finite number of pairs, so it carries a **standard error**, the typical size of its chance scatter, which shrinks as \( 1/\sqrt{N} \). Compare \( |S|-2 \) with the standard error. For example, \( |S|=2.10 \) exceeds the bound by five standard errors if the error is 0.02, but by only one if it is 0.10.
 
 #### Diagram: CHSH Bell Test Laboratory
 
@@ -229,6 +240,8 @@ No-cloning explains why a quantum signal cannot simply be amplified in an optica
 **Quantum key distribution** lets two parties create a shared secret random key and detect eavesdropping. In the BB84 protocol, Alice sends single photons, each encoding a bit in one of two bases chosen at random; Bob measures in a random basis; they publicly compare bases and keep the matching cases. An eavesdropper who intercepts and resends must guess the basis, guesses wrong half the time, and then causes an error half the time, giving a 25% error rate in the kept bits. Comparing a sample reveals it. Security proofs assume an authenticated classical channel and well-characterized hardware; real devices can have flaws that attacks exploit, so physics alone does not make a system secure. Transmission loss also limits distance.
 
 ## Decoherence
+
+In the partial trace calculation we deliberately ignored Bob's part of the pair. Now let the second system be a photon scattered from an atom. If it escapes without being collected, our predictions for the atom again require a partial trace. The important question is how well the outgoing photon distinguishes the alternatives for the atom.
 
 ### How Coherence Is Lost
 

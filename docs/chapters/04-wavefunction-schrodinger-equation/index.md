@@ -14,7 +14,8 @@ This chapter introduces probability amplitudes, the Schrödinger equation, stati
 
 ## Concepts Covered
 
-This chapter covers the following 24 concepts from the learning graph:
+<details markdown="1">
+<summary>24 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -43,6 +44,8 @@ This chapter covers the following 24 concepts from the learning graph:
 | Momentum-Space Wavefunction | 10 |
 | Heisenberg Uncertainty Principle | 8 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -60,6 +63,8 @@ This chapter builds on concepts from:
 [Chapter 1](../01-classical-physics-breaks/index.md) ended with a rule: add complex amplitudes for alternatives that nothing records, then square. That rule was applied to a handful of paths through an apparatus. A particle moving along a line has a continuum of places it could be, so it needs a continuum of amplitudes, and those amplitudes need an equation of motion. This chapter supplies both, using the complex numbers and vector spaces of [Chapter 2](../02-complex-numbers-probability-linear-algebra/index.md) and the differential equations of [Chapter 3](../03-differential-equations-fourier-hamiltonian/index.md).
 
 ## Amplitudes and Probabilities
+
+Chapter 3 gave us two ways to write a packet, one as a function of position and one as a set of wave amplitudes. Imagine preparing that packet over and over and recording a single position each time. Our first task is to predict the histogram of these readings. Our second is to predict how the histogram changes if we wait longer before measuring.
 
 ### Wavefunction
 
@@ -128,7 +133,7 @@ The rule is statistical. It does not say where a particular particle will appear
 
 In 10,000 repetitions, expect about 8,650 results inside the interval. The statistical scatter is roughly \( \sqrt{10000 \times 0.865 \times 0.135} \approx 34 \) counts, so 8,600 would be unremarkable and 8,000 would mean the preparation or the theory is wrong. Note that the factor \( e^{ik_0x} \) dropped out entirely.
 
-In the next simulation you calculate interval probabilities for three states of a particle confined to \( 0 \le x \le L \) and then test each number by sampling. The states are \( \sqrt{2/L}\sin(\pi x/L) \), \( \sqrt{2/L}\sin(2\pi x/L) \) and \( \sqrt{30/L^5}\,x(L-x) \), and each vanishes outside the interval.
+**Check by symmetry.** For each of the three states below, predict the probability of finding the particle in the left half of the box \( 0\le x\le L \). Compare \( |\psi(L-x)|^2 \) with \( |\psi(x)|^2 \) before integrating. The states are \( \sqrt{2/L}\sin(\pi x/L) \), \( \sqrt{2/L}\sin(2\pi x/L) \) and \( \sqrt{30/L^5}\,x(L-x) \), and each vanishes outside the interval.
 
 #### Diagram: Born Rule Position Sampler
 
@@ -274,7 +279,7 @@ the interference term is proportional to \( \mathrm{Re}\,e^{i\theta} = \cos\thet
 
 This runs from 0.924 at \( \theta = 0 \), through 0.500 at \( \theta = \pi/2 \), down to 0.076 at \( \theta = \pi \). By contrast, \( i\psi_0 = (i\phi_1 + i\phi_2)/\sqrt2 \) has \( P_{\text{left}} = 0.924 \), identical to \( \psi_0 \), because both terms were rotated together.
 
-The simulation below lets you apply each kind of phase separately and see which one moves probability.
+**Try a sign change.** Multiply both terms by \( -1 \), then try multiplying only the second term by \( -1 \). The first change leaves the density alone. The second adds \( \pi \) to the relative phase and swaps the probabilities of the two halves.
 
 #### Diagram: Relative and Global Phase Explorer
 
@@ -462,6 +467,8 @@ Type: infographic
 
 ## Probability Flow
 
+Focus on an interval \( a<x<b \). If probability enters through the left edge at 0.08 per second and leaves through the right edge at 0.03 per second, the probability inside rises at 0.05 per second. With rightward flow counted as positive, the balance is \( dP(a<x<b)/dt=j(a,t)-j(b,t) \).
+
 ### Probability Current
 
 If the probability in one region falls, it must rise elsewhere. To track the flow, differentiate the density, \( \partial_t\rho = \Psi^*\partial_t\Psi + \Psi\,\partial_t\Psi^* \), and substitute the Schrödinger equation and its complex conjugate. For real \( V \) the potential terms cancel, leaving the **continuity equation**
@@ -508,7 +515,7 @@ Rearranged, it reads \( \psi'' = (2m/\hbar^2)(V - E)\,\psi \), which tells you t
 |--------|-----------|---------------------|
 | \( E > V \) | Bends toward the axis | Oscillates, faster when \( E - V \) is larger |
 | \( E < V \) | Bends away from the axis | Grows or decays roughly exponentially |
-| \( E = V \) | Zero | Inflection point |
+| \( E = V \) | Zero | Linear over an interval of equality. An inflection requires a change in curvature sign. |
 
 **Worked example.** Usually one is given \( V \) and seeks \( \psi \). Running the equation backwards is instructive. Suppose \( \psi = A e^{-x^2/2a^2} \). Then \( \psi'' = (x^2/a^4 - 1/a^2)\psi \), and solving the equation for the potential gives
 
@@ -622,7 +629,7 @@ The value \( n = 0 \) gives \( \psi = 0 \), no particle at all, and negative \( 
 
 The \( 1/L^2 \) dependence has practical weight. Shrinking a structure that confines electrons raises its energy levels, so the color of light it absorbs and emits can be chosen by choosing its size. Semiconductor quantum dots and the quantum wells inside laser diodes are engineered this way, though real devices need finite walls and the electron's effective mass in the material.
 
-In the simulation you hunt for allowed energies: start at the left wall with \( \psi = 0 \), pick any energy, and see whether the solution arrives at zero at the right wall.
+Try a wave number halfway between the first two allowed values, \( k=3\pi/(2L) \). The trial function \( \sin(kx) \) vanishes at the left wall but reaches \( -1 \) at the right wall. No nonzero scale factor can fix that boundary value.
 
 #### Diagram: Boundary Conditions Select the Energy
 
@@ -685,6 +692,8 @@ If \( V \) is finite, the right side vanishes as \( \epsilon \to 0 \).
     A function can obey every boundary condition and still not be an energy eigenfunction, like the parabola in the box. Eigenfunctions must also satisfy \( \hat H\psi = E\psi \) with one constant \( E \) at every point, so test that separately.
 
 ## Operators and Measurable Quantities
+
+In the box, \( c_n \) measures the overlap with the energy eigenfunction \( \phi_n \). Its squared magnitude answers a question about **energy**. To ask whether the particle is in the left half, we must first reconstruct the wavefunction, then integrate its squared magnitude over that half. The choice of measurement determines which amplitudes we need.
 
 ### Position Operator
 
@@ -805,6 +814,8 @@ A state that is 99.86% ground state has an energy spread of almost half the grou
 
 ### Momentum-Space Wavefunction
 
+A wave-number interval \( dk \) corresponds to a momentum interval \( dp=\hbar\,dk \). Both intervals describe the same outcomes. If \( F(k) \) is the normalized Fourier amplitude from Chapter 3, we need \( |\phi(p)|^2dp=|F(k)|^2dk \). Thus we can take \( \phi(p)=F(p/\hbar)/\sqrt{\hbar} \).
+
 The **momentum-space wavefunction** \( \phi(p) \) is the Fourier transform of \( \psi(x) \):
 
 \[ \phi(p) = \frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}\psi(x)\,e^{-ipx/\hbar}\,dx . \]
@@ -826,7 +837,7 @@ It limits which states exist. No preparation yields a small spread in both quant
 | Box parabola | \( 0.189\,L \) | \( \sqrt{10}\,\hbar/L \) | 0.598 |
 | Exponential | \( 0.707\,a \) | \( \hbar/a \) | 0.707 |
 
-The bound is why confinement costs energy. An electron held to \( \sigma_x = 0.1 \) nm has \( \sigma_p \ge \hbar/2\sigma_x \), so its mean kinetic energy is at least \( \hbar^2/8m\sigma_x^2 = 0.95 \) eV. The last simulation lets you calculate with the Gaussian, the one state that sits exactly on the bound.
+The bound is why confinement costs energy. An electron held to \( \sigma_x = 0.1 \) nm has \( \sigma_p \ge \hbar/2\sigma_x \), so its mean kinetic energy is at least \( \hbar^2/8m\sigma_x^2 = 0.95 \) eV. For a minimum-uncertainty Gaussian with zero mean momentum, halving the width doubles the momentum spread. Its mean kinetic energy therefore rises by a factor of four.
 
 #### Diagram: Gaussian Position and Momentum Explorer
 

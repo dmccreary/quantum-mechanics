@@ -14,7 +14,8 @@ This chapter defines measurement sensitivity and the standard and Heisenberg lim
 
 ## Concepts Covered
 
-This chapter covers the following 15 concepts from the learning graph:
+<details markdown="1">
+<summary>15 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -33,6 +34,8 @@ This chapter covers the following 15 concepts from the learning graph:
 | Squeezed Light Sensing | 2 |
 | Gravitational Wave Detection | 1 |
 | Classical Sensor Baseline | 5 |
+
+</details>
 
 ## Prerequisites
 
@@ -59,6 +62,8 @@ This chapter builds on concepts from:
 We apply the same evidence standard here as we will to quantum computing. Sensing has a long record of working instruments, but a new quantum sensor still has to beat a named alternative on a named task.
 
 ## What a Sensor Is Judged By
+
+Chapter 16 used a magnetic field gradient to convert position into a frequency. At 425.8 Hz per millimeter, a frequency uncertainty of 42.58 Hz corresponds to a position uncertainty of 0.10 mm along the gradient. We divided the noise in the reading by the change in reading per millimeter. The same calculation works for a sensor that reports a voltage, a phase or a fraction of excited atoms.
 
 ### Quantum Sensor
 
@@ -90,6 +95,8 @@ A smaller \( \eta \) is better. Sensitivity is not the same as **accuracy**, the
 **Worked example.** A [review from University College London](https://arxiv.org/pdf/2110.02913) (2021 preprint) reports that commercial optically pumped magnetometers of that generation reached 7 to 15 fT/√Hz between 1 and 100 Hz, and that fields from the brain outside the head are typically 10 to 1000 fT. Take \( \eta = 10 \) fT/√Hz and a signal of 100 fT recorded in a 100 Hz bandwidth. The root-mean-square noise is roughly \( \eta\sqrt{100 \text{ Hz}} = 100 \) fT, a signal-to-noise ratio of 1 for a single event. Averaging 100 repeated events raises it to 10. This counts sensor noise only; interference from the surroundings can be far larger.
 
 ## The Noise Set by Counting
+
+Imagine repeating a measurement on 10,000 fresh atoms each time. If half are excited on average, the count fluctuates around 5,000. A fluctuation of 50 atoms means a change of \( 50/10{,}000=0.005 \) in the measured fraction. To decide whether a small shift is detectable, we need to know how typical a fluctuation of that size is.
 
 ### Quantum Projection Noise
 
@@ -179,9 +186,9 @@ Type: microsim
 
 ### Coherence Time
 
-The **coherence time** is how long a superposition keeps a usable relative phase. Following the notation of [Chapter 11](../11-two-state-systems-magnetic-resonance/index.md), \( T_1 \) is the time for populations to relax, \( T_2 \) the decay time of an individual system's coherence, and \( T_2^* \) the faster apparent decay of an ensemble whose members see slightly different fields. In the simplest model the fringe contrast after a time \( T \) is \( C = e^{-T/T_2} \).
+The **coherence time** is how long a superposition keeps a usable relative phase. Following the notation of [Chapter 13](../13-entanglement-bell-decoherence/index.md), \( T_1 \) is the time for populations to relax, \( T_2 \) the decay time of an individual system's coherence, and \( T_2^* \) the faster apparent decay of an ensemble whose members see slightly different fields. In the simplest model the fringe contrast after a time \( T \) is \( C = e^{-T/T_2} \).
 
-**Example.** A longer exposure builds more phase but loses contrast. Each shot resolves a frequency to about \( 1/(CT\sqrt N) \), and a total time \( \tau \) allows \( \tau/T \) shots. The averaged uncertainty therefore goes as \( e^{T/T_2}/\sqrt{T} \), which is smallest at \( T = T_2/2 \). This assumes exponential decay and no dead time.
+**Example.** A longer exposure builds more phase but loses contrast. Each shot resolves an angular frequency to about \( 1/(CT\sqrt N) \), and a total time \( \tau \) allows \( \tau/T \) shots. The averaged uncertainty therefore goes as \( e^{T/T_2}/\sqrt{T} \), which is smallest at \( T = T_2/2 \). This assumes exponential decay and no dead time.
 
 ### Ramsey Interferometry
 
@@ -195,7 +202,11 @@ If the oscillator is detuned from the transition by \( \Delta f \),
 
 \[ P_e = \frac{1}{2}\left[1 + C\cos(2\pi\,\Delta f\,T)\right]. \]
 
-The fringes are spaced by \( 1/T \) in frequency, so longer waits give finer lines. At the steepest point, projection noise gives \( \delta\phi = 1/(C\sqrt N) \). Norman Ramsey received a share of the 1989 Nobel Prize in Physics for this method and its use in atomic clocks.
+The fringes are spaced by \( 1/T \) in frequency, so longer waits give finer lines. Why work halfway up a fringe? At a peak the slope vanishes, so a small change of phase barely changes the count. Halfway up, \( P_e=1/2 \) and the magnitude of the slope with respect to phase is \( C/2 \). Divide the projection noise by this slope to obtain
+
+\[ \delta\phi=\frac{1/(2\sqrt N)}{C/2}=\frac{1}{C\sqrt N}. \]
+
+Since a full cycle is \( 2\pi \) radians, the corresponding frequency uncertainty in one shot is \( \delta f=\delta\phi/(2\pi T) \). Norman Ramsey received a share of the 1989 Nobel Prize in Physics for this method and its use in atomic clocks.
 
 **Worked example.** A strontium clock transition is at 429 THz. With \( N = 10^4 \) atoms, \( T = 0.5 \) s, \( C \approx 1 \), and \( \tau = 1000 \) s of back-to-back cycles, the fractional frequency uncertainty at the projection-noise limit is
 
@@ -221,7 +232,7 @@ Type: microsim
 **Bloom Verb:** differentiate<br/>
 **Learning Objective:** The learner will differentiate the effects of free evolution time, decoherence and a spin echo pulse on an ensemble's fringe signal.
 
-**Prerequisites:** pi/2 pulse, pi pulse, detuning, contrast, T2, T2* (defined above and in Chapter 11).
+**Prerequisites:** pi/2 pulse, pi pulse, detuning, contrast, T2, T2* (see Chapter 13 for relaxation and the discussion above for ensemble dephasing).
 
 **Evidence of Mastery:** For four changes to the experiment, the learner predicts the effect before running it. Mastery is 3 of 4 correct.
 
@@ -261,9 +272,11 @@ Type: microsim
 
 ## Superconducting Sensors
 
+A Ramsey experiment compares two phases after a wait. In a superconducting loop we can compare phases along two paths around the loop instead. Magnetic flux changes their relative phase, and interference changes how much current the device can carry.
+
 ### Superconductivity
 
-Below a critical temperature, many materials lose all electrical resistance and expel magnetic flux from their interior. This is **superconductivity**. In conventional superconductors, lattice vibrations produce an effective attraction that binds electrons into **Cooper pairs**, which behave collectively as bosons and share a single macroscopic wavefunction \( \psi = \sqrt{n_s}\,e^{i\theta} \). The phase \( \theta \) becomes a physical quantity of a whole piece of metal.
+Below a critical temperature, many materials lose all electrical resistance and expel magnetic flux from their interior. This is **superconductivity**. In conventional superconductors, lattice vibrations produce an effective attraction that binds electrons into **Cooper pairs**, which behave collectively as bosons and share a single macroscopic wavefunction \( \psi = \sqrt{n_s}\,e^{i\theta} \). As in the two-path experiment, a common phase shift has no observable effect. A junction lets us measure the effect of a phase difference between two superconductors.
 
 **Example.** The wavefunction must return to itself around a ring. As a result, the magnetic flux through a thick superconducting ring is restricted to multiples of the **flux quantum**
 
@@ -308,6 +321,8 @@ A passing gravitational wave stretches one arm of an interferometer and squeezes
 Squeezing is now part of routine operation. For the fourth observing run, which began in May 2023, the LIGO team reported quantum noise reduced by up to 5.2 dB at Hanford and 6.1 dB at Livingston, using a 300 m filter cavity that rotates the squeezing angle with frequency ([Capote et al., 2024 preprint](https://arxiv.org/abs/2411.14607)). The rotation matters because high frequencies are limited by shot noise and low frequencies by radiation pressure, which want opposite quadratures. This is a clear, documented case of a quantum-state technique improving a working instrument.
 
 ## Comparing With What Exists
+
+Suppose the signal lasts only a tenth of a second. Averaging for ten seconds could make a steady calibration field easy to see while washing out the event of interest. Decide how quickly the instrument must respond before comparing the quoted noise levels.
 
 ### Classical Sensor Baseline
 

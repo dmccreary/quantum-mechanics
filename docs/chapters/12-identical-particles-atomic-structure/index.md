@@ -14,7 +14,8 @@ This chapter builds composite state spaces and applies exchange symmetry to atom
 
 ## Concepts Covered
 
-This chapter covers the following 17 concepts from the learning graph:
+<details markdown="1">
+<summary>17 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -36,6 +37,8 @@ This chapter covers the following 17 concepts from the learning graph:
 | Bose-Einstein Condensation | 9 |
 | Covalent Bond | 6 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -55,6 +58,8 @@ This chapter builds on concepts from:
 Until now each problem had one particle. Matter has many, and two new ideas are needed: a state space for combined systems, and a rule for particles that cannot be told apart. The first is mathematics. The second is a fact about nature with enormous consequences.
 
 ## Many Particles
+
+Give each of two atoms its own two-level system from Chapter 11. If the atoms occupy separate traps, we can label a reading by its trap. The possible records are ground-ground, ground-excited, excited-ground and excited-excited. A state of the pair needs an amplitude for each record. Later we will ask what changes when we cannot attach physical meaning to particle labels.
 
 ### Tensor Product Space
 
@@ -79,6 +84,8 @@ When there is no interaction, \( V = V_1(x_1) + V_2(x_2) \), product functions \
 **Worked example.** Two particles of equal mass in an infinite square well of width \( L \) have \( E = (n_1^2 + n_2^2)E_1 \), where \( E_1 \) is the one-particle ground energy. The ground state \( (1,1) \) has energy \( 2E_1 \) and the first excited level, \( 5E_1 \), is shared by \( (1,2) \) and \( (2,1) \). The probability that both ground-state particles are in the left half is \( \tfrac12\times\tfrac12 = \tfrac14 \), since the function factors and the particles are uncorrelated. An interaction \( V(x_1-x_2) \) would destroy that factorization.
 
 ### Indistinguishable Particles
+
+Put one identical atom in each of two traps. Exchanging the numbers you wrote beside the atoms changes no detector reading. Moving both atoms into the left trap does change a reading. We can still label traps, orbitals and spin directions even when the labels of the particles themselves have no observable meaning.
 
 Two billiard balls with identical paint can still be tracked: follow their trajectories. Electrons have no trajectories, and when their wavefunctions overlap there is no fact about which one arrived where. All electrons have exactly the same mass, charge and spin. Particles with identical intrinsic properties are **indistinguishable particles**, and every observable, including \( \hat{H} \), must be unchanged when their labels are swapped.
 
@@ -200,6 +207,8 @@ The vanishing determinant gives the **Pauli exclusion principle**: no two identi
 
 ## Atoms and Bonds
 
+Two electrons in the same spatial orbital have a symmetric spatial wavefunction. To make the full state antisymmetric, their spin state must be the singlet from Chapter 10. Put one electron in a different orbital and both symmetric and antisymmetric spatial combinations become possible. We can now look for the energy difference between them in helium.
+
 ### Exchange Interaction
 
 Add a repulsion \( V(r_{12}) \) between two electrons. In a symmetrized or antisymmetrized spatial state its average energy is \( J \pm K \), where
@@ -284,9 +293,11 @@ In H₂⁺ and H₂, electrons shared between two protons lower the energy. Comb
 
 ## Quantum Gases
 
+Filling atomic orbitals required two pieces of information. Which states are available, and how many particles can occupy each one? In a large solid we group nearby states into energy intervals. Counting the states in each interval answers the first question. Exchange symmetry still controls the second.
+
 ### Density of States
 
-With huge numbers of particles, levels are too close to list. The **density of states** \( g(E) \) counts one-particle states per unit energy: \( g(E)\,dE \) is the number between \( E \) and \( E+dE \). For a particle in a box of volume \( V \) the allowed wave vectors form a grid with one point per volume \( (2\pi)^3/V \) (using periodic boundary conditions). The number with \( |\mathbf{k}| < k \) is \( V k^3/6\pi^2 \) per spin state. Substituting \( E = \hbar^2k^2/2m \), including two spin states, and differentiating gives
+With huge numbers of particles, levels are too close to list. The **density of states** \( g(E) \) counts one-particle states per unit energy: \( g(E)\,dE \) is the number between \( E \) and \( E+dE \). For a particle in a box of volume \( V \) the allowed wave vectors form a grid with one point per volume \( (2\pi)^3/V \) (using periodic boundary conditions). For one spin orientation, divide the volume of a sphere of radius \( k \) by the volume per grid point. This gives \( (4\pi k^3/3)/[(2\pi)^3/V]=Vk^3/(6\pi^2) \) states. Substituting \( E = \hbar^2k^2/2m \), including two spin states, and differentiating gives
 
 \[ g(E) = \frac{V}{2\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt{E}. \]
 

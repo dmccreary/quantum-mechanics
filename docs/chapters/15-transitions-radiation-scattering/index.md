@@ -14,7 +14,8 @@ This chapter computes transition rates between states and applies them to absorp
 
 ## Concepts Covered
 
-This chapter covers the following 14 concepts from the learning graph:
+<details markdown="1">
+<summary>14 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -32,6 +33,8 @@ This chapter covers the following 14 concepts from the learning graph:
 | Scattering Cross Section | 3 |
 | Born Approximation | 2 |
 | Rutherford Scattering | 1 |
+
+</details>
 
 ## Prerequisites
 
@@ -56,6 +59,8 @@ The methods of [Chapter 14](../14-perturbation-variational-wkb/index.md) found e
 
 ## Transitions
 
+In Chapter 14 we asked where the energy levels move when a field is applied. Now switch a field on for a finite time and remove it. The original levels are back in place, but the atom may occupy a different one. Prepare the same initial state repeatedly and count how often the final energy differs.
+
 ### Time-Dependent Perturbation
 
 Expand the state in unperturbed eigenstates with the free phases factored out, \( |\psi(t)\rangle = \sum_n c_n(t)\,e^{-iE_nt/\hbar}|n\rangle \). The Schrödinger equation becomes, exactly,
@@ -79,6 +84,8 @@ A very short pulse delivers little impulse, and a very long one has almost no Fo
 The **transition probability** is \( P_{i\to f}(t) = |c_f(t)|^2 \). For a harmonic perturbation \( \hat{H}' = \hat{V}e^{-i\omega t} + \hat{V}^\dagger e^{i\omega t} \), switched on at \( t = 0 \), near resonance \( \omega \approx \omega_{fi} \) only the first term matters, and
 
 \[ P_{i\to f}(t) = \frac{4|V_{fi}|^2}{\hbar^2}\,\frac{\sin^2(\Delta t/2)}{\Delta^2}, \qquad \Delta = \omega_{fi} - \omega. \]
+
+At resonance both numerator and denominator vanish. Use \( \sin u\approx u \) near zero to see that the ratio tends to \( t^2/4 \). Here detuning is transition frequency minus drive frequency. Chapter 11 used the opposite order. Reversing the sign leaves this probability unchanged because both terms are squared.
 
 Compare the exact Rabi formula of [Chapter 11](../11-two-state-systems-magnetic-resonance/index.md), with \( \omega_1 = 2|V_{fi}|/\hbar \): the perturbative result is what remains when \( \omega_1 \) is small compared with the detuning, or when \( t \) is short.
 
@@ -152,6 +159,8 @@ This is the **Fermi golden rule**. It holds for times long enough to resolve ene
 
 ## Light and Atoms
 
+Two beams can have exactly the same frequency and intensity yet drive different transitions. Rotate the electric field direction and you change which component of the atom's dipole couples to the light. Frequency tells us which energy gaps match. The matrix element tells us whether that polarization can connect the two states.
+
 ### Light-Atom Interaction
 
 For an atom in an electromagnetic wave, the leading **light-atom interaction** couples the electron charge to the electric field. Magnetic forces are weaker by about \( v/c \approx \alpha \). We treat the field classically, \( \mathbf{E} = \mathbf{E}_0\cos(\mathbf{k}\cdot\mathbf{r} - \omega t) \), and the atom quantum mechanically, the **semiclassical approximation**. It accounts for absorption and stimulated emission but not for spontaneous emission.
@@ -206,6 +215,8 @@ Without the stimulated term, Planck's law cannot be recovered. The two formulas 
 
 ### Selection Rules
 
+Consider light polarized along \( z \) and an initial 1s state. For a final 2s state, both wavefunctions are even under inversion, while the factor \( z \) changes sign. Each volume element in the dipole integral cancels the element opposite it. For a final \( 2p_z \) state, the wavefunction changes sign too, so the two elements reinforce.
+
 A dipole matrix element often vanishes by symmetry. The **selection rules** say which survive. The operator \( \mathbf{r} \) is odd under parity, so initial and final states must have opposite parity. Its angular behavior is that of \( l = 1 \), so for one electron
 
 \[ \Delta l = \pm1, \qquad \Delta m_l = 0, \pm1, \qquad \Delta m_s = 0. \]
@@ -225,6 +236,8 @@ A state with lifetime \( \tau \) has a population \( e^{-t/\tau} \) and an ampli
     The chain from a dipole integral to a lifetime has many factors, and dropping a \( 2\pi \) somewhere is a rite of passage. You have handled every ingredient already, so check units at each step and compare with the 1.6 ns benchmark.
 
 ## Scattering Theory
+
+Imagine a thin target with one scattering center. A beam delivers \( 10^8 \) particles per square meter per second and a detector counts two scattered particles per second. For perfect detection, the effective area feeding that detector is \( 2/10^8=2\times10^{-8} \) square meters. This illustrative ratio of rate to flux is the starting point for a cross section.
 
 ### Scattering Cross Section
 

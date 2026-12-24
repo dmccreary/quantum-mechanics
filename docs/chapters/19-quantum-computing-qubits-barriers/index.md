@@ -14,7 +14,8 @@ This chapter presents the circuit model and the main algorithms, then the physic
 
 ## Concepts Covered
 
-This chapter covers the following 25 concepts from the learning graph:
+<details markdown="1">
+<summary>25 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -44,6 +45,8 @@ This chapter covers the following 25 concepts from the learning graph:
 | Photonic Qubit | 1 |
 | Cryogenic Bottleneck | 3 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -72,6 +75,8 @@ The physics here is not in doubt. Superposition and entanglement are confirmed, 
 We build the circuit model, survey the algorithms, and then meet the barriers in order: moving data in and out, gate errors, decoherence, error correction, wiring and cooling. Figures about hardware are dated, and many come from the groups that built the devices. For a longer skeptical treatment, see the companion book [A Skeptic's Guide to Quantum Computing](https://dmccreary.github.io/quantum-computing/).
 
 ## The Circuit Model
+
+In a Ramsey sensor, the first pulse prepares a superposition, an unknown field changes its phase, and the final pulse turns that phase into a measurable population. A circuit uses the same sequence of preparation, controlled evolution and readout. Here we choose the operations to make the final probabilities reveal something about an input.
 
 ### Qubit
 
@@ -145,6 +150,8 @@ Choices for every item: 0.00, 0.15, 0.50, 0.85, 1.00.
 </details>
 
 ### Multi-Qubit Register
+
+For two qubits, label the possible records \( 00,01,10,11 \). A preparation with equal amplitudes on \( 00 \) and \( 11 \) and zero elsewhere gives each qubit a 50% chance of being 1. Two independent fair bits have those same individual probabilities. The difference appears in the joint record, where the first preparation never produces \( 01 \) or \( 10 \).
 
 A **multi-qubit register** is \( n \) qubits treated as one system. Its space is the tensor product of the single-qubit spaces, with basis states labeled by bit strings:
 
@@ -222,6 +229,8 @@ Type: microsim
 
 ## Where the Speedups Are
 
+Four gates on four separate qubits might run simultaneously. Four successive gates on one qubit require four time slots. At an illustrative 100 ns per slot, those schedules take 100 ns and 400 ns even though both contain four gates. A claim about speed therefore needs to say which resource was counted and how it grows as the input grows.
+
 ### Computational Complexity
 
 **Computational complexity** classifies problems by how the resources needed grow with input size \( n \). **P** holds problems solvable in polynomial time; **NP** those whose proposed solutions can be checked in polynomial time; **BQP** those a quantum computer solves in polynomial time with small error probability. BQP contains P. Factoring lies in NP and BQP but is not known to be NP-complete, and there is no known efficient quantum algorithm for NP-complete problems. [Bennett, Bernstein, Brassard and Vazirani](https://arxiv.org/abs/quant-ph/9701001) showed that with only black-box access, unstructured search cannot be done in fewer than about \( \sqrt N \) queries.
@@ -266,6 +275,8 @@ A **variational quantum algorithm** runs a short parameterized circuit, measures
 
 ## Getting Data In and Answers Out
 
+Suppose a chemistry calculation needs one energy difference to a specified precision. List the work before the first gate, including preparing the molecular data, and the work after the last gate, including estimating that difference from repeated measurements. A fast middle step helps only in proportion to the time it saves across this whole calculation.
+
 ### Data Loading Bottleneck
 
 The **data loading bottleneck** is the cost of encoding classical data into quantum states. Preparing a general state of \( N \) numbers takes of order \( N \) operations, even though it needs only \( \log_2 N \) qubits. Some algorithms assume a **quantum random-access memory** that loads data in superposition; we know of no large working one. If loading \( N \) numbers costs \( N \) steps, any claimed speedup beyond linear in \( N \) for processing them is gone. [Hoefler, Häner and Troyer](https://arxiv.org/abs/2307.00523) argued in 2023 that practical advantage needs small input data together with a better-than-quadratic speedup.
@@ -283,6 +294,8 @@ The **readout and sampling cost** is the price of extracting an answer. Each run
     "It tries all answers at once" is false, because measurement returns one of them at random. For any claimed speedup, ask how interference concentrates probability on the answer, and what loading and readout cost.
 
 ## The Error Problem
+
+Imagine an ideal circuit that should return 1 half the time. If a miscalibrated pulse shifts the true output probability to 0.53, taking more shots makes the observed fraction cluster more tightly around 0.53. Repetition reduces sampling uncertainty while leaving this bias in place.
 
 ### Gate Fidelity
 
@@ -308,6 +321,8 @@ The **qubit decoherence budget** is the number of operations that fit within the
 **Worked example (illustrative values).** A superconducting qubit with \( T = 100 \) µs and a 50 ns gate has an error of \( 5\times10^{-4} \) per gate time, room for about 2,000 sequential gate times. A trapped ion with \( T = 10 \) s and a 100 µs gate has \( 10^{-5} \), room for 100,000. The ion has the larger budget but each operation is 2,000 times slower, so a long computation takes correspondingly longer. Compare platforms on both numbers.
 
 ### Quantum Error Correction
+
+A useful check asks a limited question. If two bits are supposed to agree, learning that they disagree flags a fault without telling us whether the intended pair was 00 or 11. Preserving that ambiguity matters when both possibilities are present in a superposition.
 
 **Quantum error correction** spreads one **logical qubit** across many physical qubits so that errors can be detected and undone. Three obstacles seemed to forbid it: states cannot be copied, measurement disturbs them, and errors are continuous. The resolutions are to entangle instead of copy, to measure only **stabilizers** (joint parities that reveal the error but not the encoded amplitudes), and to note that the parity measurement projects a small continuous error into either no error or a full flip.
 

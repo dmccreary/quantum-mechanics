@@ -14,7 +14,8 @@ This chapter examines laser cooling, atom trapping, and the main sensor types, a
 
 ## Concepts Covered
 
-This chapter covers the following 15 concepts from the learning graph:
+<details markdown="1">
+<summary>15 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -33,6 +34,8 @@ This chapter covers the following 15 concepts from the learning graph:
 | Rydberg Electric Field Sensor | 1 |
 | Sensor Sensitivity Budget | 5 |
 | Lab-to-Product Path | 4 |
+
+</details>
 
 ## Prerequisites
 
@@ -57,6 +60,8 @@ This chapter builds on concepts from:
 We first build the tools for preparing atoms and then visit the main instruments. Statements about performance and products carry dates and sources. Where the only source is the maker or developer, we say so.
 
 ## Preparing the Atoms
+
+Chapter 17 showed why a longer observation can reveal a smaller frequency shift. But a moving atom may leave the laser beam before the observation ends. If the illuminated region is 1 cm wide, an atom crossing at 100 m/s spends only 0.1 ms there. At 1 m/s it spends 10 ms. Cooling and trapping give us control over that observation time.
 
 ### Laser Cooling
 
@@ -86,6 +91,8 @@ A **Rydberg atom** has an electron excited to a large principal quantum number \
 
 ### Atomic Clock
 
+Picture a clock probing the two sides of a symmetric resonance peak. If the probe frequencies are equally far from the center, the two readings agree. If the oscillator drifts, one reading rises while the other falls. Their difference tells the clock which way to correct the oscillator. Counting the corrected oscillator's cycles gives elapsed time.
+
 An **atomic clock** locks an oscillator to an atomic transition and counts its cycles. The SI second is defined by the microwave hyperfine transition of cesium-133, at exactly 9,192,631,770 Hz. The interrogation is the Ramsey sequence of Chapter 17. A clock is judged by two numbers: **stability**, how much its frequency scatters over a given averaging time, and **systematic uncertainty**, how well all shifts of the atomic frequency are known.
 
 **Example.** Miniature atomic clocks are commercial products. NIST reports that it demonstrated the first chip-scale atomic clock in 2004 and that the first commercial version followed in January 2011, at about \( 10^{-11} \) uncertainty ([NIST program slides](https://www.nist.gov/document/vcat-nist-csademopdf)). DARPA, which funded the program, states that it achieved roughly a 100-fold reduction in size and 50-fold reduction in power ([DARPA timeline](https://www.darpa.mil/about/innovation-timeline/chip-scale-atomic-clock)).
@@ -109,6 +116,12 @@ A receiver finds its position from the travel times of signals sent by satellite
 **Example.** Light travels 9 m in 30 ns. Relativity is not optional either: a satellite clock gains about 45.7 µs per day from weaker gravity and loses 7.2 µs per day from its orbital speed, a net gain of 38.5 µs per day. Uncorrected, this would amount to kilometers of ranging error each day.
 
 ## Gravity and Motion
+
+A clock compares an oscillator with an internal atomic transition. An accelerometer can instead compare an atom's motion with the positions of laser wavefronts at three successive pulses. For \( x(t)=x_0+v_0t+at^2/2 \), form the combination
+
+\[ x(2T)-2x(T)+x(0)=aT^2. \]
+
+The starting position and constant velocity cancel. Multiplying the remaining displacement by the laser's effective wave number converts it to phase.
 
 ### Atom Interferometry
 
@@ -181,6 +194,8 @@ A different approach matches measured magnetic anomalies to a map. In an April 2
 
 ## Fields
 
+A magnetic field can change how fast a spin turns. We could time that rotation directly or scan a drive frequency to find the shifted resonance. As you compare the instruments below, identify which quantity the detector actually records and what converts that reading into field strength.
+
 ### Optically Pumped Magnetometer
 
 An **optically pumped magnetometer** (OPM) polarizes the spins of atoms in a small glass cell with laser light and watches, optically, how a magnetic field rotates them. Near zero field, with a dense vapor, rapid collisions stop causing decoherence (the spin-exchange relaxation-free regime), which gives very high sensitivity at the cost of a narrow operating range. No cryogenics are needed.
@@ -227,7 +242,7 @@ A **sensor sensitivity budget** lists every noise source, expressed in the units
 | Magnetic interference left after shielding | 12 |
 | Total | 25 |
 
-Eliminating projection noise entirely, for example with a perfect entangled state, lowers the total from 25.2 to 24.7. Halving vibration noise lowers it to 18.2. A quantum enhancement aimed at a term that does not dominate buys almost nothing.
+The unrounded sum of squares is \( 5^2+8^2+20^2+12^2=633 \), giving \( \sqrt{633}\approx25.2 \) fT/√Hz. As a best-case test, set the projection term to zero. Even that would give \( \sqrt{608}\approx24.7 \) fT/√Hz. Halving the vibration term instead replaces \( 20^2 \) with \( 10^2 \), giving \( \sqrt{333}\approx18.2 \) fT/√Hz. A quantum enhancement aimed at a term that does not dominate buys almost nothing.
 
 !!! mascot-tip "Attack the Largest Term"
     ![Fermi giving a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }

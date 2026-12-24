@@ -14,7 +14,8 @@ This chapter takes a very skeptical, pro-evidence view of the economics of quant
 
 ## Concepts Covered
 
-This chapter covers the following 22 concepts from the learning graph:
+<details markdown="1">
+<summary>22 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -41,6 +42,8 @@ This chapter covers the following 22 concepts from the learning graph:
 | Quantum Claim Audit | 2 |
 | Quantum Investment Memo | 1 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -64,6 +67,8 @@ Dated facts here were read in December 2026. Expect some to be out of date when 
 
 ## The Bar to Clear
 
+Chapter 19 counted gates, repetitions and physical qubits. A customer usually has a different unit in mind, such as the cost of one molecular energy estimate accurate enough to choose between two candidates. Write down the input, required precision and deadline first. Those choices determine which classical and quantum results can fairly be compared.
+
 ### Classical Computing Baseline
 
 The **classical computing baseline** is the best classical method for the same problem, at the same accuracy, on current hardware, with comparable effort spent on tuning it. A comparison with an untuned program, an outdated algorithm or a brute-force simulation is not a baseline. The baseline also moves, and a new quantum result often prompts a better classical one.
@@ -81,6 +86,8 @@ A **quantum supremacy benchmark** is a task chosen to be hard for classical comp
 **Example.** Announcing its Willow chip on [9 December 2024](https://blog.google/technology/research/google-willow-quantum-chip/), Google estimated that a leading supercomputer would need \( 10^{25} \) years for a sampling task that Willow finished in under five minutes. The same post said the benchmark had no demonstrated commercial application and expected classical methods to improve.
 
 ### Commercial Quantum Advantage
+
+**Illustrative calculation.** A job takes 100 minutes, including 80 minutes for preparation and verification. Suppose a new processor cuts the remaining 20 minutes to 2. The calculation itself is ten times faster, but the complete job takes 82 minutes. The customer sees a speedup of \( 100/82\approx1.22 \). To compare costs we would also need the price of those two minutes on the new processor.
 
 **Commercial quantum advantage** means a paying user gets an answer they need, better or cheaper than by any classical route, after all costs of the quantum computation are counted. It is a much higher bar than supremacy. The evidence we would want is a named customer task, a current baseline, the full cost, and repeat purchases.
 
@@ -135,6 +142,8 @@ A **machine learning pilot** uses quantum circuits as models or speeds up linear
     A press release saying a company "used" a quantum computer on a business problem usually leaves out whether a classical solver did it better. Look for that comparison, and if it is missing, record the claim as untested.
 
 ## Readiness, Revenue and Forecasts
+
+Imagine a pilot that produces an accurate answer once. The next test is whether the team can repeat it on unfamiliar inputs, on schedule and at a known cost. A separate test is whether a customer will pay for the next run. Record the evidence for each question separately when reading a company announcement.
 
 ### Technology Readiness Level
 
@@ -212,7 +221,7 @@ The **expected value of an investment** weighs discounted payoffs by their proba
 
 \[ EV = \sum_i p_i\,\frac{V_i}{(1+r)^{t_i}} - C. \]
 
-The probabilities are judgments, so report how the answer depends on them.
+Here \( C \) is paid today. Outcome \( i \) has probability \( p_i \) and pays \( V_i \) after \( t_i \) years. Dividing by \( (1+r)^{t_i} \) converts that payoff to today's money at annual discount rate \( r \). In the example below, failure pays zero and the initial cost is incurred either way. The probabilities are judgments, so report how the result changes when they change.
 
 **Worked example (all numbers illustrative).** A firm can spend 10 million on a quantum computing program with a 2% chance of 200 million in year 10. At a discount rate of 10%, the payoff is worth \( 200/1.1^{10} = 77.1 \) million today, so \( EV = 0.02\times77.1 - 10 = -8.5 \) million. Break-even requires \( p = 10/77.1 = 13\% \). A sensing project costing the same, with a 50% chance of 30 million in year 4, is worth \( 0.5\times 30/1.1^4 - 10 = +0.2 \) million. Change the quantum probability to 20% and the ranking reverses. The argument is really about \( p \), so state your evidence for it.
 
@@ -270,6 +279,8 @@ Type: microsim
 **Example.** A laboratory's budget can buy quantum computing research, an atomic sensor program, or more classical computing and algorithm work. The last two have shorter paths to measurable results. Curiosity-driven research is a different purpose and can be worth funding, but it should be described as research, not as a near-term return.
 
 ### Quantum Claim Audit
+
+Use *not shown* when the evidence you would need is missing. For instance, a paper that omits loading time leaves the total speedup unresolved. Use *not met* when a comparable timing study includes loading and finds that the proposed method takes longer. The first finding calls for a measurement. The second calls for a change in the method or a narrower claim.
 
 A **quantum claim audit** applies five questions to a specific claim. Answer each with *met*, *not met* or *not shown*.
 
@@ -345,6 +356,8 @@ Claim C: "2021 estimate: FeMoco energies with about four million physical qubits
 </details>
 
 ### Quantum Investment Memo
+
+Turn the most important missing piece of evidence into a test with a decision attached. For a chemistry pilot, agree on a set of unseen molecules, an error tolerance and a maximum cost per accepted result before running either method. State which result would justify expanding the pilot and which would end it.
 
 A **quantum investment memo** is a short recommendation that a skeptic and an enthusiast could both check. It states the decision, the evidence, and the conditions for reversing it.
 

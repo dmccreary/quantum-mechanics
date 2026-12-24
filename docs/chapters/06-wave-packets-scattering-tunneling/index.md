@@ -14,7 +14,8 @@ This chapter follows wave packets and their spreading, then treats coherent stat
 
 ## Concepts Covered
 
-This chapter covers the following 19 concepts from the learning graph:
+<details markdown="1">
+<summary>19 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -38,6 +39,8 @@ This chapter covers the following 19 concepts from the learning graph:
 | Scattering Matrix | 1 |
 | Periodic Potential | 18 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -56,6 +59,8 @@ This chapter builds on concepts from:
 [Chapter 5](../05-bound-states-harmonic-oscillator/index.md) dealt with states that are trapped and energies that are discrete. When a particle can escape to infinity, every energy above the threshold is allowed, and the useful questions change from "what are the levels?" to "where does the packet go, and with what probability?" We start with free motion, then add obstacles.
 
 ## Free Motion and Wave Packets
+
+In Chapter 5 we chose a solution by requiring it to decay at both ends. To study a collision we want a particle far to the left of the target and moving toward it. A single traveling wave fixes the momentum but extends across the whole line. How can we give the particle a starting location?
 
 ### Free Particle
 
@@ -90,6 +95,8 @@ The second formula is the Fourier transform of [Chapter 3](../03-differential-eq
 A carrier wave \( e^{ik_0x} \) sits under an envelope whose first zeros are at \( x = \pm 2\pi/\Delta k \). With \( \Delta k = 0.5 \text{ nm}^{-1} \) the central lobe is 25 nm wide. Doubling the range of wave numbers halves it: localization is bought with momentum spread.
 
 ### Phase and Group Velocity
+
+Consider two nearby components. Their crests reinforce wherever the phase difference \( \Delta k\,x-\Delta\omega\,t \) is zero. Follow one such maximum for a time \( \Delta t \). It moves by \( (\Delta\omega/\Delta k)\Delta t \), even as individual crests move through it. Bringing the wave numbers closer turns that ratio into a derivative.
 
 The **phase velocity** \( v_p = \omega/k \) is the speed of an individual crest. The **group velocity** \( v_g = d\omega/dk \), evaluated at \( k_0 \), is the speed of the envelope, and therefore of the particle's probable location. For a free matter wave \( v_p = \hbar k/2m \) while \( v_g = \hbar k/m = p/m \), the classical velocity. A 1 eV electron has \( v_g = 593 \) km/s and \( v_p = 297 \) km/s, so crests slide backward through the moving envelope. Only \( v_g \) affects position measurements.
 
@@ -233,7 +240,7 @@ A **potential step** is \( V = 0 \) for \( x < 0 \) and \( V = V_0 > 0 \) for \(
 
 \[ \psi = \begin{cases} e^{ik_1x} + r\,e^{-ik_1x}, & x<0 \\ t\,e^{ik_2x}, & x>0 \end{cases} \qquad k_1 = \frac{\sqrt{2mE}}{\hbar},\quad k_2 = \frac{\sqrt{2m(E - V_0)}}{\hbar}. \]
 
-Continuity of \( \psi \) and \( \psi' \) gives \( r = (k_1 - k_2)/(k_1 + k_2) \) and \( t = 2k_1/(k_1 + k_2) \).
+At the step, all three exponentials equal one. Matching values gives \( 1+r=t \). Differentiating first gives \( ik_1(1-r)=ik_2t \), because the reflected wave travels to the left. Substitute \( t=1+r \) in the second equation to obtain \( r = (k_1 - k_2)/(k_1 + k_2) \) and \( t = 2k_1/(k_1 + k_2) \).
 
 **Worked example.** An electron with \( E = 4 \) eV meets a step of \( V_0 = 3 \) eV. Then \( k_1 = 10.2 \text{ nm}^{-1} \) and \( k_2 = 5.12 \text{ nm}^{-1} \), so the wavelength doubles from 0.61 nm to 1.23 nm on crossing, with \( r = 1/3 \) and \( t = 4/3 \).
 
@@ -252,6 +259,8 @@ The factor \( k_2/k_1 \) accounts for the change in speed. For \( E < V_0 \) the
     Here \( \lvert t\rvert^2 = 16/9 \), which exceeds 1 and alarms people. It is a density in a region where the particle moves at half speed; multiply by \( k_2/k_1 \) before calling anything a probability.
 
 ## Tunneling
+
+The step extends forever, so a growing exponential on its right would diverge. Now end the elevated region at a second edge. Over a finite distance both exponential solutions remain finite, and matching the wave at that edge generally requires both. Their relative phase allows a current through the barrier even though either exponential alone would carry zero current.
 
 ### Quantum Tunneling
 
@@ -284,6 +293,8 @@ A simple estimate with \( R = 1.2\,(A_d^{1/3} + 4^{1/3}) \) fm, where \( A_d \) 
     Before computing any tunneling rate, evaluate \( 2\kappa a \) alone. It tells you the order of magnitude, and if it is near 1 or less, the thick-barrier formula is not valid and you need the exact one.
 
 ## Wells, Resonances and Periodicity
+
+Lower the region between the two edges below the incoming energy. Now the wave accumulates phase as it crosses the region. Waves returning from the far edge can cancel the reflection from the near edge. The width of the region therefore matters even when the particle can travel classically throughout it.
 
 ### Scattering from a Square Well
 

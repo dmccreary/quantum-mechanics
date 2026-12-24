@@ -14,7 +14,8 @@ This chapter restates wave mechanics as linear algebra in Hilbert space. After t
 
 ## Concepts Covered
 
-This chapter covers the following 22 concepts from the learning graph:
+<details markdown="1">
+<summary>22 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -41,6 +42,8 @@ This chapter covers the following 22 concepts from the learning graph:
 | General Uncertainty Relation | 12 |
 | Energy-Time Uncertainty | 10 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -60,6 +63,8 @@ This chapter builds on concepts from:
 The wave mechanics of [Chapter 4](../04-wavefunction-schrodinger-equation/index.md) works, but it hides its own structure. Expansion in energy eigenstates, the orthogonality of the [square-well solutions](../05-bound-states-harmonic-oscillator/index.md) and the Fourier link between position and momentum are all one idea: a quantum state is a vector, and \( \psi(x) \) is only one list of its components. The vector algebra of [Chapter 2](../02-complex-numbers-probability-linear-algebra/index.md) now carries the whole theory, extended to infinitely many dimensions.
 
 ## States as Vectors
+
+In Chapter 6 we used a packet's complex position wavefunction to locate its center and its Fourier amplitudes to predict its motion. If we saved both descriptions, would we have twice as much information? Either one lets us reconstruct the other. A state vector gives us a name for what both descriptions share.
 
 ### Hilbert Space
 
@@ -317,6 +322,8 @@ Type: microsim
 </details>
 
 ### Outer Product and Projector
+
+Read the symbols from right to left. In \( |u\rangle\langle v|\psi\rangle \), the bra first extracts the number \( \langle v|\psi\rangle \). That number scales the output vector \( |u\rangle \). Leaving the input slot empty gives an operator that accepts any vector and always returns a multiple of \( |u\rangle \).
 
 Writing a ket to the left of a bra, \( |\phi\rangle\langle\chi| \), gives an **outer product**. It is an operator: fed a ket \( |\psi\rangle \), it returns \( |\phi\rangle \) multiplied by the number \( \langle\chi|\psi\rangle \). In components it is a column times a row, which is a matrix.
 
@@ -689,6 +696,8 @@ Let \( \{|u_n\rangle\} \) and \( \{|v_n\rangle\} \) be two orthonormal bases. A 
 
 The state and the operator are unchanged. Only their descriptions move. Trace, determinant and eigenvalues are the same in every basis. **Diagonalizing** an operator means finding the \( S \) that makes \( A' \) diagonal.
 
+To apply \( A' \) to a column in the new basis, first use \( S \) to express the column in the old basis. Apply the familiar matrix \( A \) there. Finally, \( S^\dagger \) returns the answer to the new basis. Reading the product from right to left gives \( S^\dagger A S \).
+
 **Worked example.** Put the eigenvectors of \( H \) into the columns:
 
 \[ S = \begin{pmatrix} (-1+i)/\sqrt3 & (1-i)/\sqrt6 \\ 1/\sqrt3 & 2/\sqrt6 \end{pmatrix}, \qquad S^\dagger H S = \begin{pmatrix} 1 & 0 \\ 0 & 4 \end{pmatrix}. \]
@@ -892,11 +901,13 @@ Completeness can be tested by looking for repeats. A list of joint eigenvalues w
 
 ### General Uncertainty Relation
 
+Subtract the mean from an observable and apply the result to the state. The vector \( |f\rangle=(\hat A-\langle A\rangle I)|\psi\rangle \) has squared length \( \langle A^2\rangle-\langle A\rangle^2 \). Its length is therefore \( \Delta A \). Doing this for two observables turns a question about their spreads into a question about the lengths and overlap of two vectors.
+
 For any two observables and any state in the appropriate domain, the **general uncertainty relation** (Robertson's inequality) is
 
 \[ \Delta A\,\Delta B \ge \frac12\bigl|\langle[\hat{A},\hat{B}]\rangle\bigr| . \]
 
-The proof has three lines. Define \( |f\rangle = (\hat{A}-\langle A\rangle)|\psi\rangle \) and \( |g\rangle = (\hat{B}-\langle B\rangle)|\psi\rangle \), so \( \|f\| = \Delta A \) and \( \|g\| = \Delta B \). The Cauchy-Schwarz inequality gives \( \|f\|^2\|g\|^2 \ge |\langle f|g\rangle|^2 \ge (\mathrm{Im}\langle f|g\rangle)^2 \), and \( \mathrm{Im}\langle f|g\rangle = \langle[\hat{A},\hat{B}]\rangle/2i \). Setting \( [\hat{x},\hat{p}] = i\hbar \) gives Heisenberg's relation \( \Delta x\,\Delta p \ge \hbar/2 \).
+Pair the vector \( |f\rangle \) above with \( |g\rangle=(\hat B-\langle B\rangle I)|\psi\rangle \), whose length is \( \Delta B \). The Cauchy-Schwarz inequality gives \( \|f\|^2\|g\|^2 \ge |\langle f|g\rangle|^2 \ge (\mathrm{Im}\langle f|g\rangle)^2 \), and \( \mathrm{Im}\langle f|g\rangle = \langle[\hat{A},\hat{B}]\rangle/2i \). Setting \( [\hat{x},\hat{p}] = i\hbar \) gives Heisenberg's relation \( \Delta x\,\Delta p \ge \hbar/2 \).
 
 **Worked example.** For the ground state of the infinite well, \( \Delta x = a\sqrt{1/12 - 1/(2\pi^2)} = 0.181\,a \) and \( \Delta p = \pi\hbar/a \). The product is \( 0.568\,\hbar \), above the bound of \( 0.5\,\hbar \). A Gaussian wave packet reaches the bound exactly. For spin state \( (1,0)^T \), \( \Delta\sigma_x = \Delta\sigma_y = 1 \), and the bound \( |\langle\sigma_z\rangle| = 1 \) is saturated.
 

@@ -14,7 +14,8 @@ This chapter states the postulates, examines projective measurement and the meas
 
 ## Concepts Covered
 
-This chapter covers the following 20 concepts from the learning graph:
+<details markdown="1">
+<summary>20 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -39,6 +40,8 @@ This chapter covers the following 20 concepts from the learning graph:
 | Symmetry and Degeneracy | 2 |
 | Bloch Theorem | 17 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -59,6 +62,8 @@ This chapter builds on concepts from:
 [Chapter 7](../07-hilbert-space-operators-uncertainty/index.md) supplied the language of states, operators and commutators. This chapter turns that language into a physical theory. We state the rules, look hard at the one that concerns measurement, and then follow states through time. The last part asks what can be learned from symmetry alone.
 
 ## The Rules and Measurement
+
+Imagine a detector that flashes whenever an atom has a particular energy. Chapter 7 gave us the projector onto that energy's eigenspace. We can use it twice, first to predict how often the detector flashes and then to describe the atoms selected by a flash. To predict a second reading after a delay, we also need a rule for what happens during the wait.
 
 ### Quantum Postulates
 
@@ -101,6 +106,8 @@ When an eigenvalue is degenerate, \( \hat{P}_n \) projects onto the whole eigens
 \[ A = \mathrm{diag}(1,1,2), \qquad B = \begin{pmatrix}0&1&0\\1&0&0\\0&0&3\end{pmatrix}. \]
 
 Result \( A = 1 \) has probability \( (1+4)/6 = 5/6 \) and leaves \( (1, 2i, 0)^T/\sqrt5 \). Result \( A = 2 \) has probability \( 1/6 \) and leaves \( (0,0,1)^T \). Suppose we got 1 and now measure \( B \). The eigenvalue \( B = 1 \) belongs to \( (1,1,0)^T/\sqrt2 \), so its probability is \( |1 + 2i|^2/10 = 1/2 \), and the other half goes to \( B = -1 \). In either case the final state is still in the \( A = 1 \) eigenspace, so measuring \( A \) again returns 1 with certainty. Compatible measurements do not undo one another.
+
+Which fraction of the original preparations gives both \( A=1 \) and \( B=1 \)? The factor \( 1/2 \) applies only to the runs retained after the first reading. Out of 120 preparations, expect about 100 to pass the first test and 50 to pass both. The joint probability is \( (5/6)(1/2)=5/12 \).
 
 Real detectors are often not projective. A photodetector absorbs the photon it counts, leaving nothing to project. Such cases need a more general measurement theory, but the projective rule is the core from which that theory is built.
 
@@ -227,6 +234,8 @@ Type: chart
 </details>
 
 ## Time Evolution
+
+Start the clock immediately after the first reading. Use the normalized state selected by that reading as the initial state. If the system is isolated for the next \( t \) seconds, evolve it for that interval before applying the projector for the second reading. Even a repeat of the same measurement can now give a different result.
 
 ### Time Evolution Operator
 
@@ -481,6 +490,8 @@ Type: microsim
 </details>
 
 ## Symmetry
+
+Compare two procedures. Rotate a prepared state and then let it evolve for a second. On a fresh copy, wait a second and then apply the same rotation. If the rotation leaves the Hamiltonian unchanged, the two procedures give the same final state for every starting state and every waiting time. This is the physical meaning of commuting with time evolution.
 
 ### Symmetry Transformation
 

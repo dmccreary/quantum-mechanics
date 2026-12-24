@@ -14,7 +14,8 @@ This chapter develops ladder operators for angular momentum, introduces spin thr
 
 ## Concepts Covered
 
-This chapter covers the following 18 concepts from the learning graph:
+<details markdown="1">
+<summary>18 concepts and their impact scores</summary>
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -37,6 +38,8 @@ This chapter covers the following 18 concepts from the learning graph:
 | Clebsch-Gordan Coefficients | 11 |
 | Total Angular Momentum | 10 |
 
+</details>
+
 ## Prerequisites
 
 This chapter builds on concepts from:
@@ -58,6 +61,8 @@ This chapter builds on concepts from:
 In [Chapter 9](../09-three-dimensions-hydrogen-atom/index.md) the spherical harmonics \( Y_l^m \) appeared as solutions of a differential equation, labeled by two integers. Here we get the same labels a second way, from commutators alone. The algebraic route costs less calculation and delivers something the differential equation cannot: half-integer values, which nature uses.
 
 ## The Algebra of Angular Momentum
+
+Chapter 9 used the angles of a point in space to find the allowed orbital angular momenta. Which results depended on having a position to rotate? We can test this by keeping only the rules for composing rotations. We use \( J \) for the general angular momentum and reserve \( L \) for orbital motion.
 
 ### Angular Momentum Commutators
 
@@ -167,7 +172,7 @@ The common picture is a vector of fixed length lying somewhere on a cone about t
 
 **Worked example.** For \( j = 2, m = 2 \) the cone half-angle satisfies \( \cos\theta = m/\sqrt{j(j+1)} = 2/\sqrt6 \), so \( \theta = 35.3^\circ \). The transverse spread is \( \sigma_{J_x} = \hbar\sqrt{(6-4)/2} = \hbar \), and \( \sigma_{J_x}\sigma_{J_y} = \hbar^2 = (\hbar/2)(2\hbar) \). The top state saturates the uncertainty bound. As \( j \) grows, the half-angle of the top state shrinks to zero, and the classical arrow reappears.
 
-Before the sim below, recall the two ideas it asks you to use: the ladder operators change \( m \) by one, and they give zero at the ends.
+**Check the end of the ladder.** Start from \( j=1,\ m=-1 \) and apply the raising operator three times. The first two applications take you to \( m=0 \) and then \( m=1 \). The third gives the zero vector because the coefficient contains \( j-m=0 \).
 
 #### Diagram: Angular Momentum Ladder Explorer
 
@@ -222,6 +227,8 @@ Type: microsim
     No boundary condition and no potential entered the ladder argument. Discreteness came from how rotations compose, which is why the same numbers label electrons, nuclei, molecules and elementary particles.
 
 ## Magnets and Measurements
+
+How could a detector count the allowed projections of angular momentum? A magnetic moment gives each projection an energy in an applied field. If the field also varies with position, that energy has a slope. Since force is the negative slope of potential energy, different projections can then follow different paths through a magnet.
 
 ### The Orbital Magnetic Moment
 
@@ -386,6 +393,8 @@ The average result is \( (\hbar/2)(0.75 - 0.25) = (\hbar/2)\cos60^\circ \), whic
 
 ### Sequential Stern-Gerlach
 
+Start with 800 atoms already selected as up along \( z \). An \( x \) analyzer sends about 400 through its positive exit. Keep just those atoms and measure \( z \) again. About 200 pass the positive exit. That is half of the beam entering the final analyzer and one quarter of the original 800.
+
 A **sequential Stern-Gerlach** experiment passes one output beam of an analyzer into another analyzer. Three cases show what measurement does:
 
 - \( z \) then \( z \): every atom selected as up is found up again. The measurement is repeatable.
@@ -538,6 +547,8 @@ In a field \( B\hat{z} \) the Hamiltonian is \( \hat{H} = g_e\mu_B B\hat{S}_z/\h
 The neutron, although neutral, also has a magnetic moment, a sign that it has internal charged constituents.
 
 ## Combining Angular Momenta
+
+For two spins, a reading of zero for the total \( z \) component leaves two possibilities in the product basis, up-down and down-up. Their sum and difference also give zero. A measurement of the squared total angular momentum can distinguish those two combinations. That extra question motivates a new basis for the same four-dimensional space.
 
 ### Addition of Angular Momenta
 
