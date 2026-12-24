@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{#
+  Custom 404 page, starring Fermi the Ferret. A web server can send this page
+  for a missing URL at any depth, so every link and image path is absolute.
+#}
+{% block content %}
+<div style="text-align: center; padding: 2rem 1rem;">
+  <h1>404: Page Not Found</h1>
+  <img src="/quantum-mechanics/img/mascot/warning.png" alt="Fermi the Ferret holding up both paws beside a warning sign" style="width: 180px;">
+
+  <p style="font-size: 1.3rem;"><strong>Your page has tunneled through the server wall.</strong></p>
+
+  <p>
+    Fellow investigator, we measured this URL and the wavefunction collapsed to
+    <strong>nothing at all</strong>. Measuring again will not help.
+    Fermi tried it 10<sup>4</sup> times.
+  </p>
+
+  <p style="font-size: 1.2rem;">
+    |&#10216;your page&#8201;|&#8201;this URL&#10217;|<sup>2</sup> = 0
+  </p>
+
+  <p><em>"But does the math check out?"</em> Sadly, it does.</p>
+
+  <h2>Leading hypotheses</h2>
+  <ul style="display: inline-block; text-align: left;">
+    <li>The page is in a superposition of "moved" and "never existed."</li>
+    <li>You know the momentum of your typing so precisely that its position is anyone's guess.</li>
+    <li>It is alive and well in another branch of the multiverse. We cannot link there.</li>
+    <li>Schrödinger's cat walked across the keyboard. Or didn't. Both, really.</li>
+    <li>Someone made a typo. (The least exotic option, so test it first.)</li>
+  </ul>
+
+  <h2>Return to the ground state</h2>
+  <p>
+    <a href="/quantum-mechanics/" class="md-button md-button--primary">Home</a>
+    <a href="/quantum-mechanics/chapters/" class="md-button">Chapters</a>
+    <a href="/quantum-mechanics/sims/" class="md-button">MicroSims</a>
+    <a href="/quantum-mechanics/glossary/" class="md-button">Glossary</a>
+  </p>
+</div>
+{% endblock %}

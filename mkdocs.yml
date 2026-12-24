@@ -241,6 +241,8 @@ theme:
   variant: classic
   # overrides/main.html adds the social preview meta tags.
   custom_dir: overrides
+  static_templates:
+    - 404.html
   logo: img/mascot/neutral-head.png
   favicon: img/favicon.ico
   palette:
