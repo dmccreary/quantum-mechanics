@@ -61,6 +61,7 @@ nav:
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - Glossary Quality Report: learning-graph/glossary-quality-report.md
       - Mascot Test: learning-graph/mascot-test.md
 
   - MicroSims:
@@ -85,6 +86,7 @@ nav:
       - "Two-Source Wave Interference": sims/two-source-interference/index.md
       - "Why Energy Steps Silence High Frequencies": sims/planck-quantization/index.md
 
+  - Glossary: glossary.md
   - License: license.md
   - Contact: contact.md
 
