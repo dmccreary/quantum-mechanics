@@ -117,6 +117,7 @@ nav:
 
   - Learning Graph:
       - Introduction: learning-graph/index.md
+      - How We Built This Site: learning-graph/how-we-built-this-site.md
       - Concept List: learning-graph/concept-list.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Graph Quality Analysis: learning-graph/quality-metrics.md
@@ -231,6 +232,9 @@ nav:
   - Glossary: glossary.md
   - References: references.md
   - FAQ: faq.md
+  - Appendices:
+      - Overview: appendices/index.md
+      - History of QM Textbooks: appendices/history-of-quantum-mechanics-textbooks.md
   - License: license.md
   - Contact: contact.md
 

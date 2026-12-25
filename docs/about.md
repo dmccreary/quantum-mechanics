@@ -114,6 +114,9 @@ includes:
   concepts connect and checking prerequisites
 - **Search** from any page using the search bar
 
+To see the prompts and tools behind the book, or to adapt it for your own
+course, read [How We Built This Site](learning-graph/how-we-built-this-site.md).
+
 ## About the Author
 
 ![Dan McCreary](img/dan-headshot-small.png){ width="150px" align="right" }
