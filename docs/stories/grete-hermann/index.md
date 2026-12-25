@@ -10,7 +10,7 @@ social:
 
 # The Flaw Nobody Noticed: Grete Hermann
 
-<!-- ![](./cover.png) -->
+![The Flaw Nobody Noticed: Grete Hermann](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ Quantum mechanics predicts the odds of a measurement, not always the result. Cou
 
 ## Panel 1: Noether's Student
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: Noether's Student](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -42,7 +42,7 @@ Grete Hermann, born in Bremen in 1901, went to Göttingen to study mathematics. 
 
 ## Panel 2: Reasons for Everything
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Reasons for Everything](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -64,7 +64,7 @@ Quantum mechanics seemed to say that some events happen with no deciding cause, 
 
 ## Panel 4: The Sealed Box
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: The Sealed Box](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -97,7 +97,7 @@ Von Neumann assumed that averages add: the average of A + B equals the average o
 
 ## Panel 7: Published in 1935
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: Published in 1935](./panel-07.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -119,7 +119,7 @@ Grete opposed the Nazi dictatorship and wrote against it under false names. She 
 
 ## Panel 9: Heard at Last
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: Heard at Last](./panel-09.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)

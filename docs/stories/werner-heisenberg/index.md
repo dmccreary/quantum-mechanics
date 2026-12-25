@@ -10,7 +10,7 @@ social:
 
 # The Island Without Pollen: Werner Heisenberg
 
-<!-- ![](./cover.png) -->
+![The Island Without Pollen: Werner Heisenberg](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>

@@ -10,7 +10,7 @@ social:
 
 # An Act of Desperation
 
-<!-- ![](./cover.png) -->
+![An Act of Desperation](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ Heat a piece of iron and it glows red, then orange, then white. In the late 1800
 
 ## Panel 1: A Finished Science?
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A Finished Science?](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -47,7 +47,7 @@ Max Planck was born in Kiel in 1858, and he could have followed his gift for mus
 
 ## Panel 2: The Perfect Glow
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: The Perfect Glow](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -58,7 +58,7 @@ Picture a closed oven with a tiny peephole. The light leaking out depends only o
 
 ## Panel 3: Years at the Desk
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: Years at the Desk](./panel-03.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -69,7 +69,7 @@ Planck wrestled with the problem for about six years, starting around 1894. A fo
 
 ## Panel 4: Sunday Visitors
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: Sunday Visitors](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -80,7 +80,7 @@ On Sunday, 7 October 1900, the experimenter Heinrich Rubens and his wife came to
 
 ## Panel 5: A Postcard in the Night
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: A Postcard in the Night](./panel-05.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -91,7 +91,7 @@ That evening Planck found a formula that joined the two ends smoothly, and he se
 
 ## Panel 6: Energy in Lumps
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Energy in Lumps](./panel-06.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ To derive the formula, Planck borrowed Ludwig Boltzmann's method of counting arr
 
 ## Panel 7: Trying to Close the Door
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: Trying to Close the Door](./panel-07.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -113,7 +113,7 @@ In 1905 Albert Einstein went further and proposed that light itself travels in q
 
 ## Panel 8: The Revolution He Did Not Plan
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: The Revolution He Did Not Plan](./panel-08.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)

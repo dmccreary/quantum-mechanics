@@ -10,7 +10,7 @@ social:
 
 # The Bet Against Einstein: Bell, Clauser and Entanglement
 
-<!-- ![](./cover.png) -->
+![The Bet Against Einstein: Bell, Clauser and Entanglement](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ Can one particle's measurement result be fixed only when its partner, far away, 
 
 ## Panel 1: Einstein's Objection
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: Einstein's Objection](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -44,7 +44,7 @@ In 1935, Einstein and two colleagues, Boris Podolsky and Nathan Rosen, pointed a
 
 ## Panel 2: A Boy in Belfast
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: A Boy in Belfast](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -55,7 +55,7 @@ John Stewart Bell grew up in a working-class family in Belfast, and at eleven he
 
 ## Panel 3: The Technician Who Argued
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: The Technician Who Argued](./panel-03.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -66,7 +66,7 @@ At sixteen, Bell took a job as a technician in the university's physics departme
 
 ## Panel 4: The Impossible, Done
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: The Impossible, Done](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -77,7 +77,7 @@ A famous proof seemed to say that hidden variables could never work. Then in 195
 
 ## Panel 5: A Day Job and a Side Question
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: A Day Job and a Side Question](./panel-05.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -88,7 +88,7 @@ In 1960 Bell moved to CERN, the European particle physics laboratory. His paid w
 
 ## Panel 6: Bell Finds a Test
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Bell Finds a Test](./panel-06.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -99,7 +99,7 @@ During a year's leave from CERN, Bell found the key. Measure many entangled pair
 
 ## Panel 7: Found in the Library
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: Found in the Library](./panel-07.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -110,7 +110,7 @@ John Clauser grew up around physics, because his father was a professor of aeron
 
 ## Panel 8: A Letter to Geneva
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: A Letter to Geneva](./panel-08.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -121,7 +121,7 @@ Clauser's advisers told him the question was more philosophy than physics and th
 
 ## Panel 9: Making It Buildable
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: Making It Buildable](./panel-09.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
@@ -132,7 +132,7 @@ Bell's test imagined perfect equipment, and real detectors miss most photons. Cl
 
 ## Panel 10: Built from Scrap
 
-<!-- ![](./panel-10.png) -->
+![Panel 10: Built from Scrap](./panel-10.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
@@ -143,7 +143,7 @@ At Berkeley, physicist Charles Townes backed the project, and graduate student S
 
 ## Panel 11: Two Hundred Hours
 
-<!-- ![](./panel-11.png) -->
+![Panel 11: Two Hundred Hours](./panel-11.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
@@ -154,7 +154,7 @@ Collecting enough photon pairs took about 200 hours. The results broke the limit
 
 ## Panel 12: Switching in Flight
 
-<!-- ![](./panel-12.png) -->
+![Panel 12: Switching in Flight](./panel-12.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)
@@ -165,7 +165,7 @@ One escape route remained: perhaps one detector's setting could somehow influenc
 
 ## Panel 13: Closing the Doors
 
-<!-- ![](./panel-13.png) -->
+![Panel 13: Closing the Doors](./panel-13.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 13. Do not include the panel number in the image.)
@@ -176,7 +176,7 @@ In 1998, Anton Zeilinger's group in Innsbruck separated the detectors by 400 met
 
 ## Panel 14: Stockholm, 2022
 
-<!-- ![](./panel-14.png) -->
+![Panel 14: Stockholm, 2022](./panel-14.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 14. Do not include the panel number in the image.)

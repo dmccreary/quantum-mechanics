@@ -10,7 +10,7 @@ social:
 
 # Smoke, Silver, and a Split Beam: Stern and Gerlach
 
-<!-- ![](./cover.png) -->
+![Smoke, Silver, and a Split Beam: Stern and Gerlach](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>

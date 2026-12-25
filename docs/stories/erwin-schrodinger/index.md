@@ -10,7 +10,7 @@ social:
 
 # A Wave for Christmas: Erwin Schrödinger
 
-<!-- ![](./cover.png) -->
+![A Wave for Christmas: Erwin Schrödinger](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -23,6 +23,15 @@ Please generate a wide-landscape 16:9 cover image for this story in an illustrat
 Switzerland and Germany, 1925-1935. The story is about the science: finding the wave equation, then questioning what it means. Dialogue and scene composition are imagined. The colloquium exchange rests on Felix Bloch's recollection published about fifty years later. Schrödinger is shown working or with colleagues only; do not add companions or family scenes. In the cat panel, the cat must be alive, calm and unharmed, with no poison effects shown. Keep the same character, clothing and palette throughout. Faces are artistic interpretations.
 </details>
 
+??? note "Teacher note: Schrödinger's conduct"
+    This story covers Schrödinger's physics. It does not present him as a personal role model, and you should know the following before assigning it.
+
+    Walter Moore's 1989 biography reports sexual and romantic behavior by Schrödinger toward girls. It says that when he was about 39 he tutored a 14-year-old, Itha Junger, and later became her lover after she turned 17. It also describes his infatuation, in his fifties, with a 12-year-old girl in Ireland.
+
+    A [2021 Irish Times article](https://www.irishtimes.com/life-and-style/people/how-erwin-schr%C3%B6dinger-indulged-his-lolita-complex-in-ireland-1.4749204) called him a serial abuser. In 2022 Trinity College Dublin moved to remove his name from a lecture theatre. A 2026 paper by Magdalena and Martin Gronau in [*Berichte zur Wissenschaftsgeschichte*](https://onlinelibrary.wiley.com/doi/10.1002/bewi.70017) disputes these readings and concludes that the evidence does not support claims of abusive behavior.
+
+    The [Wikipedia biography](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) listed in the references discusses the allegations, so students who follow that link will read about them.
+
 ### Prologue – An Equation for a Wave
 
 In 1924 Louis de Broglie suggested that electrons have a wave nature. That raised an obvious question: if there is a wave, what equation does it obey? Erwin Schrödinger's answer, found over the winter of 1925-26, is now on the first pages of quantum mechanics textbooks. He then spent years asking what his wave really describes.
@@ -31,7 +40,7 @@ In 1924 Louis de Broglie suggested that electrons have a wave nature. That raise
 
 ## Panel 1: A Talk in Zurich
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A Talk in Zurich](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -47,7 +56,7 @@ Physicists in Zurich met regularly to discuss new research. In late 1925 Schröd
 
 ## Panel 2: Where Is the Equation?
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Where Is the Equation?](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -58,7 +67,7 @@ The young physicist Felix Bloch was in the audience and told the story many year
 
 ## Panel 3: Winter in Arosa
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: Winter in Arosa](./panel-03.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -69,7 +78,7 @@ Over the Christmas holiday, Schrödinger went to Arosa, high in the Alps. He too
 
 ## Panel 4: The First Try Fails
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: The First Try Fails](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -80,7 +89,7 @@ He first built an equation that respected Einstein's special relativity. It seem
 
 ## Panel 5: Hydrogen Falls Into Place
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Hydrogen Falls Into Place](./panel-05.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -91,7 +100,7 @@ The simpler equation worked. With help on the mathematics from his friend Herman
 
 ## Panel 6: Two Theories, One Physics
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Two Theories, One Physics](./panel-06.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -102,7 +111,7 @@ Schrödinger sent his first paper to a journal in January 1926, and more followe
 
 ## Panel 7: What Is Waving?
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: What Is Waving?](./panel-07.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -113,7 +122,7 @@ Schrödinger hoped the wave was something real and smooth, spread out in space. 
 
 ## Panel 8: Letters With Einstein
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: Letters With Einstein](./panel-08.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -124,7 +133,7 @@ Schrödinger left Germany in 1933, the year he shared the Nobel Prize with Paul 
 
 ## Panel 9: The Cat
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: The Cat](./panel-09.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)

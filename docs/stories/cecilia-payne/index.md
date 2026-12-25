@@ -10,7 +10,7 @@ social:
 
 # What Are the Stars Made Of? Cecilia Payne
 
-<!-- ![](./cover.png) -->
+![What Are the Stars Made Of? Cecilia Payne](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ You cannot scoop up a piece of a star and test it in a lab. Yet starlight carrie
 
 ## Panel 1: The Orchid
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: The Orchid](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -42,7 +42,7 @@ Cecilia Payne was born in 1900 in the English town of Wendover, and her father d
 
 ## Panel 2: Three Sleepless Nights
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Three Sleepless Nights](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -53,7 +53,7 @@ Cecilia won a scholarship to Newnham College, Cambridge, planning to study botan
 
 ## Panel 3: The Front Row
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: The Front Row](./panel-03.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -64,7 +64,7 @@ Women at Cambridge had to sit apart, and Cecilia took a front-row seat in Ernest
 
 ## Panel 4: Across the Ocean
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: Across the Ocean](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -75,7 +75,7 @@ In London, Cecilia heard Harlow Shapley, director of the Harvard College Observa
 
 ## Panel 5: Half a Million Glass Plates
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Half a Million Glass Plates](./panel-05.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -86,7 +86,7 @@ The observatory held a huge collection of photographs of the sky on glass. Women
 
 ## Panel 6: Saha's Key
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Saha's Key](./panel-06.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -97,7 +97,7 @@ Meghnad Saha, a physicist in India, had worked out how heat strips electrons fro
 
 ## Panel 7: A Million Times More
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: A Million Times More](./panel-07.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -108,7 +108,7 @@ For elements such as silicon, calcium and iron, her numbers looked much like the
 
 ## Panel 8: The Letter
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: The Letter](./panel-08.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -119,7 +119,7 @@ Henry Norris Russell of Princeton, a leader in the field, read her work. He wrot
 
 ## Panel 9: Almost Certainly Not Real
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: Almost Certainly Not Real](./panel-09.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
@@ -130,7 +130,7 @@ Cecilia kept her calculations but wrote that the huge amounts of hydrogen and he
 
 ## Panel 10: The Sky Agrees
 
-<!-- ![](./panel-10.png) -->
+![Panel 10: The Sky Agrees](./panel-10.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)

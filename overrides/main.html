@@ -12,7 +12,9 @@
     {% if page.meta.image[:4] == "http" %}
       {% set image_url = page.meta.image %}
     {% else %}
-      {% set image_url = config.site_url ~ page.meta.image %}
+      {# site_url ends in "/", so drop a leading one to avoid "//" #}
+      {% set image_path = page.meta.image[1:] if page.meta.image[:1] == "/" else page.meta.image %}
+      {% set image_url = config.site_url ~ image_path %}
     {% endif %}
     {% set social_title = (page.meta.title if page.meta.title else config.site_name) %}
     {% set social_description = (page.meta.description if page.meta.description else config.site_description) %}

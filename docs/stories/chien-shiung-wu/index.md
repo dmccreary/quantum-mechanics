@@ -10,7 +10,7 @@ social:
 
 # Madame Wu and the Entangled Photons: Testing Nature
 
-<!-- ![](./cover.png) -->
+![Madame Wu and the Entangled Photons: Testing Nature](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ Some experiments are so delicate that most physicists would rather not try them.
 
 ## Panel 1: A School for Girls
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A School for Girls](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -44,7 +44,7 @@ Chien-Shiung Wu was born in 1912, when many families saw little reason to educat
 
 ## Panel 2: Leaving Home at Eleven
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Leaving Home at Eleven](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -55,7 +55,7 @@ At eleven, Wu left home for a boarding school in Suzhou. She graduated at the to
 
 ## Panel 3: Across the Pacific
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: Across the Pacific](./panel-03.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -66,7 +66,7 @@ In 1936, Wu boarded the SS President Hoover to study in the United States. She e
 
 ## Panel 4: A Change of Plan
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: A Change of Plan](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -77,7 +77,7 @@ Wu had planned to study at the University of Michigan, but first she visited Ber
 
 ## Panel 5: Doctor Wu
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Doctor Wu](./panel-05.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -88,7 +88,7 @@ Wu earned her PhD in 1940 and married Luke Yuan in 1942. Good research jobs were
 
 ## Panel 6: War Work
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: War Work](./panel-06.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -99,7 +99,7 @@ In 1944 Wu joined the Manhattan Project, the secret wartime effort to build an a
 
 ## Panel 7: Two Photons, Back to Back
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: Two Photons, Back to Back](./panel-07.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -110,7 +110,7 @@ After the war, Wu and her student Irving Shaknov studied what happens when an el
 
 ## Panel 8: Linked Results
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: Linked Results](./panel-08.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -121,7 +121,7 @@ Counts in which both detectors fired together appeared about twice as often when
 
 ## Panel 9: Is Nature Ambidextrous?
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: Is Nature Ambidextrous?](./panel-09.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
@@ -132,7 +132,7 @@ Physicists assumed that the mirror image of any natural process could also happe
 
 ## Panel 10: Colder Than Deep Space
 
-<!-- ![](./panel-10.png) -->
+![Panel 10: Colder Than Deep Space](./panel-10.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
@@ -143,7 +143,7 @@ Wu teamed up with low-temperature experts Ernest Ambler, Raymond Hayward, Dale H
 
 ## Panel 11: The Mirror Breaks
 
-<!-- ![](./panel-11.png) -->
+![Panel 11: The Mirror Breaks](./panel-11.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
@@ -154,7 +154,7 @@ In December the electrons showed a clear preference: they flew mostly opposite t
 
 ## Panel 12: The Prize and the Legacy
 
-<!-- ![](./panel-12.png) -->
+![Panel 12: The Prize and the Legacy](./panel-12.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)

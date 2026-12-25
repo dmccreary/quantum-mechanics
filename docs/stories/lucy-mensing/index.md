@@ -10,7 +10,7 @@ social:
 
 # The Missing Calculator: Lucy Mensing
 
-<!-- ![](./cover.png) -->
+![The Missing Calculator: Lucy Mensing](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ In 1925, a handful of physicists built a strange new theory in which the order o
 
 ## Panel 1: A New University
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A New University](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -42,7 +42,7 @@ Lucy Mensing was born in Hamburg in 1901, the daughter of a merchant. The Univer
 
 ## Panel 2: Göttingen, Easter 1925
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Göttingen, Easter 1925](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -53,7 +53,7 @@ Lucy used her prize money for another year of study and arrived in Göttingen at
 
 ## Panel 3: The Spinning Molecule
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: The Spinning Molecule](./panel-03.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -64,7 +64,7 @@ Lucy aimed the new mechanics at a molecule of two atoms that spins and vibrates,
 
 ## Panel 4: An Invitation from Pauli
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: An Invitation from Pauli](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -75,7 +75,7 @@ Wolfgang Pauli liked Lucy's clear work and invited her to tackle a puzzle with h
 
 ## Panel 5: Stuck in Tübingen
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Stuck in Tübingen](./panel-05.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -86,7 +86,7 @@ In 1926 Alfred Landé offered Lucy a job as his assistant in Tübingen, and Paul
 
 ## Panel 6: Notes from Memory
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Notes from Memory](./panel-06.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)

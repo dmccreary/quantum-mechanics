@@ -10,7 +10,7 @@ social:
 
 # The Letter from Dhaka
 
-<!-- ![](./cover.png) -->
+![The Letter from Dhaka](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>

@@ -10,7 +10,7 @@ social:
 
 # Quieter Than Nothing: Nergis Mavalvala Squeezes Light
 
-<!-- ![](./cover.png) -->
+![Quieter Than Nothing: Nergis Mavalvala Squeezes Light](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ How do you measure a change far smaller than a proton? Nergis Mavalvala helped b
 
 ## Panel 1: The Bike-Repair Man
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: The Bike-Repair Man](./panel-01.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -44,7 +44,7 @@ Nergis Mavalvala was born in Lahore and grew up mostly in Karachi. When her bicy
 
 ## Panel 2: Nothing Off Limits
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Nothing Off Limits](./panel-02.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -55,7 +55,7 @@ At the Convent of Jesus and Mary school, she liked science and mathematics. A ch
 
 ## Panel 3: A Laser in an Empty Room
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: A Laser in an Empty Room](./panel-03.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -77,7 +77,7 @@ In graduate school she needed a new adviser and met physicist Rainer Weiss. As s
 
 ## Panel 5: Listening to Space
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Listening to Space](./panel-05.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)

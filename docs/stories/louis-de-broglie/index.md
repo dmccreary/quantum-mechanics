@@ -10,7 +10,7 @@ social:
 
 # Electrons Make Waves
 
-<!-- ![](./cover.png) -->
+![Electrons Make Waves](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -69,7 +69,7 @@ In Maurice's laboratory, X-rays kept showing two faces. Sometimes they behaved l
 
 ## Panel 4: The Reverse Question
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: The Reverse Question](./panel-04.png){ loading="lazy" }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
