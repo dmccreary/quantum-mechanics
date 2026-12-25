@@ -30,8 +30,8 @@ you can override when the story is generated.
 
 A careful, conservative professor cannot make classical physics match the light
 glowing from a hot oven. In 1900 he tries the move he least wants to make: energy
-comes in lumps. He spends years hoping the lumps will turn out to be only a
-mathematical trick.
+comes in lumps. He spends years trying to fit his new constant back into classical
+physics.
 
 *Why this inspires:* You do not have to be a rebel to start a revolution; you
 have to be honest about the measurements.
@@ -48,7 +48,7 @@ have to be honest about the measurements.
 | **Panels** | **9** - a classroom insight, a rejection, a daring letter, a reply |
 
 A young lecturer in Dhaka finds a new way to derive Planck's law by counting
-photons as if they cannot be told apart. A journal turns the paper down, so he
+photons as if they cannot be told apart. A journal does not publish it, so he
 mails it to Albert Einstein, who translates it into German and gets it
 published. The particles that follow his counting rule are now called bosons.
 
@@ -86,9 +86,9 @@ scientific question.
 | **Panels** | **7** - build, fail, lucky clue, result, twist |
 
 With little money and fragile equipment, two physicists fire silver atoms past a
-magnet in 1922. Stern later recalled that the faint deposit appeared only after
-sulfur from their cheap cigar smoke darkened it. The beam had split in two, but
-the full explanation, electron spin, came years later.
+magnet in 1922. Stern later recalled that a faint first trace showed up only after
+his sulfurous cigar breath darkened it. The clear split came later, and the
+full explanation, electron spin, later still.
 
 *Why this inspires:* Experiments can be right before anyone understands why.
 
@@ -106,8 +106,8 @@ the full explanation, electron spin, came years later.
 Sneezing and miserable with hay fever, a 23-year-old flees to the treeless
 island of Helgoland in 1925. He decides to build a theory only from things that
 can be measured, and finds that the order of multiplication matters. Back on the
-mainland, Max Born and Pascual Jordan recognize his strange rule as matrix
-algebra.
+mainland, Max Born recognizes his strange rule as matrix algebra and brings in
+Pascual Jordan.
 
 *Why this inspires:* A breakthrough can start as confusing arithmetic done by
 someone young.
@@ -144,8 +144,9 @@ about the world.
 
 While most physicists are still struggling to understand matrix mechanics,
 Mensing uses it on a rotating two-atom molecule and shows that orbital angular
-momentum comes in whole-number steps. Marriage and the expectations placed on
-women in science soon pull her away from research. Decades later, historians
+momentum comes in whole-number steps. She soon leaves research, and historians
+disagree about how much was frustration with the work and how much the barriers
+facing women. Decades later, historians
 piece her story back together.
 
 *Why this inspires:* Important work counts even when the credit arrives late.
@@ -183,8 +184,8 @@ of something else.
 The great mathematician John von Neumann appears to have proved that no hidden
 variables can lie beneath quantum mechanics. In 1935 Hermann, a mathematician
 and philosopher trained under Emmy Noether, points out an assumption that does
-not have to be true. Almost no one listens until John Bell raises the same
-objection about thirty years later.
+not have to be true. Her point goes largely unnoticed. About thirty years later
+John Bell finds a similar objection on his own.
 
 *Why this inspires:* "Everyone agrees" is not the same as "someone checked."
 
@@ -201,7 +202,7 @@ objection about thirty years later.
 
 Wu leaves China to study physics and becomes known for experiments that other
 people find too hard to do well. In 1949 she and Irving Shaknov measure linked
-polarizations in pairs of photons, an early clear sight of entanglement. In 1956
+polarizations in pairs of photons, later read as early evidence of entanglement. In 1956
 she shows that nature can tell left from right, and the Nobel Prize goes to the
 two theorists who suggested looking.
 
@@ -219,11 +220,11 @@ nature.
 | **Connection** | The EPR argument and Bell's inequalities, [Chapter 13](../chapters/13-entanglement-bell-decoherence/index.md) |
 | **Panels** | **14** - a synthesis story from Einstein's objection to the 2022 Nobel Prize |
 
-Bell, doing this work on the side from his job in particle physics, finds a way
+Bell, on a year's leave from his job in particle physics, finds a way
 to test whether Einstein's hidden-variable picture could be right. Young Clauser
 is told the question is a waste of a career, then builds the test with Stuart
-Freedman out of borrowed and scavenged parts. Alain Aspect and Anton Zeilinger
-close further gaps, and nature sides with quantum mechanics.
+Freedman partly out of leftover department scrap. Alain Aspect, Anton Zeilinger,
+and others close further gaps, and nature sides with quantum mechanics.
 
 *Why this inspires:* Questions that sound "just philosophical" can sometimes be
 settled in a lab.
@@ -240,10 +241,9 @@ settled in a lab.
 | **Panels** | **10** - childhood tinkering, the detection, then the fight against quantum noise |
 
 A girl in Karachi who likes fixing her own bicycle grows up to work on LIGO, a
-detector built to feel ripples in space itself. After the first detection in
-2015, one limit remains: the jitter of light allowed by the uncertainty
-principle. Her team and many collaborators "squeeze" that noise so LIGO can
-hear farther into the universe.
+detector built to feel ripples in space itself. One limit is the jitter of light allowed by the uncertainty
+principle. Her team and many collaborators learn to "squeeze" that noise, and
+after the first detection in 2015 it helps LIGO hear farther into the universe.
 
 *Why this inspires:* Quantum mechanics is still being put to work, by people
 students can watch today.

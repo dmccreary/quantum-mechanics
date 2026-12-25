@@ -230,7 +230,20 @@ nav:
       - "WKB Phase Area Quantization": sims/wkb-phase-area-quantization/index.md
 
   - Stories:
+      - Overview: stories/index.md
       - Story Ideas: stories/story-ideas.md
+      - "Max Planck": stories/max-planck/index.md
+      - "Erwin Schrödinger": stories/erwin-schrodinger/index.md
+      - "Stern and Gerlach": stories/stern-gerlach/index.md
+      - "Louis de Broglie": stories/louis-de-broglie/index.md
+      - "Satyendra Nath Bose": stories/satyendra-nath-bose/index.md
+      - "Cecilia Payne": stories/cecilia-payne/index.md
+      - "Werner Heisenberg": stories/werner-heisenberg/index.md
+      - "Lucy Mensing": stories/lucy-mensing/index.md
+      - "Grete Hermann": stories/grete-hermann/index.md
+      - "Chien-Shiung Wu": stories/chien-shiung-wu/index.md
+      - "John Bell and John Clauser": stories/bell-clauser/index.md
+      - "Nergis Mavalvala": stories/nergis-mavalvala/index.md
 
   - Glossary: glossary.md
   - References: references.md
