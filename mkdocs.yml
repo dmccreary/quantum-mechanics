@@ -229,6 +229,9 @@ nav:
       - "Why Energy Steps Silence High Frequencies": sims/planck-quantization/index.md
       - "WKB Phase Area Quantization": sims/wkb-phase-area-quantization/index.md
 
+  - Stories:
+      - Story Ideas: stories/story-ideas.md
+
   - Glossary: glossary.md
   - References: references.md
   - FAQ: faq.md
